@@ -1,0 +1,19 @@
+{
+  "name": "Alquileres CABA · Buscador Personal",
+  "short_name": "Alquileres CABA",
+  "description": "Buscador personal diario de departamentos 3 ambientes en Recoleta, San Nicolás, Congreso y Microcentro.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f0e8",
+  "theme_color": "#9d3d28",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
