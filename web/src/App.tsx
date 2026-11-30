@@ -280,8 +280,8 @@ function FinderShell() {
       <header className="masthead">
         <div className="masthead-top">
           <div style={{ minWidth: 0 }}>
-            <h1 className="brand-title">Buscador Colón &amp; Palacio</h1>
-            <p className="brand-sub">CABA · 3 ambientes · hasta $950.000/mes</p>
+            <h1 className="brand-title">Alquileres CABA</h1>
+            <p className="brand-sub">3 ambientes · hasta $950.000/mes</p>
           </div>
           <div className="masthead-action">
             <Button
