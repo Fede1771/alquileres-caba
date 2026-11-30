@@ -6,6 +6,9 @@ on:
     paths:
       - 'web/**'
       - '.github/workflows/deploy-pages.yml'
+  workflow_run:
+    workflows: ['Búsqueda diaria de alquileres CABA']
+    types: [completed]
   workflow_dispatch:
 
 permissions:
