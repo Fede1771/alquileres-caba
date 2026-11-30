@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-11-30T20:37:46-03:00",
+  "generated_at": "2026-11-30T23:48:49+00:00",
   "last_successful_check": "2026-11-30T20:37:46-03:00",
-  "has_source_failures": false,
-  "is_initial_selection": true,
+  "has_source_failures": true,
+  "is_initial_selection": false,
   "sources": [
     {
       "source_id": "zonaprop",
       "source_name": "Zonaprop",
       "integrated": true,
-      "status": "ok",
-      "listings_found": 110,
-      "candidates_kept": 17,
-      "message": "110 avisos revisados en 5 búsquedas de zona; 17 prefiltrados en ARS ≤ $950k (17 fichas completas).",
+      "status": "error",
+      "listings_found": 0,
+      "candidates_kept": 0,
+      "message": "No se pudo leer Zonaprop (HTTP 403 en tribunales).",
       "manual_search_url": "https://www.zonaprop.com.ar/departamentos-alquiler-recoleta-san-nicolas-congreso-3-ambientes-menos-1000000-pesos.html",
-      "checked_at": "2026-11-30T20:38:02-03:00"
+      "checked_at": "2026-11-30T23:48:51+00:00"
     },
     {
       "source_id": "mercadolibre",
       "source_name": "Mercado Libre Inmuebles",
       "integrated": true,
       "status": "ok",
-      "listings_found": 91,
-      "candidates_kept": 24,
-      "message": "91 avisos únicos en búsqueda ARS ≤ $950k; 25 fichas analizadas y 24 prefiltrados.",
+      "listings_found": 0,
+      "candidates_kept": 0,
+      "message": "0 avisos únicos en búsqueda ARS ≤ $950k; 0 fichas analizadas y 0 prefiltrados.",
       "manual_search_url": "https://inmuebles.mercadolibre.com.ar/departamentos/alquiler/capital-federal/recoleta/3-ambientes/_PriceRange_0ARS-950000ARS",
-      "checked_at": "2026-11-30T20:38:38-03:00"
+      "checked_at": "2026-11-30T23:48:55+00:00"
     },
     {
       "source_id": "inmoclick",
@@ -32,10 +32,10 @@
       "integrated": true,
       "status": "ok",
       "listings_found": 36,
-      "candidates_kept": 4,
-      "message": "36 avisos encontrados en Recoleta, San Nicolás y Congreso; 4 prefiltrados en ARS ≤ $950k.",
+      "candidates_kept": 13,
+      "message": "36 avisos encontrados en Recoleta, San Nicolás y Congreso; 13 prefiltrados en ARS ≤ $950k.",
       "manual_search_url": "https://www.inmoclick.com.ar/inmuebles/departamentos-en-alquiler-en-capital-federal-con-3-ambientes",
-      "checked_at": "2026-11-30T20:39:08-03:00"
+      "checked_at": "2026-11-30T23:49:21+00:00"
     },
     {
       "source_id": "mudafy",
@@ -46,7 +46,7 @@
       "candidates_kept": 3,
       "message": "6 avisos preseleccionados en Mudafy; 3 en ARS ≤ $950k.",
       "manual_search_url": "https://mudafy.com.ar/alquiler/departamentos/caba/recoleta",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "argenprop",
@@ -57,7 +57,7 @@
       "candidates_kept": 0,
       "message": "Protegido por AWS WAF (HTTP 202 con desafío JavaScript); no se elude por respeto a restricciones.",
       "manual_search_url": "https://www.argenprop.com/departamentos/alquiler/recoleta-o-san-nicolas-o-congreso-o-microcentro/3-ambientes",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "buscainmueble",
@@ -68,7 +68,7 @@
       "candidates_kept": 0,
       "message": "Comparte plataforma sosiva451.com con AWS WAF (HTTP 202); requiere navegador manual.",
       "manual_search_url": "https://www.buscainmueble.com/departamentos-alquiler-recoleta-3-ambientes",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "inmuebles_clarin",
@@ -79,7 +79,7 @@
       "candidates_kept": 0,
       "message": "Comparte plataforma sosiva451.com con AWS WAF (HTTP 202); sin feed público.",
       "manual_search_url": "https://www.inmuebles.clarin.com/",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "properati",
@@ -90,7 +90,7 @@
       "candidates_kept": 0,
       "message": "Devuelve HTTP 401 Access Denied para consultas automatizadas sin navegador.",
       "manual_search_url": "https://www.properati.com.ar/s/recoleta-capital-federal/departamento/alquiler/3-ambientes",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "remax",
@@ -101,7 +101,7 @@
       "candidates_kept": 0,
       "message": "Aplicación SPA cuya API (api-ar.redremax.com) responde HTTP 403 Forbidden.",
       "manual_search_url": "https://www.remax.com.ar/listings/rent",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "cabaprop",
@@ -112,7 +112,7 @@
       "candidates_kept": 0,
       "message": "Portal Next.js con carga dinámica privada; no expone API pública ni listado SSR.",
       "manual_search_url": "https://cabaprop.com.ar/propiedades/alquilar-departamento-san-nicolas-recoleta-congreso-3-ambientes",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "soloduenos",
@@ -123,7 +123,7 @@
       "candidates_kept": 0,
       "message": "SPA respaldada por Supabase privado sin feed RSS ni endpoints públicos documentados.",
       "manual_search_url": "https://www.soloduenos.com/",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "enbuenosaires",
@@ -134,7 +134,7 @@
       "candidates_kept": 0,
       "message": "Tiempo de espera agotado (timeout) al conectar con enbuenosaires.com.",
       "manual_search_url": "https://www.enbuenosaires.com/alquileres/departamentos/capital-federal/",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     },
     {
       "source_id": "bienesonline",
@@ -145,7 +145,7 @@
       "candidates_kept": 0,
       "message": "Redirige a bienesonline.ai sin rutas de búsqueda estables para CABA.",
       "manual_search_url": "https://bienesonline.ai/es/argentina",
-      "checked_at": "2026-11-30T20:39:20-03:00"
+      "checked_at": "2026-11-30T23:49:31+00:00"
     }
   ]
 }

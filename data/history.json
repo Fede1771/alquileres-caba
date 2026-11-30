@@ -1,6 +1,6 @@
 {
-  "run_count": 1,
-  "last_run_at": "2026-11-30T20:37:46-03:00",
+  "run_count": 2,
+  "last_run_at": "2026-11-30T23:48:49+00:00",
   "items": {
     "8c7b361ff430": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -13,10 +13,10 @@
     },
     "0ce5580836d1": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
       "rent_ars": 450000,
-      "expenses_ars": 123000,
-      "total_ars": 573000,
+      "expenses_ars": 120000,
+      "total_ars": 570000,
       "title": "Departamento en Tucumán 1500",
       "url": "https://www.inmoclick.com.ar/191257-re-max-teatro/inmuebles/649/ficha/departamento-en-alquiler-en-tucuman-1500"
     },
@@ -112,21 +112,21 @@
     },
     "feee061eb29e": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
       "rent_ars": 850000,
-      "expenses_ars": 440000,
-      "total_ars": 1290000,
+      "expenses_ars": 155000,
+      "total_ars": 1005000,
       "title": "Alquiler 3 Ambientes Al Frente",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-4210476196-alquiler-3-ambientes-al-frente-_JM"
+      "url": "https://www.inmoclick.com.ar/37789-re-max-premium-iii/inmuebles/3482/ficha/departamento-en-alquiler-en-avenida-corrientes-1400"
     },
     "bb3439bc42b1": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
       "rent_ars": 950000,
       "expenses_ars": 350000,
       "total_ars": 1300000,
       "title": "Alquiler 3 Ambientes En San Nicolas",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-4236624404-alquiler-3-ambientes-en-san-nicolas-_JM"
+      "url": "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5839/ficha/departamento-en-alquiler-en-lavalle-1500"
     },
     "37b3fa512a87": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -184,12 +184,12 @@
     },
     "39177d0d2797": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
       "rent_ars": 900000,
       "expenses_ars": 230000,
       "total_ars": 1130000,
       "title": "Alquiler 3 Ambientes Luminoso Barrio San Nicolás",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-2195509029-alquiler-3-ambientes-luminoso-barrio-san-nicolas-_JM"
+      "url": "https://www.inmoclick.com.ar/17489-re-max-capital/inmuebles/4352/ficha/departamento-en-alquiler-en-parana-300"
     },
     "0888690d7b2b": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -211,12 +211,12 @@
     },
     "61ae30c3803b": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
       "rent_ars": 800000,
       "expenses_ars": 300000,
       "total_ars": 1100000,
       "title": "Alquiler Dpto 3 Ambientes En San Nicolas, Baulera",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-2253451395-alquiler-dpto-3-ambientes-en-san-nicolas-baulera-_JM"
+      "url": "https://www.inmoclick.com.ar/17495-re-max-splendid/inmuebles/3047/ficha/departamento-en-alquiler-en-avenida-callao-500"
     },
     "87501e9984ac": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -307,6 +307,60 @@
       "total_ars": 1250000,
       "title": "Departamento En Alquiler En Recoleta",
       "url": "https://departamento.mercadolibre.com.ar/MLA-2101304197-departamento-en-alquiler-en-recoleta-_JM"
+    },
+    "1285aaab6546": {
+      "first_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "rent_ars": 850000,
+      "expenses_ars": null,
+      "total_ars": null,
+      "title": "Departamento en Tucumán e/ San Martin y Reconquista",
+      "url": "https://www.inmoclick.com.ar/230932-estudio-yacoub/inmuebles/20640/ficha/departamento-en-alquiler-en-tucuman-e-san-martin-y-reconquista"
+    },
+    "2885df895cd8": {
+      "first_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "rent_ars": 840000,
+      "expenses_ars": null,
+      "total_ars": null,
+      "title": "Departamento en rivadavia al 1500",
+      "url": "https://www.inmoclick.com.ar/177672-walenten-propiedades-sa/inmuebles/112/ficha/departamento-en-alquiler-en-rivadavia-al-1500"
+    },
+    "e3e71749979e": {
+      "first_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "rent_ars": 900000,
+      "expenses_ars": 350000,
+      "total_ars": 1250000,
+      "title": "Departamento en Avenida Corrientes al 1600",
+      "url": "https://www.inmoclick.com.ar/234311-beyou-real-estate/inmuebles/744/ficha/departamento-en-alquiler-en-avenida-corrientes-al-1600"
+    },
+    "751520d28eff": {
+      "first_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "rent_ars": 800000,
+      "expenses_ars": 155000,
+      "total_ars": 955000,
+      "title": "Departamento en Maipú 400",
+      "url": "https://www.inmoclick.com.ar/17482-re-max-premium-ii/inmuebles/10616/ficha/departamento-en-alquiler-en-maipu-400"
+    },
+    "12da38694534": {
+      "first_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "rent_ars": 950000,
+      "expenses_ars": 225000,
+      "total_ars": 1175000,
+      "title": "Departamento en Cerrito 46",
+      "url": "https://www.inmoclick.com.ar/249793-inlaza-real-estate-real/inmuebles/501/ficha/departamento-en-alquiler-en-cerrito-46"
+    },
+    "1667335b8088": {
+      "first_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "rent_ars": 800000,
+      "expenses_ars": null,
+      "total_ars": null,
+      "title": "Departamento en Combate de los Pozos 400",
+      "url": "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5460/ficha/departamento-en-alquiler-en-combate-de-los-pozos-400"
     }
   },
   "url_to_canonical": {
@@ -349,7 +403,14 @@
     "https://departamento.mercadolibre.com.ar/MLA-4236006040-departamento-3-ambientes-con-balcon-_JM": "f53209794de8",
     "https://departamento.mercadolibre.com.ar/MLA-2161562253-recoleta-excelente-ubicacion-departamento-3-amb-_JM": "9188ba2a579e",
     "https://departamento.mercadolibre.com.ar/MLA-4204312928-departamento-con-2-patios-_JM": "4f73a94853c5",
-    "https://departamento.mercadolibre.com.ar/MLA-2101304197-departamento-en-alquiler-en-recoleta-_JM": "77005d205b56"
+    "https://departamento.mercadolibre.com.ar/MLA-2101304197-departamento-en-alquiler-en-recoleta-_JM": "77005d205b56",
+    "https://www.inmoclick.com.ar/230932-estudio-yacoub/inmuebles/20640/ficha/departamento-en-alquiler-en-tucuman-e-san-martin-y-reconquista": "1285aaab6546",
+    "https://www.inmoclick.com.ar/177672-walenten-propiedades-sa/inmuebles/112/ficha/departamento-en-alquiler-en-rivadavia-al-1500": "2885df895cd8",
+    "https://www.inmoclick.com.ar/17489-re-max-capital/inmuebles/4352/ficha/departamento-en-alquiler-en-parana-300": "39177d0d2797",
+    "https://www.inmoclick.com.ar/234311-beyou-real-estate/inmuebles/744/ficha/departamento-en-alquiler-en-avenida-corrientes-al-1600": "e3e71749979e",
+    "https://www.inmoclick.com.ar/17482-re-max-premium-ii/inmuebles/10616/ficha/departamento-en-alquiler-en-maipu-400": "751520d28eff",
+    "https://www.inmoclick.com.ar/249793-inlaza-real-estate-real/inmuebles/501/ficha/departamento-en-alquiler-en-cerrito-46": "12da38694534",
+    "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5460/ficha/departamento-en-alquiler-en-combate-de-los-pozos-400": "1667335b8088"
   },
   "last_successful_check": "2026-11-30T20:37:46-03:00"
 }

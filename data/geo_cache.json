@@ -150,6 +150,42 @@
       "direccion": "TUCUMAN 1500, CABA",
       "lat": -34.601742,
       "lon": -58.387924
+    },
+    "maipu 400": {
+      "direccion": "MAIPU 400, CABA",
+      "lat": -34.603497,
+      "lon": -58.376699
+    },
+    "tucuman e/ san martin y reconquista": null,
+    "cerrito 46": {
+      "direccion": "CERRITO 46, CABA",
+      "lat": -34.607894,
+      "lon": -58.382051
+    },
+    "avenida corrientes 1600": {
+      "direccion": "CORRIENTES AV. 1600, CABA",
+      "lat": -34.604289,
+      "lon": -58.389277
+    },
+    "combate de los pozos 800": {
+      "direccion": "COMBATE DE LOS POZOS 800, CABA",
+      "lat": -34.618004,
+      "lon": -58.393153
+    },
+    "avenida independencia 2100": {
+      "direccion": "INDEPENDENCIA AV. 2100, CABA",
+      "lat": -34.618456,
+      "lon": -58.395878
+    },
+    "combate de los pozos 400": {
+      "direccion": "COMBATE DE LOS POZOS 400, CABA",
+      "lat": -34.613835,
+      "lon": -58.393194
+    },
+    "rivadavia 1500": {
+      "direccion": "RIVADAVIA AV. 1500, CABA",
+      "lat": -34.608941,
+      "lon": -58.387546
     }
   },
   "barrio": {
@@ -190,7 +226,16 @@
     "-34.6030,-58.3887": "San Nicolas",
     "-34.6025,-58.3923": "San Nicolas",
     "-34.6042,-58.3870": "San Nicolas",
-    "-34.5912,-58.4118": "Recoleta"
+    "-34.5912,-58.4118": "Recoleta",
+    "-34.6027,-58.3768": "San Nicolas",
+    "-34.6048,-58.3878": "San Nicolas",
+    "-34.6010,-58.3730": "San Nicolas",
+    "-34.6079,-58.3821": "San Nicolas",
+    "-34.6045,-58.3904": "San Nicolas",
+    "-34.6187,-58.3931": "San Cristobal",
+    "-34.6183,-58.3961": "Balvanera",
+    "-34.6144,-58.3933": "Balvanera",
+    "-34.6089,-58.3883": "San Nicolas"
   },
   "routes": {
     "-34.5985,-58.3885->colon": {
@@ -1066,6 +1111,181 @@
     "-34.5912,-58.4118->uai": {
       "minutes": 80,
       "meters": 5948,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6027,-58.3768->colon": {
+      "minutes": 12,
+      "meters": 855,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6027,-58.3768->palacio": {
+      "minutes": 12,
+      "meters": 880,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6027,-58.3768->retiro_sm": {
+      "minutes": 22,
+      "meters": 1660,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6027,-58.3768->trabajo": {
+      "minutes": 24,
+      "meters": 1785,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6027,-58.3768->uai": {
+      "minutes": 33,
+      "meters": 2449,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6048,-58.3878->colon": {
+      "minutes": 10,
+      "meters": 716,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6048,-58.3878->palacio": {
+      "minutes": 24,
+      "meters": 1785,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6048,-58.3878->retiro_sm": {
+      "minutes": 36,
+      "meters": 2702,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6048,-58.3878->trabajo": {
+      "minutes": 14,
+      "meters": 1034,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6048,-58.3878->uai": {
+      "minutes": 36,
+      "meters": 2684,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6010,-58.3730->colon": {
+      "minutes": 14,
+      "meters": 1048,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6010,-58.3730->palacio": {
+      "minutes": 9,
+      "meters": 705,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6010,-58.3730->retiro_sm": {
+      "minutes": 19,
+      "meters": 1385,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6010,-58.3730->trabajo": {
+      "minutes": 26,
+      "meters": 1957,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6010,-58.3730->uai": {
+      "minutes": 40,
+      "meters": 2961,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3821->colon": {
+      "minutes": 12,
+      "meters": 864,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3821->palacio": {
+      "minutes": 20,
+      "meters": 1518,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3821->retiro_sm": {
+      "minutes": 36,
+      "meters": 2686,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3821->trabajo": {
+      "minutes": 24,
+      "meters": 1762,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3821->uai": {
+      "minutes": 24,
+      "meters": 1781,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6045,-58.3904->colon": {
+      "minutes": 11,
+      "meters": 836,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6045,-58.3904->palacio": {
+      "minutes": 28,
+      "meters": 2093,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6045,-58.3904->retiro_sm": {
+      "minutes": 38,
+      "meters": 2822,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6045,-58.3904->trabajo": {
+      "minutes": 16,
+      "meters": 1153,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6045,-58.3904->uai": {
+      "minutes": 40,
+      "meters": 2991,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6144,-58.3933->colon": {
+      "minutes": 30,
+      "meters": 2218,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6144,-58.3933->palacio": {
+      "minutes": 42,
+      "meters": 3131,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6144,-58.3933->retiro_sm": {
+      "minutes": 57,
+      "meters": 4204,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6144,-58.3933->trabajo": {
+      "minutes": 34,
+      "meters": 2540,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6144,-58.3933->uai": {
+      "minutes": 29,
+      "meters": 2177,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6089,-58.3883->colon": {
+      "minutes": 16,
+      "meters": 1203,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6089,-58.3883->palacio": {
+      "minutes": 29,
+      "meters": 2142,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6089,-58.3883->retiro_sm": {
+      "minutes": 43,
+      "meters": 3190,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6089,-58.3883->trabajo": {
+      "minutes": 21,
+      "meters": 1526,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6089,-58.3883->uai": {
+      "minutes": 31,
+      "meters": 2293,
       "route_type": "ruta_peatonal_real"
     }
   }
