@@ -14,6 +14,7 @@ import type {
   StatusPayload,
   SyncConfig,
 } from './types';
+import { applyBudgetToListing } from './utils/budget';
 import {
   consumeScrollPosition,
   decodeShareFragment,
@@ -30,6 +31,7 @@ import {
 type TabKey = 'cumple' | 'posibles' | 'favoritos' | 'descartados';
 
 const ZONES = ['Todas', 'San Nicolás', 'Recoleta', 'Congreso', 'Microcentro'] as const;
+const BUDGET_PRESETS = [850_000, 950_000, 1_100_000, 1_250_000, 1_400_000] as const;
 
 function formatDateTime(iso: string | null): string {
   if (!iso) return 'Sin revisión exitosa registrada';
@@ -56,11 +58,16 @@ function FinderShell() {
   const [onlyPriceChanged, setOnlyPriceChanged] = useState(false);
   const [zoneFilter, setZoneFilter] = useState<string>('Todas');
   const [showRejectedInPossible, setShowRejectedInPossible] = useState(false);
+  const [budgetOpen, setBudgetOpen] = useState(false);
   const [sheetOpen, setSheetOpen] = useState(false);
 
   const [marks, setMarks] = useState<CoupleMarksState>(() => loadMarks());
   const [syncCfg, setSyncCfg] = useState<SyncConfig>(() => loadSyncConfig());
   const [syncMsg, setSyncMsg] = useState('');
+
+  const defaultBudget = payload?.default_max_budget_ars ?? 950_000;
+  const fetchCeiling = payload?.fetch_ceiling_ars ?? 1_400_000;
+  const activeBudget = marks.maxBudgetArs ?? defaultBudget;
 
   // Load daily generated JSON + process optional pairing hash
   useEffect(() => {
@@ -191,34 +198,51 @@ function FinderShell() {
   const favSet = useMemo(() => new Set(marks.favorites), [marks.favorites]);
   const discSet = useMemo(() => new Set(marks.discarded), [marks.discarded]);
 
+  const evaluatedListings = useMemo(() => {
+    const raw = payload?.listings ?? [];
+    return raw.map((x) => applyBudgetToListing(x, activeBudget));
+  }, [payload, activeBudget]);
+
+  const dynamicCounts = useMemo(() => {
+    const cumple = evaluatedListings.filter((x) => x.overall_status === 'cumple').length;
+    const posible = evaluatedListings.filter((x) => x.overall_status === 'posible_candidato').length;
+    const noCumple = evaluatedListings.filter((x) => x.overall_status === 'no_cumple').length;
+    const nuevosRelevantes = evaluatedListings.filter(
+      (x) => x.is_new && x.overall_status !== 'no_cumple'
+    ).length;
+    return { cumple, posible, noCumple, nuevosRelevantes };
+  }, [evaluatedListings]);
+
   const tabCounts = useMemo(() => {
-    const all = payload?.listings ?? [];
     return {
-      cumple: all.filter((x) => x.overall_status === 'cumple' && !discSet.has(x.canonical_id)).length,
-      posibles: all.filter(
+      cumple: evaluatedListings.filter(
+        (x) => x.overall_status === 'cumple' && !discSet.has(x.canonical_id)
+      ).length,
+      posibles: evaluatedListings.filter(
         (x) => x.overall_status === 'posible_candidato' && !discSet.has(x.canonical_id)
       ).length,
-      favoritos: all.filter((x) => favSet.has(x.canonical_id)).length,
-      descartados: all.filter((x) => discSet.has(x.canonical_id)).length,
+      favoritos: evaluatedListings.filter((x) => favSet.has(x.canonical_id)).length,
+      descartados: evaluatedListings.filter((x) => discSet.has(x.canonical_id)).length,
     };
-  }, [payload, favSet, discSet]);
+  }, [evaluatedListings, favSet, discSet]);
 
   const visibleListings = useMemo(() => {
-    const all = payload?.listings ?? [];
     let filtered: Listing[] = [];
     if (activeTab === 'cumple') {
-      filtered = all.filter((x) => x.overall_status === 'cumple' && !discSet.has(x.canonical_id));
+      filtered = evaluatedListings.filter(
+        (x) => x.overall_status === 'cumple' && !discSet.has(x.canonical_id)
+      );
     } else if (activeTab === 'posibles') {
-      filtered = all.filter(
+      filtered = evaluatedListings.filter(
         (x) =>
           (x.overall_status === 'posible_candidato' ||
             (showRejectedInPossible && x.overall_status === 'no_cumple')) &&
           !discSet.has(x.canonical_id)
       );
     } else if (activeTab === 'favoritos') {
-      filtered = all.filter((x) => favSet.has(x.canonical_id));
+      filtered = evaluatedListings.filter((x) => favSet.has(x.canonical_id));
     } else {
-      filtered = all.filter((x) => discSet.has(x.canonical_id));
+      filtered = evaluatedListings.filter((x) => discSet.has(x.canonical_id));
     }
 
     if (only10Min) filtered = filtered.filter((x) => x.within_10min);
@@ -227,7 +251,7 @@ function FinderShell() {
     if (zoneFilter !== 'Todas') filtered = filtered.filter((x) => x.zone_display === zoneFilter);
     return filtered;
   }, [
-    payload,
+    evaluatedListings,
     activeTab,
     only10Min,
     onlyNew,
@@ -237,6 +261,15 @@ function FinderShell() {
     favSet,
     discSet,
   ]);
+
+  const handleBudgetChange = (nextBudget: number) => {
+    const clamped = Math.max(300_000, Math.min(3_000_000, Math.round(nextBudget)));
+    updateAndSyncMarks({
+      ...marks,
+      maxBudgetArs: clamped,
+      updatedAt: new Date().toISOString(),
+    });
+  };
 
   const failedSources = useMemo(
     () =>
@@ -281,7 +314,20 @@ function FinderShell() {
         <div className="masthead-top">
           <div style={{ minWidth: 0 }}>
             <h1 className="brand-title">Alquileres CABA</h1>
-            <p className="brand-sub">3 ambientes · hasta $950.000/mes</p>
+            <div className="brand-sub-row">
+              <p className="brand-sub">
+                3 ambientes · hasta{' '}
+                <span className="mono">${activeBudget.toLocaleString('es-AR')}</span>/mes
+              </p>
+              <button
+                type="button"
+                className="budget-trigger"
+                aria-expanded={budgetOpen}
+                onClick={() => setBudgetOpen((v) => !v)}
+              >
+                {budgetOpen ? 'Cerrar tope' : 'Cambiar tope'}
+              </button>
+            </div>
           </div>
           <div className="masthead-action">
             <Button
@@ -294,13 +340,78 @@ function FinderShell() {
           </div>
         </div>
 
+        {budgetOpen && (
+          <div className="budget-panel" role="region" aria-label="Ajustar presupuesto mensual">
+            <div className="budget-panel-head">
+              <span>Tope total (alquiler + expensas)</span>
+              {activeBudget !== defaultBudget && (
+                <button
+                  type="button"
+                  className="text-toggle"
+                  onClick={() => handleBudgetChange(defaultBudget)}
+                >
+                  Volver a ${defaultBudget.toLocaleString('es-AR')}
+                </button>
+              )}
+            </div>
+            <div className="budget-stepper">
+              <button
+                type="button"
+                className="budget-step-btn"
+                onClick={() => handleBudgetChange(activeBudget - 50_000)}
+              >
+                -$50k
+              </button>
+              <input
+                type="number"
+                className="budget-input"
+                aria-label="Monto máximo mensual en pesos argentinos"
+                step={25000}
+                min={300000}
+                max={3000000}
+                value={activeBudget}
+                onChange={(e) => {
+                  const val = Number(e.target.value);
+                  if (Number.isFinite(val) && val >= 300_000) {
+                    handleBudgetChange(val);
+                  }
+                }}
+              />
+              <button
+                type="button"
+                className="budget-step-btn"
+                onClick={() => handleBudgetChange(activeBudget + 50_000)}
+              >
+                +$50k
+              </button>
+            </div>
+            <div className="budget-presets">
+              {BUDGET_PRESETS.map((preset) => (
+                <button
+                  key={preset}
+                  type="button"
+                  className={`chip ${activeBudget === preset ? 'active' : ''}`}
+                  onClick={() => handleBudgetChange(preset)}
+                >
+                  ${(preset / 1000).toLocaleString('es-AR')}k
+                </button>
+              ))}
+            </div>
+            {activeBudget > fetchCeiling && (
+              <p className="budget-note">
+                El relevamiento diario actual trae avisos hasta ${fetchCeiling.toLocaleString('es-AR')}. Para ampliar la búsqueda automática en los portales, ajustá `MAX_TOTAL_ARS` en GitHub Actions.
+              </p>
+            )}
+          </div>
+        )}
+
         <div className="masthead-meta">
           {payload && (
             <span className="pill pill-new">
               <Sparkles size={12} />
               {payload.is_initial_selection
-                ? `Selección inicial (${payload.counts.nuevos_relevantes})`
-                : `Nuevos de hoy: ${payload.counts.nuevos_relevantes}`}
+                ? `Selección inicial (${dynamicCounts.nuevosRelevantes})`
+                : `Nuevos de hoy: ${dynamicCounts.nuevosRelevantes}`}
             </span>
           )}
           <span>
@@ -393,13 +504,13 @@ function FinderShell() {
             {z}
           </button>
         ))}
-        {activeTab === 'posibles' && payload && payload.counts.no_cumple > 0 && (
+        {activeTab === 'posibles' && dynamicCounts.noCumple > 0 && (
           <button
             type="button"
             className={`chip ${showRejectedInPossible ? 'active' : ''}`}
             onClick={() => setShowRejectedInPossible((v) => !v)}
           >
-            Ver no cumple ({payload.counts.no_cumple})
+            Ver no cumple ({dynamicCounts.noCumple})
           </button>
         )}
       </div>

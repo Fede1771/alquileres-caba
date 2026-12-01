@@ -99,6 +99,7 @@ class ProcessedListing:
     is_new: bool = False
     first_seen_at: str = ""
     price_change: Optional[dict] = None
+    stale_source_warning: bool = False
     description_excerpt: str = ""
 
     def to_dict(self) -> dict:

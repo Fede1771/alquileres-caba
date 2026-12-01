@@ -198,7 +198,7 @@ def fetch_mudafy(max_detail_fetches: int = 20) -> tuple[list[RawListing], Source
             candidates_kept=len(listings),
             message=(
                 f"{len(candidate_items)} avisos preseleccionados en Mudafy; "
-                f"{len(listings)} en ARS ≤ $950k."
+                f"{len(listings)} en ARS ≤ ${MAX_RENT_PREFILTER_ARS:,.0f}.".replace(",", ".")
             ),
             manual_search_url=MANUAL_URL,
             checked_at=now_iso(),

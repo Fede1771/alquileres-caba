@@ -7,13 +7,13 @@ from typing import Optional
 
 from lxml import html as lhtml
 
-from scraper.config import MAX_RENT_PREFILTER_ARS
+from scraper.config import FETCH_CEILING_ARS, MAX_RENT_PREFILTER_ARS
 from scraper.models import RawListing, SourceStatus
 from scraper.sources.common import fetch_html, make_session, now_iso, parse_ars_number, parse_int_from_text
 
 SOURCE_ID = "mercadolibre"
 SOURCE_NAME = "Mercado Libre Inmuebles"
-MANUAL_URL = "https://inmuebles.mercadolibre.com.ar/departamentos/alquiler/capital-federal/recoleta/3-ambientes/_PriceRange_0ARS-950000ARS"
+MANUAL_URL = f"https://inmuebles.mercadolibre.com.ar/departamentos/alquiler/capital-federal/recoleta/3-ambientes/_PriceRange_0ARS-{FETCH_CEILING_ARS}ARS"
 
 ZONE_SLUGS = [
     ("recoleta", "Recoleta"),
@@ -133,7 +133,7 @@ def fetch_mercadolibre(max_detail_fetches: int = 35) -> tuple[list[RawListing], 
 
     try:
         for slug, zone_hint in ZONE_SLUGS:
-            url = f"https://inmuebles.mercadolibre.com.ar/departamentos/alquiler/capital-federal/{slug}/3-ambientes/_PriceRange_0ARS-950000ARS"
+            url = f"https://inmuebles.mercadolibre.com.ar/departamentos/alquiler/capital-federal/{slug}/3-ambientes/_PriceRange_0ARS-{FETCH_CEILING_ARS}ARS"
             try:
                 st, body = fetch_html(session, url, delay=0.35)
                 if st != 200:
@@ -163,6 +163,22 @@ def fetch_mercadolibre(max_detail_fetches: int = 35) -> tuple[list[RawListing], 
                 listings_found=0,
                 candidates_kept=0,
                 message=f"No se pudo acceder a Mercado Libre Inmuebles ({last_err}).",
+                manual_search_url=MANUAL_URL,
+                checked_at=now_iso(),
+            )
+
+        if len(candidate_urls) == 0:
+            return [], SourceStatus(
+                source_id=SOURCE_ID,
+                source_name=SOURCE_NAME,
+                integrated=True,
+                status="blocked",
+                listings_found=0,
+                candidates_kept=0,
+                message=(
+                    "Bloqueada desde IP de nube (0 resultados en 5 zonas de CABA). "
+                    "Funciona desde red residencial o vía alertas oficiales en Gmail."
+                ),
                 manual_search_url=MANUAL_URL,
                 checked_at=now_iso(),
             )

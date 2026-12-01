@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from scraper.classifier import classify_listing
@@ -10,7 +11,7 @@ from scraper.emailer import build_email_content
 from scraper.geo import GeoService
 from scraper.history import apply_history
 from scraper.models import RawListing, SourceStatus
-from scraper.run import process_raw_listings
+from scraper.run import preserve_failed_source_listings, process_raw_listings
 
 
 def _full_passing_listing(**overrides) -> RawListing:
@@ -261,3 +262,35 @@ def test_email_never_claims_sin_novedades_when_source_fails():
     assert "Revisión incompleta" in subject
     assert "Zonaprop" in plain
     assert "fallaron fuentes activas" in html_body
+
+
+def test_dynamic_budget_override_and_failed_source_preservation(tmp_path: Path):
+    geo = _offline_geo(tmp_path)
+    # 700k + 300k = 1.000.000: fails at 950k, passes at 1.050.000
+    listing = _full_passing_listing(rent_ars=700_000, expenses_ars=300_000)
+    st_950, _, _, _, _ = classify_listing(listing, max_total_ars=950_000)
+    st_1050, _, _, _, _ = classify_listing(listing, max_total_ars=1_050_000)
+    assert st_950 == "no_cumple"
+    assert st_1050 == "cumple"
+
+    # Preserve Zonaprop listing if Zonaprop fails on a later cloud run
+    prev_processed = process_raw_listings([listing], geo, max_total_ars=1_050_000)
+    prev_path = tmp_path / "listings.json"
+    prev_path.write_text(json.dumps({"listings": [x.to_dict() for x in prev_processed]}), encoding="utf-8")
+
+    failed_zp = SourceStatus(
+        source_id="zonaprop",
+        source_name="Zonaprop",
+        integrated=True,
+        status="error",
+        listings_found=0,
+        candidates_kept=0,
+        message="HTTP 403",
+        manual_search_url="https://www.zonaprop.com.ar",
+        checked_at="2026-12-01T09:00:00-03:00",
+    )
+    carried = preserve_failed_source_listings([], [failed_zp], prev_path)
+    assert len(carried) == 1
+    assert carried[0].stale_source_warning is True
+    assert carried[0].is_new is False
+

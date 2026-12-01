@@ -46,6 +46,10 @@ function doPost(e) {
     const clean = {
       favorites: Array.isArray(incoming.favorites) ? incoming.favorites : [],
       discarded: Array.isArray(incoming.discarded) ? incoming.discarded : [],
+      maxBudgetArs:
+        typeof incoming.maxBudgetArs === 'number' && incoming.maxBudgetArs >= 200000
+          ? incoming.maxBudgetArs
+          : undefined,
       updatedAt: String(incoming.updatedAt || new Date().toISOString()),
     };
     PropertiesService.getScriptProperties().setProperty(STATE_KEY, JSON.stringify(clean));

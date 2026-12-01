@@ -186,7 +186,332 @@
       "direccion": "RIVADAVIA AV. 1500, CABA",
       "lat": -34.608941,
       "lon": -58.387546
-    }
+    },
+    "juncal e/ ayacucho y riobamba": null,
+    "mansilla 3300": {
+      "direccion": "MANSILLA, LUCIO NORBERTO, GENERAL 3300, CABA",
+      "lat": -34.592973,
+      "lon": -58.412082
+    },
+    "junin 1480": {
+      "direccion": "JUNIN 1480, CABA",
+      "lat": -34.59109,
+      "lon": -58.395224
+    },
+    "french 2200": {
+      "direccion": "FRENCH 2200, CABA",
+      "lat": -34.592162,
+      "lon": -58.397073
+    },
+    "juan maria gutierrez 2674": {
+      "direccion": "GUTIERREZ, JUAN MARIA 2674, CABA",
+      "lat": -34.586714,
+      "lon": -58.400033
+    },
+    "montevideo 1500": {
+      "direccion": "MONTEVIDEO 1500, CABA",
+      "lat": -34.592519,
+      "lon": -58.389127
+    },
+    "laprida 1000": {
+      "direccion": "LAPRIDA 1000, CABA",
+      "lat": -34.597032,
+      "lon": -58.408971
+    },
+    "av. sta. fe e/ av. callao y rodriguez pena": null,
+    "lavalle 300": {
+      "direccion": "LAVALLE 300, CABA",
+      "lat": -34.60194,
+      "lon": -58.371164
+    },
+    "av. corrientes 900": {
+      "direccion": "CORRIENTES AV. 900, CABA",
+      "lat": -34.603647,
+      "lon": -58.379256
+    },
+    "avenida callao & av. corrientes": null,
+    "parana 462": {
+      "direccion": "PARANA 462, CABA",
+      "lat": -34.60324,
+      "lon": -58.387984
+    },
+    "suipacha 211": {
+      "direccion": "SUIPACHA 211, CABA",
+      "lat": -34.605725,
+      "lon": -58.379304
+    },
+    "avenida roque saenz pena 995": {
+      "direccion": "SAENZ PEÑA, ROQUE, PRES. DIAGONAL NORTE AV. 995, CABA",
+      "lat": -34.604093,
+      "lon": -58.380759
+    },
+    "carlos pellegrini 400": {
+      "direccion": "PELLEGRINI, CARLOS 400, CABA",
+      "lat": -34.603686,
+      "lon": -58.380982
+    },
+    "sarmiento 1500": {
+      "direccion": "SARMIENTO 1500, CABA",
+      "lat": -34.605388,
+      "lon": -58.387785
+    },
+    "viamonte 300": {
+      "direccion": "VIAMONTE 300, CABA",
+      "lat": -34.599568,
+      "lon": -58.371376
+    },
+    "3 amb san nicolas - corrientes 1100": null,
+    "maipu 300": {
+      "direccion": "MAIPU 300, CABA",
+      "lat": -34.60475,
+      "lon": -58.37662
+    },
+    "av. roque saenz pena 995": {
+      "direccion": "SAENZ PEÑA, ROQUE, PRES. DIAGONAL NORTE AV. 995, CABA",
+      "lat": -34.604093,
+      "lon": -58.380759
+    },
+    "pasaje luis dellepiane 600": null,
+    "rodriguez pena y av cordoba - 3 amplios ambientes": null,
+    "suipacha 774": {
+      "direccion": "SUIPACHA 774, CABA",
+      "lat": -34.599317,
+      "lon": -58.379763
+    },
+    "teniente general juan domingo peron 1435": {
+      "direccion": "PERON, JUAN DOMINGO, TTE. GENERAL 1435, CABA",
+      "lat": -34.606424,
+      "lon": -58.386916
+    },
+    "junin 600": {
+      "direccion": "JUNIN 600, CABA",
+      "lat": -34.602279,
+      "lon": -58.397065
+    },
+    "bartolome mitre 1100": {
+      "direccion": "MITRE, BARTOLOME 1100, CABA",
+      "lat": -34.607336,
+      "lon": -58.382008
+    },
+    "viamonte 332": {
+      "direccion": "VIAMONTE 332, CABA",
+      "lat": -34.599643,
+      "lon": -58.371888
+    },
+    "tucuman": null,
+    "lavalle & libertad": null,
+    "avenida cordoba 1800": {
+      "direccion": "CORDOBA AV. 1800, CABA",
+      "lat": -34.599704,
+      "lon": -58.392676
+    },
+    "reconquista 538": {
+      "direccion": "RECONQUISTA 538, CABA",
+      "lat": -34.601649,
+      "lon": -58.372588
+    },
+    "adolfo alsina 1700": {
+      "direccion": "ALSINA, ADOLFO 1700, CABA",
+      "lat": -34.611409,
+      "lon": -58.39023
+    },
+    "rodriguez pena 100": {
+      "direccion": "RODRIGUEZ PEÑA 100, CABA",
+      "lat": -34.608005,
+      "lon": -58.390717
+    },
+    "rivadavia, av. 1500": {
+      "direccion": "RIVADAVIA AV. 1500, CABA",
+      "lat": -34.608941,
+      "lon": -58.387546
+    },
+    "combate de los pozos 530": {
+      "direccion": "COMBATE DE LOS POZOS 530, CABA",
+      "lat": -34.615265,
+      "lon": -58.393151
+    },
+    "rodriguez pena 279": {
+      "direccion": "RODRIGUEZ PEÑA 279, CABA",
+      "lat": -34.605714,
+      "lon": -58.390739
+    },
+    "av. rivadavia 2057": {
+      "direccion": "RIVADAVIA AV. 2057, CABA",
+      "lat": -34.609381,
+      "lon": -58.39574
+    },
+    "avenida de mayo 1300": {
+      "direccion": "DE MAYO AV. 1300, CABA",
+      "lat": -34.609285,
+      "lon": -58.384826
+    },
+    "lavalle 1900": {
+      "direccion": "LAVALLE 1900, CABA",
+      "lat": -34.603241,
+      "lon": -58.393876
+    },
+    "solis 400": {
+      "direccion": "SOLIS 400, CABA",
+      "lat": -34.613636,
+      "lon": -58.390323
+    },
+    "av. rivadavia 1600": {
+      "direccion": "RIVADAVIA AV. 1600, CABA",
+      "lat": -34.609169,
+      "lon": -58.389278
+    },
+    "hipolito yrigoyen 2600": {
+      "direccion": "YRIGOYEN, HIPOLITO 2600, CABA",
+      "lat": -34.611131,
+      "lon": -58.403129
+    },
+    "teniente general juan domingo peron 1730": {
+      "direccion": "PERON, JUAN DOMINGO, TTE. GENERAL 1730, CABA",
+      "lat": -34.606756,
+      "lon": -58.391126
+    },
+    "combate de los pozos & moreno": null,
+    "avenida callao 400": {
+      "direccion": "CALLAO AV. 400, CABA",
+      "lat": -34.604532,
+      "lon": -58.392385
+    },
+    "av. roque saenz pena 900": {
+      "direccion": "SAENZ PEÑA, ROQUE, PRES. DIAGONAL NORTE AV. 900, CABA",
+      "lat": -34.604916,
+      "lon": -58.379368
+    },
+    "lima 500": {
+      "direccion": "LIMA 500, CABA",
+      "lat": -34.614251,
+      "lon": -58.381687
+    },
+    "av. corrientes 988": {
+      "direccion": "CORRIENTES AV. 988, CABA",
+      "lat": -34.603729,
+      "lon": -58.380654
+    },
+    "roque saenz pena 900": {
+      "direccion": "SAENZ PEÑA, ROQUE, PRES. DIAGONAL NORTE AV. 900, CABA",
+      "lat": -34.604916,
+      "lon": -58.379368
+    },
+    "marcelo torcuato de alvear 700": null,
+    "santa fe 900": {
+      "direccion": "SANTA FE AV. 900, CABA",
+      "lat": -34.595294,
+      "lon": -58.379805
+    },
+    "tucuman 700": {
+      "direccion": "TUCUMAN 700, CABA",
+      "lat": -34.601154,
+      "lon": -58.376644
+    },
+    "libertad 451": {
+      "direccion": "LIBERTAD 451, CABA",
+      "lat": -34.603232,
+      "lon": -58.383704
+    },
+    "montevideo 600": {
+      "direccion": "MONTEVIDEO 600, CABA",
+      "lat": -34.601893,
+      "lon": -58.389577
+    },
+    "av. callao 2021": {
+      "direccion": "CALLAO AV. 2021, CABA",
+      "lat": -34.587379,
+      "lon": -58.386744
+    },
+    "arenales 1700": {
+      "direccion": "ARENALES 1700, CABA",
+      "lat": -34.594967,
+      "lon": -58.391954
+    },
+    "billinghurst 2400": {
+      "direccion": "BILLINGHURST 2400, CABA",
+      "lat": -34.584643,
+      "lon": -58.405175
+    },
+    "av. sta. fe 1720": {
+      "direccion": "SANTA FE AV. 1720, CABA",
+      "lat": -34.595925,
+      "lon": -58.392267
+    },
+    "arenales 2832": {
+      "direccion": "ARENALES 2832, CABA",
+      "lat": -34.591608,
+      "lon": -58.40538
+    },
+    "charcas 2793": {
+      "direccion": "CHARCAS 2793, CABA",
+      "lat": -34.594265,
+      "lon": -58.405914
+    },
+    "paraguay 2386": {
+      "direccion": "PARAGUAY 2386, CABA",
+      "lat": -34.597846,
+      "lon": -58.401849
+    },
+    "charcas 3100": {
+      "direccion": "CHARCAS 3100, CABA",
+      "lat": -34.592796,
+      "lon": -58.409683
+    },
+    "arenales 3022": {
+      "direccion": "ARENALES 3022, CABA",
+      "lat": -34.590016,
+      "lon": -58.407316
+    },
+    "ayacucho 2100": {
+      "direccion": "AYACUCHO 2100, CABA",
+      "lat": -34.58685,
+      "lon": -58.388462
+    },
+    "juncal 1600": null,
+    "juan maria gutierrez 2500": null,
+    "billinghurst 2070": {
+      "direccion": "BILLINGHURST 2070, CABA",
+      "lat": -34.587531,
+      "lon": -58.407771
+    },
+    "charcas 3000": {
+      "direccion": "CHARCAS 3000, CABA",
+      "lat": -34.593132,
+      "lon": -58.408346
+    },
+    "pena 2700": {
+      "direccion": "PEÑA 2700, CABA",
+      "lat": -34.587929,
+      "lon": -58.401921
+    },
+    "calle presidente jose e. uriburu 1400": null,
+    "azcuenaga 1024": {
+      "direccion": "AZCUENAGA 1024, CABA",
+      "lat": -34.596409,
+      "lon": -58.400209
+    },
+    "larrea 1100 con cochera": null,
+    "juncal 2900": {
+      "direccion": "JUNCAL 2900, CABA",
+      "lat": -34.588119,
+      "lon": -58.406356
+    },
+    "aguero 1800": {
+      "direccion": "AGUERO 1800, CABA",
+      "lat": -34.59036,
+      "lon": -58.40547
+    },
+    "cerrito 1500": {
+      "direccion": "CERRITO 1500, CABA",
+      "lat": -34.590158,
+      "lon": -58.382812
+    },
+    "viamonte 1300": {
+      "direccion": "VIAMONTE 1300, CABA",
+      "lat": -34.600508,
+      "lon": -58.385338
+    },
+    "avenida presidente roque saenz pena 800": null
   },
   "barrio": {
     "-34.5897,-58.3825": "Retiro",
@@ -235,7 +560,91 @@
     "-34.6187,-58.3931": "San Cristobal",
     "-34.6183,-58.3961": "Balvanera",
     "-34.6144,-58.3933": "Balvanera",
-    "-34.6089,-58.3883": "San Nicolas"
+    "-34.6089,-58.3883": "San Nicolas",
+    "-34.5934,-58.3952": "Recoleta",
+    "-34.5924,-58.4127": "Recoleta",
+    "-34.5911,-58.3954": "Recoleta",
+    "-34.5918,-58.3974": "Recoleta",
+    "-34.5867,-58.4001": "Recoleta",
+    "-34.5891,-58.3916": "Recoleta",
+    "-34.5920,-58.3885": "Recoleta",
+    "-34.5964,-58.4087": "Recoleta",
+    "-34.5960,-58.3924": "Recoleta",
+    "-34.6020,-58.3720": "San Nicolas",
+    "-34.6035,-58.3807": "San Nicolas",
+    "-34.6044,-58.3923": "San Nicolas",
+    "-34.6033,-58.3880": "San Nicolas",
+    "-34.6057,-58.3793": "San Nicolas",
+    "-34.6040,-58.3806": "San Nicolas",
+    "-34.6012,-58.3794": "San Nicolas",
+    "-34.5997,-58.3811": "San Nicolas",
+    "-34.6030,-58.3809": "San Nicolas",
+    "-34.6055,-58.3889": "San Nicolas",
+    "-34.5995,-58.3720": "San Nicolas",
+    "-34.6035,-58.3825": "San Nicolas",
+    "-34.6038,-58.3762": "San Nicolas",
+    "-34.6014,-58.3788": "San Nicolas",
+    "-34.6018,-58.3910": "San Nicolas",
+    "-34.5982,-58.3696": "Retiro",
+    "-34.5994,-58.3800": "San Nicolas",
+    "-34.6064,-58.3870": "San Nicolas",
+    "-34.6015,-58.3972": "Balvanera",
+    "-34.6072,-58.3825": "San Nicolas",
+    "-34.5997,-58.3718": "San Nicolas",
+    "-34.6041,-58.3809": "San Nicolas",
+    "-34.6026,-58.3838": "San Nicolas",
+    "-34.5998,-58.3932": "Balvanera",
+    "-34.6016,-58.3727": "San Nicolas",
+    "-34.6115,-58.3905": "Monserrat",
+    "-34.6079,-58.3907": "San Nicolas",
+    "-34.6088,-58.3883": "San Nicolas",
+    "-34.6153,-58.3931": "Balvanera",
+    "-34.6057,-58.3907": "San Nicolas",
+    "-34.6092,-58.3958": "Balvanera",
+    "-34.6094,-58.3856": "Monserrat",
+    "-34.6034,-58.3941": "Balvanera",
+    "-34.6139,-58.3903": "Monserrat",
+    "-34.6092,-58.3890": "Monserrat",
+    "-34.6111,-58.4043": "Balvanera",
+    "-34.6068,-58.3911": "San Nicolas",
+    "-34.6130,-58.3934": "Balvanera",
+    "-34.6040,-58.3921": "San Nicolas",
+    "-34.6150,-58.3818": "Monserrat",
+    "-34.6091,-58.3825": "Monserrat",
+    "-34.6037,-58.3806": "San Nicolas",
+    "-34.6046,-58.3767": "San Nicolas",
+    "-34.5964,-58.3778": "Retiro",
+    "-34.5954,-58.3799": "Retiro",
+    "-34.6012,-58.3777": "San Nicolas",
+    "-34.6033,-58.3836": "San Nicolas",
+    "-34.6019,-58.3896": "San Nicolas",
+    "-34.6033,-58.3918": "San Nicolas",
+    "-34.5875,-58.3867": "Recoleta",
+    "-34.5950,-58.3920": "Recoleta",
+    "-34.5846,-58.4053": "Recoleta",
+    "-34.5960,-58.3923": "Recoleta",
+    "-34.5916,-58.4054": "Recoleta",
+    "-34.5942,-58.4059": "Recoleta",
+    "-34.5979,-58.4019": "Recoleta",
+    "-34.5929,-58.4097": "Recoleta",
+    "-34.5900,-58.4074": "Recoleta",
+    "-34.5921,-58.3970": "Recoleta",
+    "-34.5868,-58.3885": "Recoleta",
+    "-34.5944,-58.3900": "Recoleta",
+    "-34.5879,-58.3983": "Recoleta",
+    "-34.5874,-58.4079": "Recoleta",
+    "-34.5930,-58.4085": "Recoleta",
+    "-34.5877,-58.4021": "Recoleta",
+    "-34.5930,-58.4121": "Recoleta",
+    "-34.5921,-58.3973": "Recoleta",
+    "-34.5964,-58.4003": "Recoleta",
+    "-34.5942,-58.4008": "Recoleta",
+    "-34.5879,-58.4068": "Recoleta",
+    "-34.5838,-58.4042": "Recoleta",
+    "-34.5903,-58.4050": "Recoleta",
+    "-34.5890,-58.3823": "Retiro",
+    "-34.6005,-58.3860": "San Nicolas",
+    "-34.6049,-58.3790": "San Nicolas"
   },
   "routes": {
     "-34.5985,-58.3885->colon": {
@@ -1286,6 +1695,2006 @@
     "-34.6089,-58.3883->uai": {
       "minutes": 31,
       "meters": 2293,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5934,-58.3952->colon": {
+      "minutes": 23,
+      "meters": 1693,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5934,-58.3952->palacio": {
+      "minutes": 46,
+      "meters": 3433,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5934,-58.3952->retiro_sm": {
+      "minutes": 32,
+      "meters": 2392,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5934,-58.3952->trabajo": {
+      "minutes": 11,
+      "meters": 781,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5934,-58.3952->uai": {
+      "minutes": 58,
+      "meters": 4305,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5924,-58.4127->colon": {
+      "minutes": 46,
+      "meters": 3397,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5924,-58.4127->palacio": {
+      "minutes": 69,
+      "meters": 5138,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5924,-58.4127->retiro_sm": {
+      "minutes": 57,
+      "meters": 4269,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5924,-58.4127->trabajo": {
+      "minutes": 33,
+      "meters": 2485,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5924,-58.4127->uai": {
+      "minutes": 81,
+      "meters": 6009,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3954->colon": {
+      "minutes": 26,
+      "meters": 1947,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3954->palacio": {
+      "minutes": 50,
+      "meters": 3687,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3954->retiro_sm": {
+      "minutes": 34,
+      "meters": 2538,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3954->trabajo": {
+      "minutes": 14,
+      "meters": 1035,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3954->uai": {
+      "minutes": 61,
+      "meters": 4559,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5918,-58.3974->colon": {
+      "minutes": 28,
+      "meters": 2063,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5918,-58.3974->palacio": {
+      "minutes": 51,
+      "meters": 3803,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5918,-58.3974->retiro_sm": {
+      "minutes": 37,
+      "meters": 2763,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5918,-58.3974->trabajo": {
+      "minutes": 16,
+      "meters": 1151,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5918,-58.3974->uai": {
+      "minutes": 63,
+      "meters": 4675,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5867,-58.4001->colon": {
+      "minutes": 36,
+      "meters": 2673,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5867,-58.4001->palacio": {
+      "minutes": 59,
+      "meters": 4413,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5867,-58.4001->retiro_sm": {
+      "minutes": 41,
+      "meters": 3062,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5867,-58.4001->trabajo": {
+      "minutes": 24,
+      "meters": 1761,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5867,-58.4001->uai": {
+      "minutes": 71,
+      "meters": 5285,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5891,-58.3916->colon": {
+      "minutes": 22,
+      "meters": 1650,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5891,-58.3916->palacio": {
+      "minutes": 46,
+      "meters": 3386,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5891,-58.3916->retiro_sm": {
+      "minutes": 28,
+      "meters": 2090,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5891,-58.3916->trabajo": {
+      "minutes": 13,
+      "meters": 979,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5891,-58.3916->uai": {
+      "minutes": 57,
+      "meters": 4262,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5920,-58.3885->colon": {
+      "minutes": 17,
+      "meters": 1283,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5920,-58.3885->palacio": {
+      "minutes": 41,
+      "meters": 3019,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5920,-58.3885->retiro_sm": {
+      "minutes": 23,
+      "meters": 1722,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5920,-58.3885->trabajo": {
+      "minutes": 7,
+      "meters": 496,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5920,-58.3885->uai": {
+      "minutes": 52,
+      "meters": 3895,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4087->colon": {
+      "minutes": 36,
+      "meters": 2622,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4087->palacio": {
+      "minutes": 59,
+      "meters": 4340,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4087->retiro_sm": {
+      "minutes": 53,
+      "meters": 3981,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4087->trabajo": {
+      "minutes": 29,
+      "meters": 2196,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4087->uai": {
+      "minutes": 71,
+      "meters": 5234,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3924->colon": {
+      "minutes": 17,
+      "meters": 1295,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3924->palacio": {
+      "minutes": 41,
+      "meters": 3036,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3924->retiro_sm": {
+      "minutes": 29,
+      "meters": 2192,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3924->trabajo": {
+      "minutes": 5,
+      "meters": 382,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3924->uai": {
+      "minutes": 52,
+      "meters": 3907,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6020,-58.3720->colon": {
+      "minutes": 17,
+      "meters": 1238,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6020,-58.3720->palacio": {
+      "minutes": 7,
+      "meters": 486,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6020,-58.3720->retiro_sm": {
+      "minutes": 21,
+      "meters": 1527,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6020,-58.3720->trabajo": {
+      "minutes": 29,
+      "meters": 2167,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6020,-58.3720->uai": {
+      "minutes": 39,
+      "meters": 2920,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3807->colon": {
+      "minutes": 7,
+      "meters": 542,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3807->palacio": {
+      "minutes": 16,
+      "meters": 1192,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3807->retiro_sm": {
+      "minutes": 28,
+      "meters": 2068,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3807->trabajo": {
+      "minutes": 19,
+      "meters": 1440,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3807->uai": {
+      "minutes": 31,
+      "meters": 2324,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6044,-58.3923->colon": {
+      "minutes": 14,
+      "meters": 1021,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6044,-58.3923->palacio": {
+      "minutes": 31,
+      "meters": 2264,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6044,-58.3923->retiro_sm": {
+      "minutes": 40,
+      "meters": 3007,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6044,-58.3923->trabajo": {
+      "minutes": 18,
+      "meters": 1338,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6044,-58.3923->uai": {
+      "minutes": 42,
+      "meters": 3162,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3880->colon": {
+      "minutes": 7,
+      "meters": 522,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3880->palacio": {
+      "minutes": 26,
+      "meters": 1915,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3880->retiro_sm": {
+      "minutes": 34,
+      "meters": 2509,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3880->trabajo": {
+      "minutes": 11,
+      "meters": 840,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3880->uai": {
+      "minutes": 39,
+      "meters": 2901,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3793->colon": {
+      "minutes": 11,
+      "meters": 804,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3793->palacio": {
+      "minutes": 14,
+      "meters": 1020,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3793->retiro_sm": {
+      "minutes": 29,
+      "meters": 2183,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3793->trabajo": {
+      "minutes": 23,
+      "meters": 1701,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3793->uai": {
+      "minutes": 26,
+      "meters": 1883,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3806->colon": {
+      "minutes": 8,
+      "meters": 607,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3806->palacio": {
+      "minutes": 16,
+      "meters": 1194,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3806->retiro_sm": {
+      "minutes": 29,
+      "meters": 2190,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3806->trabajo": {
+      "minutes": 20,
+      "meters": 1505,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3806->uai": {
+      "minutes": 31,
+      "meters": 2302,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3794->colon": {
+      "minutes": 6,
+      "meters": 464,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3794->palacio": {
+      "minutes": 17,
+      "meters": 1287,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3794->retiro_sm": {
+      "minutes": 22,
+      "meters": 1674,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3794->trabajo": {
+      "minutes": 18,
+      "meters": 1373,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3794->uai": {
+      "minutes": 33,
+      "meters": 2393,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3811->colon": {
+      "minutes": 6,
+      "meters": 414,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3811->palacio": {
+      "minutes": 22,
+      "meters": 1635,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3811->retiro_sm": {
+      "minutes": 22,
+      "meters": 1650,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3811->trabajo": {
+      "minutes": 14,
+      "meters": 1030,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3811->uai": {
+      "minutes": 36,
+      "meters": 2724,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6030,-58.3809->colon": {
+      "minutes": 6,
+      "meters": 459,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6030,-58.3809->palacio": {
+      "minutes": 17,
+      "meters": 1249,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6030,-58.3809->retiro_sm": {
+      "minutes": 27,
+      "meters": 2029,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6030,-58.3809->trabajo": {
+      "minutes": 19,
+      "meters": 1389,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6030,-58.3809->uai": {
+      "minutes": 31,
+      "meters": 2314,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6055,-58.3889->colon": {
+      "minutes": 11,
+      "meters": 849,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6055,-58.3889->palacio": {
+      "minutes": 25,
+      "meters": 1818,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6055,-58.3889->retiro_sm": {
+      "minutes": 38,
+      "meters": 2835,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6055,-58.3889->trabajo": {
+      "minutes": 16,
+      "meters": 1166,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6055,-58.3889->uai": {
+      "minutes": 36,
+      "meters": 2716,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5995,-58.3720->colon": {
+      "minutes": 17,
+      "meters": 1283,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5995,-58.3720->palacio": {
+      "minutes": 10,
+      "meters": 727,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5995,-58.3720->retiro_sm": {
+      "minutes": 18,
+      "meters": 1344,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5995,-58.3720->trabajo": {
+      "minutes": 26,
+      "meters": 1907,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5995,-58.3720->uai": {
+      "minutes": 43,
+      "meters": 3198,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3825->colon": {
+      "minutes": 5,
+      "meters": 364,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3825->palacio": {
+      "minutes": 17,
+      "meters": 1281,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3825->retiro_sm": {
+      "minutes": 29,
+      "meters": 2150,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3825->trabajo": {
+      "minutes": 17,
+      "meters": 1261,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6035,-58.3825->uai": {
+      "minutes": 30,
+      "meters": 2264,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6038,-58.3762->colon": {
+      "minutes": 13,
+      "meters": 970,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6038,-58.3762->palacio": {
+      "minutes": 10,
+      "meters": 766,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6038,-58.3762->retiro_sm": {
+      "minutes": 24,
+      "meters": 1777,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6038,-58.3762->trabajo": {
+      "minutes": 25,
+      "meters": 1900,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6038,-58.3762->uai": {
+      "minutes": 33,
+      "meters": 2419,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6014,-58.3788->colon": {
+      "minutes": 7,
+      "meters": 550,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6014,-58.3788->palacio": {
+      "minutes": 18,
+      "meters": 1346,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6014,-58.3788->retiro_sm": {
+      "minutes": 24,
+      "meters": 1798,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6014,-58.3788->trabajo": {
+      "minutes": 20,
+      "meters": 1460,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6014,-58.3788->uai": {
+      "minutes": 33,
+      "meters": 2408,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6018,-58.3910->colon": {
+      "minutes": 9,
+      "meters": 683,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6018,-58.3910->palacio": {
+      "minutes": 29,
+      "meters": 2183,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6018,-58.3910->retiro_sm": {
+      "minutes": 35,
+      "meters": 2586,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6018,-58.3910->trabajo": {
+      "minutes": 13,
+      "meters": 956,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6018,-58.3910->uai": {
+      "minutes": 43,
+      "meters": 3169,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5994,-58.3800->colon": {
+      "minutes": 8,
+      "meters": 599,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5994,-58.3800->palacio": {
+      "minutes": 20,
+      "meters": 1522,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5994,-58.3800->retiro_sm": {
+      "minutes": 20,
+      "meters": 1478,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5994,-58.3800->trabajo": {
+      "minutes": 15,
+      "meters": 1142,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5994,-58.3800->uai": {
+      "minutes": 35,
+      "meters": 2584,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6064,-58.3870->colon": {
+      "minutes": 11,
+      "meters": 810,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6064,-58.3870->palacio": {
+      "minutes": 24,
+      "meters": 1747,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6064,-58.3870->retiro_sm": {
+      "minutes": 38,
+      "meters": 2797,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6064,-58.3870->trabajo": {
+      "minutes": 17,
+      "meters": 1278,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6064,-58.3870->uai": {
+      "minutes": 32,
+      "meters": 2409,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6015,-58.3972->colon": {
+      "minutes": 18,
+      "meters": 1298,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6015,-58.3972->palacio": {
+      "minutes": 38,
+      "meters": 2814,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6015,-58.3972->retiro_sm": {
+      "minutes": 41,
+      "meters": 3074,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6015,-58.3972->trabajo": {
+      "minutes": 19,
+      "meters": 1425,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6015,-58.3972->uai": {
+      "minutes": 51,
+      "meters": 3800,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6072,-58.3825->colon": {
+      "minutes": 11,
+      "meters": 836,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6072,-58.3825->palacio": {
+      "minutes": 20,
+      "meters": 1486,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6072,-58.3825->retiro_sm": {
+      "minutes": 36,
+      "meters": 2658,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6072,-58.3825->trabajo": {
+      "minutes": 23,
+      "meters": 1734,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6072,-58.3825->uai": {
+      "minutes": 25,
+      "meters": 1874,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3718->colon": {
+      "minutes": 18,
+      "meters": 1300,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3718->palacio": {
+      "minutes": 10,
+      "meters": 710,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3718->retiro_sm": {
+      "minutes": 18,
+      "meters": 1327,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3718->trabajo": {
+      "minutes": 26,
+      "meters": 1924,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5997,-58.3718->uai": {
+      "minutes": 43,
+      "meters": 3216,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6041,-58.3809->colon": {
+      "minutes": 8,
+      "meters": 620,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6041,-58.3809->palacio": {
+      "minutes": 15,
+      "meters": 1142,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6041,-58.3809->retiro_sm": {
+      "minutes": 30,
+      "meters": 2221,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6041,-58.3809->trabajo": {
+      "minutes": 20,
+      "meters": 1518,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6041,-58.3809->uai": {
+      "minutes": 30,
+      "meters": 2244,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6026,-58.3838->colon": {
+      "minutes": 2,
+      "meters": 171,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6026,-58.3838->palacio": {
+      "minutes": 20,
+      "meters": 1470,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6026,-58.3838->retiro_sm": {
+      "minutes": 29,
+      "meters": 2158,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6026,-58.3838->trabajo": {
+      "minutes": 14,
+      "meters": 1069,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6026,-58.3838->uai": {
+      "minutes": 33,
+      "meters": 2456,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5998,-58.3932->colon": {
+      "minutes": 14,
+      "meters": 1002,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5998,-58.3932->palacio": {
+      "minutes": 37,
+      "meters": 2722,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5998,-58.3932->retiro_sm": {
+      "minutes": 35,
+      "meters": 2583,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5998,-58.3932->trabajo": {
+      "minutes": 12,
+      "meters": 865,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5998,-58.3932->uai": {
+      "minutes": 49,
+      "meters": 3614,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6016,-58.3727->colon": {
+      "minutes": 17,
+      "meters": 1233,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6016,-58.3727->palacio": {
+      "minutes": 8,
+      "meters": 580,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6016,-58.3727->retiro_sm": {
+      "minutes": 19,
+      "meters": 1433,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6016,-58.3727->trabajo": {
+      "minutes": 28,
+      "meters": 2061,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6016,-58.3727->uai": {
+      "minutes": 39,
+      "meters": 2915,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6115,-58.3905->colon": {
+      "minutes": 22,
+      "meters": 1667,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6115,-58.3905->palacio": {
+      "minutes": 35,
+      "meters": 2593,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6115,-58.3905->retiro_sm": {
+      "minutes": 49,
+      "meters": 3653,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6115,-58.3905->trabajo": {
+      "minutes": 27,
+      "meters": 1989,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6115,-58.3905->uai": {
+      "minutes": 30,
+      "meters": 2244,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3907->colon": {
+      "minutes": 17,
+      "meters": 1278,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3907->palacio": {
+      "minutes": 30,
+      "meters": 2249,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3907->retiro_sm": {
+      "minutes": 44,
+      "meters": 3264,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3907->trabajo": {
+      "minutes": 22,
+      "meters": 1595,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6079,-58.3907->uai": {
+      "minutes": 35,
+      "meters": 2609,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6088,-58.3883->colon": {
+      "minutes": 16,
+      "meters": 1205,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6088,-58.3883->palacio": {
+      "minutes": 29,
+      "meters": 2145,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6088,-58.3883->retiro_sm": {
+      "minutes": 43,
+      "meters": 3192,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6088,-58.3883->trabajo": {
+      "minutes": 21,
+      "meters": 1528,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6088,-58.3883->uai": {
+      "minutes": 31,
+      "meters": 2295,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6153,-58.3931->colon": {
+      "minutes": 32,
+      "meters": 2349,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6153,-58.3931->palacio": {
+      "minutes": 44,
+      "meters": 3244,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6153,-58.3931->retiro_sm": {
+      "minutes": 60,
+      "meters": 4475,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6153,-58.3931->trabajo": {
+      "minutes": 36,
+      "meters": 2640,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6153,-58.3931->uai": {
+      "minutes": 28,
+      "meters": 2070,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3907->colon": {
+      "minutes": 14,
+      "meters": 1041,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3907->palacio": {
+      "minutes": 27,
+      "meters": 2010,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3907->retiro_sm": {
+      "minutes": 41,
+      "meters": 3028,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3907->trabajo": {
+      "minutes": 18,
+      "meters": 1358,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6057,-58.3907->uai": {
+      "minutes": 38,
+      "meters": 2845,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3958->colon": {
+      "minutes": 25,
+      "meters": 1839,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3958->palacio": {
+      "minutes": 39,
+      "meters": 2851,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3958->retiro_sm": {
+      "minutes": 51,
+      "meters": 3825,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3958->trabajo": {
+      "minutes": 29,
+      "meters": 2175,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3958->uai": {
+      "minutes": 39,
+      "meters": 2936,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6094,-58.3856->colon": {
+      "minutes": 14,
+      "meters": 1026,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6094,-58.3856->palacio": {
+      "minutes": 26,
+      "meters": 1962,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6094,-58.3856->retiro_sm": {
+      "minutes": 40,
+      "meters": 3012,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6094,-58.3856->trabajo": {
+      "minutes": 23,
+      "meters": 1672,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6094,-58.3856->uai": {
+      "minutes": 26,
+      "meters": 1970,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6034,-58.3941->colon": {
+      "minutes": 14,
+      "meters": 1046,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6034,-58.3941->palacio": {
+      "minutes": 33,
+      "meters": 2439,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6034,-58.3941->retiro_sm": {
+      "minutes": 41,
+      "meters": 3033,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6034,-58.3941->trabajo": {
+      "minutes": 19,
+      "meters": 1383,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6034,-58.3941->uai": {
+      "minutes": 46,
+      "meters": 3425,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6139,-58.3903->colon": {
+      "minutes": 26,
+      "meters": 1928,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6139,-58.3903->palacio": {
+      "minutes": 38,
+      "meters": 2832,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6139,-58.3903->retiro_sm": {
+      "minutes": 55,
+      "meters": 4063,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6139,-58.3903->trabajo": {
+      "minutes": 30,
+      "meters": 2250,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6139,-58.3903->uai": {
+      "minutes": 26,
+      "meters": 1950,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3890->colon": {
+      "minutes": 17,
+      "meters": 1292,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3890->palacio": {
+      "minutes": 30,
+      "meters": 2231,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3890->retiro_sm": {
+      "minutes": 44,
+      "meters": 3278,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3890->trabajo": {
+      "minutes": 22,
+      "meters": 1614,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6092,-58.3890->uai": {
+      "minutes": 31,
+      "meters": 2296,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6111,-58.4043->colon": {
+      "minutes": 38,
+      "meters": 2792,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6111,-58.4043->palacio": {
+      "minutes": 51,
+      "meters": 3793,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6111,-58.4043->retiro_sm": {
+      "minutes": 64,
+      "meters": 4778,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6111,-58.4043->trabajo": {
+      "minutes": 43,
+      "meters": 3171,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6111,-58.4043->uai": {
+      "minutes": 48,
+      "meters": 3578,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6068,-58.3911->colon": {
+      "minutes": 16,
+      "meters": 1186,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6068,-58.3911->palacio": {
+      "minutes": 29,
+      "meters": 2134,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6068,-58.3911->retiro_sm": {
+      "minutes": 43,
+      "meters": 3173,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6068,-58.3911->trabajo": {
+      "minutes": 20,
+      "meters": 1504,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6068,-58.3911->uai": {
+      "minutes": 37,
+      "meters": 2778,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6130,-58.3934->colon": {
+      "minutes": 28,
+      "meters": 2069,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6130,-58.3934->palacio": {
+      "minutes": 40,
+      "meters": 2982,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6130,-58.3934->retiro_sm": {
+      "minutes": 55,
+      "meters": 4055,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6130,-58.3934->trabajo": {
+      "minutes": 32,
+      "meters": 2391,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6130,-58.3934->uai": {
+      "minutes": 31,
+      "meters": 2326,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3921->colon": {
+      "minutes": 13,
+      "meters": 980,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3921->palacio": {
+      "minutes": 31,
+      "meters": 2304,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3921->retiro_sm": {
+      "minutes": 40,
+      "meters": 2966,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3921->trabajo": {
+      "minutes": 18,
+      "meters": 1317,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6040,-58.3921->uai": {
+      "minutes": 43,
+      "meters": 3202,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6150,-58.3818->colon": {
+      "minutes": 23,
+      "meters": 1752,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6150,-58.3818->palacio": {
+      "minutes": 30,
+      "meters": 2236,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6150,-58.3818->retiro_sm": {
+      "minutes": 46,
+      "meters": 3467,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6150,-58.3818->trabajo": {
+      "minutes": 35,
+      "meters": 2649,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6150,-58.3818->uai": {
+      "minutes": 13,
+      "meters": 990,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6091,-58.3825->colon": {
+      "minutes": 14,
+      "meters": 1036,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6091,-58.3825->palacio": {
+      "minutes": 23,
+      "meters": 1682,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6091,-58.3825->retiro_sm": {
+      "minutes": 38,
+      "meters": 2857,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6091,-58.3825->trabajo": {
+      "minutes": 26,
+      "meters": 1933,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6091,-58.3825->uai": {
+      "minutes": 23,
+      "meters": 1692,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6037,-58.3806->colon": {
+      "minutes": 8,
+      "meters": 582,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6037,-58.3806->palacio": {
+      "minutes": 15,
+      "meters": 1147,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6037,-58.3806->retiro_sm": {
+      "minutes": 28,
+      "meters": 2064,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6037,-58.3806->trabajo": {
+      "minutes": 20,
+      "meters": 1480,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6037,-58.3806->uai": {
+      "minutes": 30,
+      "meters": 2255,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6046,-58.3767->colon": {
+      "minutes": 13,
+      "meters": 959,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6046,-58.3767->palacio": {
+      "minutes": 9,
+      "meters": 682,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6046,-58.3767->retiro_sm": {
+      "minutes": 25,
+      "meters": 1885,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6046,-58.3767->trabajo": {
+      "minutes": 25,
+      "meters": 1856,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6046,-58.3767->uai": {
+      "minutes": 30,
+      "meters": 2226,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3777->colon": {
+      "minutes": 8,
+      "meters": 620,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3777->palacio": {
+      "minutes": 15,
+      "meters": 1132,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3777->retiro_sm": {
+      "minutes": 21,
+      "meters": 1564,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3777->trabajo": {
+      "minutes": 21,
+      "meters": 1529,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6012,-58.3777->uai": {
+      "minutes": 35,
+      "meters": 2545,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3836->colon": {
+      "minutes": 3,
+      "meters": 244,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3836->palacio": {
+      "minutes": 20,
+      "meters": 1466,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3836->retiro_sm": {
+      "minutes": 30,
+      "meters": 2246,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3836->trabajo": {
+      "minutes": 15,
+      "meters": 1142,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3836->uai": {
+      "minutes": 32,
+      "meters": 2427,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6019,-58.3896->colon": {
+      "minutes": 8,
+      "meters": 556,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6019,-58.3896->palacio": {
+      "minutes": 28,
+      "meters": 2056,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6019,-58.3896->retiro_sm": {
+      "minutes": 33,
+      "meters": 2459,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6019,-58.3896->trabajo": {
+      "minutes": 11,
+      "meters": 811,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6019,-58.3896->uai": {
+      "minutes": 41,
+      "meters": 3042,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3918->colon": {
+      "minutes": 11,
+      "meters": 834,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3918->palacio": {
+      "minutes": 30,
+      "meters": 2227,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3918->retiro_sm": {
+      "minutes": 38,
+      "meters": 2821,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3918->trabajo": {
+      "minutes": 16,
+      "meters": 1171,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6033,-58.3918->uai": {
+      "minutes": 43,
+      "meters": 3213,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5875,-58.3867->colon": {
+      "minutes": 24,
+      "meters": 1777,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5875,-58.3867->palacio": {
+      "minutes": 41,
+      "meters": 3058,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5875,-58.3867->retiro_sm": {
+      "minutes": 23,
+      "meters": 1700,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5875,-58.3867->trabajo": {
+      "minutes": 17,
+      "meters": 1247,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5875,-58.3867->uai": {
+      "minutes": 59,
+      "meters": 4410,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5950,-58.3920->colon": {
+      "minutes": 18,
+      "meters": 1337,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5950,-58.3920->palacio": {
+      "minutes": 41,
+      "meters": 3077,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5950,-58.3920->retiro_sm": {
+      "minutes": 28,
+      "meters": 2112,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5950,-58.3920->trabajo": {
+      "minutes": 6,
+      "meters": 425,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5950,-58.3920->uai": {
+      "minutes": 53,
+      "meters": 3949,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5846,-58.4053->colon": {
+      "minutes": 42,
+      "meters": 3098,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5846,-58.4053->palacio": {
+      "minutes": 65,
+      "meters": 4839,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5846,-58.4053->retiro_sm": {
+      "minutes": 50,
+      "meters": 3751,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5846,-58.4053->trabajo": {
+      "minutes": 30,
+      "meters": 2186,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5846,-58.4053->uai": {
+      "minutes": 77,
+      "meters": 5710,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3923->colon": {
+      "minutes": 17,
+      "meters": 1284,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3923->palacio": {
+      "minutes": 40,
+      "meters": 3024,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3923->retiro_sm": {
+      "minutes": 29,
+      "meters": 2180,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3923->trabajo": {
+      "minutes": 5,
+      "meters": 371,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5960,-58.3923->uai": {
+      "minutes": 52,
+      "meters": 3896,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5916,-58.4054->colon": {
+      "minutes": 37,
+      "meters": 2764,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5916,-58.4054->palacio": {
+      "minutes": 60,
+      "meters": 4505,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5916,-58.4054->retiro_sm": {
+      "minutes": 49,
+      "meters": 3636,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5916,-58.4054->trabajo": {
+      "minutes": 25,
+      "meters": 1852,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5916,-58.4054->uai": {
+      "minutes": 72,
+      "meters": 5376,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4059->colon": {
+      "minutes": 36,
+      "meters": 2690,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4059->palacio": {
+      "minutes": 59,
+      "meters": 4431,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4059->retiro_sm": {
+      "minutes": 48,
+      "meters": 3562,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4059->trabajo": {
+      "minutes": 24,
+      "meters": 1778,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4059->uai": {
+      "minutes": 71,
+      "meters": 5302,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5979,-58.4019->colon": {
+      "minutes": 26,
+      "meters": 1949,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5979,-58.4019->palacio": {
+      "minutes": 49,
+      "meters": 3666,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5979,-58.4019->retiro_sm": {
+      "minutes": 44,
+      "meters": 3298,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5979,-58.4019->trabajo": {
+      "minutes": 20,
+      "meters": 1488,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5979,-58.4019->uai": {
+      "minutes": 61,
+      "meters": 4561,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5929,-58.4097->colon": {
+      "minutes": 41,
+      "meters": 3036,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5929,-58.4097->palacio": {
+      "minutes": 64,
+      "meters": 4777,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5929,-58.4097->retiro_sm": {
+      "minutes": 52,
+      "meters": 3908,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5929,-58.4097->trabajo": {
+      "minutes": 28,
+      "meters": 2124,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5929,-58.4097->uai": {
+      "minutes": 76,
+      "meters": 5648,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5900,-58.4074->colon": {
+      "minutes": 41,
+      "meters": 3019,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5900,-58.4074->palacio": {
+      "minutes": 64,
+      "meters": 4760,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5900,-58.4074->retiro_sm": {
+      "minutes": 52,
+      "meters": 3891,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5900,-58.4074->trabajo": {
+      "minutes": 28,
+      "meters": 2106,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5900,-58.4074->uai": {
+      "minutes": 75,
+      "meters": 5631,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3970->colon": {
+      "minutes": 27,
+      "meters": 2032,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3970->palacio": {
+      "minutes": 51,
+      "meters": 3772,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3970->retiro_sm": {
+      "minutes": 37,
+      "meters": 2732,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3970->trabajo": {
+      "minutes": 15,
+      "meters": 1120,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3970->uai": {
+      "minutes": 62,
+      "meters": 4644,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5868,-58.3885->colon": {
+      "minutes": 26,
+      "meters": 1899,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5868,-58.3885->palacio": {
+      "minutes": 44,
+      "meters": 3281,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5868,-58.3885->retiro_sm": {
+      "minutes": 25,
+      "meters": 1908,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5868,-58.3885->trabajo": {
+      "minutes": 17,
+      "meters": 1274,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5868,-58.3885->uai": {
+      "minutes": 61,
+      "meters": 4532,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5944,-58.3900->colon": {
+      "minutes": 16,
+      "meters": 1222,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5944,-58.3900->palacio": {
+      "minutes": 40,
+      "meters": 2962,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5944,-58.3900->retiro_sm": {
+      "minutes": 26,
+      "meters": 1922,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5944,-58.3900->trabajo": {
+      "minutes": 4,
+      "meters": 310,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5944,-58.3900->uai": {
+      "minutes": 51,
+      "meters": 3834,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.3983->colon": {
+      "minutes": 33,
+      "meters": 2468,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.3983->palacio": {
+      "minutes": 57,
+      "meters": 4208,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.3983->retiro_sm": {
+      "minutes": 38,
+      "meters": 2856,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.3983->trabajo": {
+      "minutes": 21,
+      "meters": 1556,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.3983->uai": {
+      "minutes": 68,
+      "meters": 5080,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5874,-58.4079->colon": {
+      "minutes": 45,
+      "meters": 3349,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5874,-58.4079->palacio": {
+      "minutes": 68,
+      "meters": 5090,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5874,-58.4079->retiro_sm": {
+      "minutes": 55,
+      "meters": 4147,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5874,-58.4079->trabajo": {
+      "minutes": 33,
+      "meters": 2437,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5874,-58.4079->uai": {
+      "minutes": 80,
+      "meters": 5961,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4085->colon": {
+      "minutes": 39,
+      "meters": 2935,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4085->palacio": {
+      "minutes": 63,
+      "meters": 4676,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4085->retiro_sm": {
+      "minutes": 51,
+      "meters": 3807,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4085->trabajo": {
+      "minutes": 27,
+      "meters": 2022,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4085->uai": {
+      "minutes": 74,
+      "meters": 5547,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5877,-58.4021->colon": {
+      "minutes": 37,
+      "meters": 2706,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5877,-58.4021->palacio": {
+      "minutes": 60,
+      "meters": 4446,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5877,-58.4021->retiro_sm": {
+      "minutes": 45,
+      "meters": 3310,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5877,-58.4021->trabajo": {
+      "minutes": 24,
+      "meters": 1794,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5877,-58.4021->uai": {
+      "minutes": 72,
+      "meters": 5318,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4121->colon": {
+      "minutes": 44,
+      "meters": 3313,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4121->palacio": {
+      "minutes": 68,
+      "meters": 5054,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4121->retiro_sm": {
+      "minutes": 56,
+      "meters": 4185,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4121->trabajo": {
+      "minutes": 32,
+      "meters": 2401,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5930,-58.4121->uai": {
+      "minutes": 79,
+      "meters": 5925,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3973->colon": {
+      "minutes": 27,
+      "meters": 2037,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3973->palacio": {
+      "minutes": 51,
+      "meters": 3777,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3973->retiro_sm": {
+      "minutes": 37,
+      "meters": 2736,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3973->trabajo": {
+      "minutes": 15,
+      "meters": 1124,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5921,-58.3973->uai": {
+      "minutes": 62,
+      "meters": 4649,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4003->colon": {
+      "minutes": 26,
+      "meters": 1908,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4003->palacio": {
+      "minutes": 51,
+      "meters": 3848,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4003->retiro_sm": {
+      "minutes": 40,
+      "meters": 3004,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4003->trabajo": {
+      "minutes": 16,
+      "meters": 1194,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5964,-58.4003->uai": {
+      "minutes": 61,
+      "meters": 4520,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4008->colon": {
+      "minutes": 29,
+      "meters": 2189,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4008->palacio": {
+      "minutes": 53,
+      "meters": 3930,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4008->retiro_sm": {
+      "minutes": 41,
+      "meters": 3061,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4008->trabajo": {
+      "minutes": 17,
+      "meters": 1276,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5942,-58.4008->uai": {
+      "minutes": 64,
+      "meters": 4801,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.4068->colon": {
+      "minutes": 44,
+      "meters": 3253,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.4068->palacio": {
+      "minutes": 67,
+      "meters": 4994,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.4068->retiro_sm": {
+      "minutes": 55,
+      "meters": 4125,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.4068->trabajo": {
+      "minutes": 31,
+      "meters": 2340,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5879,-58.4068->uai": {
+      "minutes": 79,
+      "meters": 5865,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5838,-58.4042->colon": {
+      "minutes": 43,
+      "meters": 3204,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5838,-58.4042->palacio": {
+      "minutes": 66,
+      "meters": 4975,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5838,-58.4042->retiro_sm": {
+      "minutes": 48,
+      "meters": 3618,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5838,-58.4042->trabajo": {
+      "minutes": 31,
+      "meters": 2292,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5838,-58.4042->uai": {
+      "minutes": 78,
+      "meters": 5816,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5903,-58.4050->colon": {
+      "minutes": 39,
+      "meters": 2883,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5903,-58.4050->palacio": {
+      "minutes": 62,
+      "meters": 4624,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5903,-58.4050->retiro_sm": {
+      "minutes": 50,
+      "meters": 3754,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5903,-58.4050->trabajo": {
+      "minutes": 26,
+      "meters": 1970,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5903,-58.4050->uai": {
+      "minutes": 74,
+      "meters": 5495,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6005,-58.3860->colon": {
+      "minutes": 3,
+      "meters": 228,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6005,-58.3860->palacio": {
+      "minutes": 26,
+      "meters": 1948,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6005,-58.3860->retiro_sm": {
+      "minutes": 27,
+      "meters": 2004,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6005,-58.3860->trabajo": {
+      "minutes": 9,
+      "meters": 699,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6005,-58.3860->uai": {
+      "minutes": 38,
+      "meters": 2840,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6049,-58.3790->colon": {
+      "minutes": 10,
+      "meters": 748,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6049,-58.3790->palacio": {
+      "minutes": 13,
+      "meters": 956,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6049,-58.3790->retiro_sm": {
+      "minutes": 28,
+      "meters": 2111,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6049,-58.3790->trabajo": {
+      "minutes": 22,
+      "meters": 1646,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6049,-58.3790->uai": {
+      "minutes": 27,
+      "meters": 2010,
       "route_type": "ruta_peatonal_real"
     }
   }

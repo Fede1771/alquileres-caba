@@ -11,6 +11,11 @@ on:
         required: false
         default: 'false'
         type: string
+      max_budget:
+        description: 'Tope mensual ARS (opcional, ej: 1100000)'
+        required: false
+        default: ''
+        type: string
 
 permissions:
   contents: write
@@ -38,6 +43,7 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           APP_PUBLIC_URL: ${{ vars.APP_PUBLIC_URL }}
           ENABLE_EMAIL_ALERTS: ${{ vars.ENABLE_EMAIL_ALERTS }}
+          MAX_TOTAL_ARS: ${{ github.event.inputs.max_budget || vars.MAX_TOTAL_ARS || '950000' }}
           MANUAL_SEND: ${{ github.event.inputs.send_email }}
         run: |
           if [ "$MANUAL_SEND" = "true" ] || [ "$ENABLE_EMAIL_ALERTS" = "true" ]; then

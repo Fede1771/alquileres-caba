@@ -138,6 +138,12 @@ export function ListingCard({
           </p>
         )}
 
+        {item.stale_source_warning && (
+          <p className="stale-note">
+            Aviso conservado de una revisión previa ({item.primary_source_name} no respondió en la última corrida).
+          </p>
+        )}
+
         <div className="walk-box">
           <div className="walk-primary">
             <div className="walk-item">

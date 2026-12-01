@@ -9,13 +9,14 @@ from typing import Optional
 
 from lxml import html as lhtml
 
-from scraper.config import MAX_RENT_PREFILTER_ARS
+from scraper.config import FETCH_CEILING_ARS, MAX_RENT_PREFILTER_ARS
 from scraper.models import RawListing, SourceStatus
 from scraper.sources.common import fetch_html, make_session, now_iso, parse_int_from_text
 
 SOURCE_ID = "zonaprop"
 SOURCE_NAME = "Zonaprop"
-MANUAL_URL = "https://www.zonaprop.com.ar/departamentos-alquiler-recoleta-san-nicolas-congreso-3-ambientes-menos-1000000-pesos.html"
+_URL_CEILING = ((FETCH_CEILING_ARS + 99_999) // 100_000) * 100_000
+MANUAL_URL = f"https://www.zonaprop.com.ar/departamentos-alquiler-recoleta-san-nicolas-congreso-3-ambientes-menos-{_URL_CEILING}-pesos.html"
 
 SEARCH_SLUGS = [
     "recoleta",
@@ -107,7 +108,7 @@ def fetch_zonaprop(max_detail_fetches: int = 35) -> tuple[list[RawListing], Sour
         for slug in SEARCH_SLUGS:
             for page_num in (1, 2):
                 suffix = "" if page_num == 1 else f"-pagina-{page_num}"
-                url = f"https://www.zonaprop.com.ar/departamentos-alquiler-{slug}-3-ambientes-menos-1000000-pesos{suffix}.html"
+                url = f"https://www.zonaprop.com.ar/departamentos-alquiler-{slug}-3-ambientes-menos-{_URL_CEILING}-pesos{suffix}.html"
                 try:
                     status, body = fetch_html(session, url, delay=0.35)
                     if status != 200:
@@ -234,7 +235,7 @@ def fetch_zonaprop(max_detail_fetches: int = 35) -> tuple[list[RawListing], Sour
             candidates_kept=len(listings),
             message=(
                 f"{len(raw_postings)} avisos revisados en 5 búsquedas de zona; "
-                f"{len(listings)} prefiltrados en ARS ≤ $950k ({detail_count} fichas completas)."
+                f"{len(listings)} prefiltrados en ARS ≤ ${MAX_RENT_PREFILTER_ARS:,.0f} ({detail_count} fichas completas).".replace(",", ".")
             ),
             manual_search_url=MANUAL_URL,
             checked_at=now_iso(),

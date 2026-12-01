@@ -191,7 +191,7 @@ def fetch_inmoclick(max_detail_fetches: int = 25) -> tuple[list[RawListing], Sou
             candidates_kept=len(listings),
             message=(
                 f"{len(seen_paths)} avisos encontrados en Recoleta, San Nicolás y Congreso; "
-                f"{len(listings)} prefiltrados en ARS ≤ $950k."
+                f"{len(listings)} prefiltrados en ARS ≤ ${MAX_RENT_PREFILTER_ARS:,.0f}.".replace(",", ".")
             ),
             manual_search_url=MANUAL_URL,
             checked_at=now_iso(),

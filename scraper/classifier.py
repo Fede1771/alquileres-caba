@@ -21,7 +21,9 @@ def _format_ars(amount: int) -> str:
     return f"${amount:,.0f}".replace(",", ".")
 
 
-def classify_listing(raw: RawListing) -> tuple[OverallStatus, list[RequirementCheck], list[str], list[str], list[str]]:
+def classify_listing(
+    raw: RawListing, max_total_ars: int = MAX_TOTAL_ARS
+) -> tuple[OverallStatus, list[RequirementCheck], list[str], list[str], list[str]]:
     """
     Evaluate all 7 mandatory user requirements without inventing missing data.
     Returns:
@@ -112,54 +114,55 @@ def classify_listing(raw: RawListing) -> tuple[OverallStatus, list[RequirementCh
             detail="Confirmar que tenga 3 ambientes y 2 dormitorios reales (no escritorio).",
         ))
 
-    # 3. Presupuesto <= $950.000 (alquiler + expensas)
+    # 3. Presupuesto <= max_total_ars (alquiler + expensas)
     no_expenses_stated = bool(re.search(r"\b(?:sin\s+expensas|no\s+paga\s+expensas|expensas\s+incluidas)\b", full_text))
     effective_expenses = 0 if (raw.expenses_ars is None and no_expenses_stated) else raw.expenses_ars
+    cap_label = f"Total mensual ≤ {_format_ars(max_total_ars)}"
 
     if raw.currency.upper() != "ARS":
         checks.append(RequirementCheck(
             key="presupuesto",
-            label="Total mensual ≤ $950.000",
+            label=cap_label,
             status="no_cumple",
-            detail=f"Publicado en {raw.currency} (se busca alquiler en pesos hasta $950.000).",
+            detail=f"Publicado en {raw.currency} (se busca alquiler en pesos hasta {_format_ars(max_total_ars)}).",
         ))
     elif raw.rent_ars is None or raw.rent_ars <= 50_000:
         checks.append(RequirementCheck(
             key="presupuesto",
-            label="Total mensual ≤ $950.000",
+            label=cap_label,
             status="pendiente",
             detail="Consultar valor del alquiler y expensas.",
         ))
-    elif raw.rent_ars > MAX_TOTAL_ARS:
+    elif raw.rent_ars > max_total_ars:
         checks.append(RequirementCheck(
             key="presupuesto",
-            label="Total mensual ≤ $950.000",
+            label=cap_label,
             status="no_cumple",
-            detail=f"Solo el alquiler ({_format_ars(raw.rent_ars)}) supera el tope de $950.000.",
+            detail=f"Solo el alquiler ({_format_ars(raw.rent_ars)}) supera el tope de {_format_ars(max_total_ars)}.",
         ))
     elif effective_expenses is None:
         checks.append(RequirementCheck(
             key="presupuesto",
-            label="Total mensual ≤ $950.000",
+            label=cap_label,
             status="pendiente",
             detail=f"Falta confirmar monto de expensas (alquiler {_format_ars(raw.rent_ars)}).",
         ))
     else:
         total = raw.rent_ars + effective_expenses
-        if total <= MAX_TOTAL_ARS:
+        if total <= max_total_ars:
             exp_note = "sin expensas" if effective_expenses == 0 else f"expensas {_format_ars(effective_expenses)}"
             checks.append(RequirementCheck(
                 key="presupuesto",
-                label="Total mensual ≤ $950.000",
+                label=cap_label,
                 status="cumple",
                 detail=f"Total {_format_ars(total)} ({_format_ars(raw.rent_ars)} + {exp_note}).",
             ))
         else:
             checks.append(RequirementCheck(
                 key="presupuesto",
-                label="Total mensual ≤ $950.000",
+                label=cap_label,
                 status="no_cumple",
-                detail=f"Total {_format_ars(total)} supera el máximo de $950.000.",
+                detail=f"Total {_format_ars(total)} supera el máximo de {_format_ars(max_total_ars)}.",
             ))
 
     # 4. Balcón propio (NO balcón francés)

@@ -71,12 +71,15 @@ export interface Listing {
   is_new: boolean;
   first_seen_at: string;
   price_change: PriceChange | null;
+  stale_source_warning?: boolean;
   description_excerpt: string;
 }
 
 export interface ListingsPayload {
   generated_at: string;
   is_initial_selection: boolean;
+  default_max_budget_ars?: number;
+  fetch_ceiling_ars?: number;
   counts: {
     total: number;
     cumple: number;
@@ -112,6 +115,7 @@ export interface StatusPayload {
 export interface CoupleMarksState {
   favorites: string[];
   discarded: string[];
+  maxBudgetArs?: number;
   updatedAt: string;
 }
 

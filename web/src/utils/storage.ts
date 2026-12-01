@@ -12,6 +12,10 @@ export function loadMarks(): CoupleMarksState {
       return {
         favorites: Array.isArray(parsed.favorites) ? parsed.favorites : [],
         discarded: Array.isArray(parsed.discarded) ? parsed.discarded : [],
+        maxBudgetArs:
+          typeof parsed.maxBudgetArs === 'number' && parsed.maxBudgetArs >= 200_000
+            ? parsed.maxBudgetArs
+            : undefined,
         updatedAt: typeof parsed.updatedAt === 'string' ? parsed.updatedAt : '',
       };
     }
@@ -89,6 +93,10 @@ export async function pullRemoteMarks(cfg: SyncConfig): Promise<CoupleMarksState
     return {
       favorites: Array.isArray(data.state.favorites) ? data.state.favorites : [],
       discarded: Array.isArray(data.state.discarded) ? data.state.discarded : [],
+      maxBudgetArs:
+        typeof data.state.maxBudgetArs === 'number' && data.state.maxBudgetArs >= 200_000
+          ? data.state.maxBudgetArs
+          : undefined,
       updatedAt: typeof data.state.updatedAt === 'string' ? data.state.updatedAt : '',
     };
   }

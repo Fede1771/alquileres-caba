@@ -1,6 +1,6 @@
 {
-  "run_count": 2,
-  "last_run_at": "2026-11-30T23:48:49+00:00",
+  "run_count": 3,
+  "last_run_at": "2026-11-30T20:58:03-03:00",
   "items": {
     "8c7b361ff430": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -13,16 +13,16 @@
     },
     "0ce5580836d1": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 450000,
-      "expenses_ars": 120000,
-      "total_ars": 570000,
+      "expenses_ars": 150000,
+      "total_ars": 600000,
       "title": "Departamento en Tucumán 1500",
       "url": "https://www.inmoclick.com.ar/191257-re-max-teatro/inmuebles/649/ficha/departamento-en-alquiler-en-tucuman-1500"
     },
     "11591fcae92c": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 600000,
       "expenses_ars": 108000,
       "total_ars": 708000,
@@ -31,7 +31,7 @@
     },
     "00549e63e509": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 600000,
       "expenses_ars": 280000,
       "total_ars": 880000,
@@ -40,7 +40,7 @@
     },
     "301bc6c3ad40": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 760000,
       "expenses_ars": 130000,
       "total_ars": 890000,
@@ -49,7 +49,7 @@
     },
     "12dd1a26f88b": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 750000,
       "expenses_ars": 200000,
       "total_ars": 950000,
@@ -58,7 +58,7 @@
     },
     "62f9fbae0415": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 750000,
       "expenses_ars": 169000,
       "total_ars": 919000,
@@ -67,16 +67,16 @@
     },
     "969f795f7297": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 730000,
       "expenses_ars": 160000,
       "total_ars": 890000,
       "title": "3 Ambientes - Congreso",
-      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-3-ambientes-congreso-58294948.html"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-3-ambientes-congreso-58883879.html"
     },
     "d5f5afec8727": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 790000,
       "expenses_ars": 150000,
       "total_ars": 940000,
@@ -94,7 +94,7 @@
     },
     "45d4d77fc6fe": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 550000,
       "expenses_ars": 270000,
       "total_ars": 820000,
@@ -103,16 +103,16 @@
     },
     "665f0a5e37b4": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 750000,
       "expenses_ars": 313000,
       "total_ars": 1063000,
       "title": "Alquiler Departamento 3 Ambientes En San Nicolas. Excelente Ubicacion!",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-2298394519-alquiler-departamento-3-ambientes-en-san-nicolas-excelente-ubicacion-_JM"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-en-san-nicolas.-60351052.html"
     },
     "feee061eb29e": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 850000,
       "expenses_ars": 155000,
       "total_ars": 1005000,
@@ -121,21 +121,21 @@
     },
     "bb3439bc42b1": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 950000,
       "expenses_ars": 350000,
       "total_ars": 1300000,
       "title": "Alquiler 3 Ambientes En San Nicolas",
-      "url": "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5839/ficha/departamento-en-alquiler-en-lavalle-1500"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-ambientes-en-san-nicolas-60788250.html"
     },
     "37b3fa512a87": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 800000,
       "expenses_ars": 199800,
       "total_ars": 999800,
       "title": "Centro - Departamento Tres Ambientes - Apto Profesional.",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-3993252642-centro-departamento-tres-ambientes-apto-profesional-_JM"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-centro-departamento-tres-ambientes-apto-60824082.html"
     },
     "5f7211290675": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -148,12 +148,12 @@
     },
     "8301a709f21c": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 900000,
       "expenses_ars": 250000,
       "total_ars": 1150000,
       "title": "Alquiler De Departamento En Pleno Centro",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-2209688511-alquiler-de-departamento-en-pleno-centro-_JM"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-de-departamento-en-pleno-centro-56101868.html"
     },
     "425f9d9ea277": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -175,21 +175,21 @@
     },
     "6d6c6578bcb6": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 900000,
       "expenses_ars": 142000,
       "total_ars": 1042000,
       "title": "Amplio Departamento De 3 Ambientes Con Excelente Ubicación En Zona Céntrica",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-2262437761-amplio-departamento-de-3-ambientes-con-excelente-ubicacion-en-zona-centrica-_JM"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-amplio-departamento-de-3-ambientes-en-zona-centrica-60630926.html"
     },
     "39177d0d2797": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 900000,
       "expenses_ars": 230000,
       "total_ars": 1130000,
       "title": "Alquiler 3 Ambientes Luminoso Barrio San Nicolás",
-      "url": "https://www.inmoclick.com.ar/17489-re-max-capital/inmuebles/4352/ficha/departamento-en-alquiler-en-parana-300"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-ambientes-luminoso-barrio-san-nicolas-60709952.html"
     },
     "0888690d7b2b": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -202,7 +202,7 @@
     },
     "2b30f48c382f": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 900000,
       "expenses_ars": 155000,
       "total_ars": 1055000,
@@ -211,7 +211,7 @@
     },
     "61ae30c3803b": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 800000,
       "expenses_ars": 300000,
       "total_ars": 1100000,
@@ -220,16 +220,16 @@
     },
     "87501e9984ac": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 750000,
       "expenses_ars": 357700,
       "total_ars": 1107700,
       "title": "Alquiler Dpto 3 Ambientes Caba Excelente Ubicación",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-4236325682-alquiler-dpto-3-ambientes-caba-excelente-ubicacion-_JM"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-dpto-3-ambientes-caba-excelente-ubicacion-60786662.html"
     },
     "b1bfd2ba58ed": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 950000,
       "expenses_ars": 350000,
       "total_ars": 1300000,
@@ -238,12 +238,12 @@
     },
     "23c4b378a18a": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 720000,
       "expenses_ars": 330000,
       "total_ars": 1050000,
       "title": "Alquiler - Departamento - 3 Ambientes - Guido 1900 - Recoleta",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-4244662908-alquiler-departamento-3-ambientes-guido-1900-recoleta-_JM"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-guido-1900-60806417.html"
     },
     "f074ad424c9c": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -256,7 +256,7 @@
     },
     "611d67a25029": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 850000,
       "expenses_ars": 230000,
       "total_ars": 1080000,
@@ -265,7 +265,7 @@
     },
     "148c36d9b6ac": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 950000,
       "expenses_ars": 246000,
       "total_ars": 1196000,
@@ -274,7 +274,7 @@
     },
     "f53209794de8": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 850000,
       "expenses_ars": 230000,
       "total_ars": 1080000,
@@ -283,12 +283,12 @@
     },
     "9188ba2a579e": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 780000,
       "expenses_ars": 257140,
       "total_ars": 1037140,
       "title": "Recoleta - Excelente Ubicación , Departamento 3 Amb!",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-2161562253-recoleta-excelente-ubicacion-departamento-3-amb-_JM"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-recoleta-excelente-ubicacion-departamento-3-amb!-60382105.html"
     },
     "4f73a94853c5": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -301,16 +301,16 @@
     },
     "77005d205b56": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:37:46-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 850000,
       "expenses_ars": 400000,
       "total_ars": 1250000,
       "title": "Departamento En Alquiler En Recoleta",
-      "url": "https://departamento.mercadolibre.com.ar/MLA-2101304197-departamento-en-alquiler-en-recoleta-_JM"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes.-sanchez-de-bustamante-al-60178634.html"
     },
     "1285aaab6546": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 850000,
       "expenses_ars": null,
       "total_ars": null,
@@ -328,30 +328,30 @@
     },
     "e3e71749979e": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 900000,
-      "expenses_ars": 350000,
-      "total_ars": 1250000,
+      "expenses_ars": 213000,
+      "total_ars": 1113000,
       "title": "Departamento en Avenida Corrientes al 1600",
       "url": "https://www.inmoclick.com.ar/234311-beyou-real-estate/inmuebles/744/ficha/departamento-en-alquiler-en-avenida-corrientes-al-1600"
     },
     "751520d28eff": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 800000,
-      "expenses_ars": 155000,
-      "total_ars": 955000,
+      "expenses_ars": 190000,
+      "total_ars": 990000,
       "title": "Departamento en Maipú 400",
-      "url": "https://www.inmoclick.com.ar/17482-re-max-premium-ii/inmuebles/10616/ficha/departamento-en-alquiler-en-maipu-400"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-depto-3-amb-con-dependencia-apto-prof.-60658888.html"
     },
     "12da38694534": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
       "rent_ars": 950000,
-      "expenses_ars": 225000,
-      "total_ars": 1175000,
+      "expenses_ars": 259200,
+      "total_ars": 1209200,
       "title": "Departamento en Cerrito 46",
-      "url": "https://www.inmoclick.com.ar/249793-inlaza-real-estate-real/inmuebles/501/ficha/departamento-en-alquiler-en-cerrito-46"
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-con-vista-a-la-9-de-julio-60829954.html"
     },
     "1667335b8088": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
@@ -361,6 +361,681 @@
       "total_ars": null,
       "title": "Departamento en Combate de los Pozos 400",
       "url": "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5460/ficha/departamento-en-alquiler-en-combate-de-los-pozos-400"
+    },
+    "ce607a0099de": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 800000,
+      "expenses_ars": 210000,
+      "total_ars": 1010000,
+      "title": "Departamento 3 Ambientes a Una Cuadra del Obelisco",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-a-una-cuadra-del-obelisco-60531223.html"
+    },
+    "0cf12c33f402": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 790000,
+      "expenses_ars": 260000,
+      "total_ars": 1050000,
+      "title": "Alquiler 3 Amb Tribunales 2 Baños",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-amb-tribunales-2-banos-60322317.html"
+    },
+    "c0769279d280": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 148400,
+      "total_ars": 1348400,
+      "title": "Departamento en Viamonte 1300",
+      "url": "https://www.inmoclick.com.ar/66295-re-max-home/inmuebles/1785/ficha/departamento-en-alquiler-en-viamonte-1300"
+    },
+    "e7ca317e1ff3": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 550000,
+      "expenses_ars": 560000,
+      "total_ars": 1110000,
+      "title": "Alquiler Departamento 3 Ambientes con Vista Panorámica Al Obelisco Apto Profesional y Comercial",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-con-vista-panoramica-60517269.html"
+    },
+    "87f81250da95": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 130000,
+      "total_ars": 1330000,
+      "title": "Oficina en San Nicolás",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-oficina-en-san-nicolas-56968942.html"
+    },
+    "19b99c664400": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 890000,
+      "expenses_ars": 150000,
+      "total_ars": 1040000,
+      "title": "Comodo 3 Ambientes en Excelente Ubicacion!",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-comodo-3-ambientes-en-excelente-ubicacion!-60696117.html"
+    },
+    "6a80b23b5f46": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 800000,
+      "expenses_ars": 300000,
+      "total_ars": 1100000,
+      "title": "Departamento Frente Al Obelisco",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-frente-al-obelisco-60494031.html"
+    },
+    "dcbbb6225f09": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 140000,
+      "total_ars": 1240000,
+      "title": "Departamento 3 Ambientes Al Frente | Luminoso, Amplio y Apto Profesional | San Nicolás",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-al-frente-luminoso-amplio-60558328.html"
+    },
+    "b38b1d290cda": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 740000,
+      "expenses_ars": 226000,
+      "total_ars": 966000,
+      "title": "Centro Departamento en Alquiler, 3 Ambientes Lateral, Luminoso, con Algunos Muebles",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-centro-departamento-en-alquiler-3-ambientes-lateral-60753679.html"
+    },
+    "5de1c2cd8527": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 700000,
+      "expenses_ars": 300000,
+      "total_ars": 1000000,
+      "title": "Montevideo 600 Tribunales Capital Federal",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-montevideo-600-tribunales-capital-federal-59808729.html"
+    },
+    "70ba6ff0cb20": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 850000,
+      "expenses_ars": 180000,
+      "total_ars": 1030000,
+      "title": "Dueño Alquila Excelente Departamento 3 Amplios Ambientes, Apto Profesional. Ubic",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-dueno-alquila-excelente-departamento-3-amplios-60417026.html"
+    },
+    "0d13a50317e3": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 900000,
+      "expenses_ars": 170000,
+      "total_ars": 1070000,
+      "title": "Oficina en Alquiler Trust Joyero Obelisco",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-oficina-en-alquiler-trust-joyero-obelisco-60719570.html"
+    },
+    "77ad62e91ea9": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 950000,
+      "expenses_ars": 135000,
+      "total_ars": 1085000,
+      "title": "Departamento de 3 Ambientes en Alquiler en Microcentro",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-de-3-ambientes-en-alquiler-en-microcentro-60771613.html"
+    },
+    "1709ccb91c77": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 850000,
+      "expenses_ars": 280000,
+      "total_ars": 1130000,
+      "title": "Departamento de 50 m&sup2; de 3 Ambientes en Alquiler Frente Al Obelisco",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-de-50-m-sup2--de-3-ambientes-en-alquiler-60236484.html"
+    },
+    "d6bec462b863": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 950000,
+      "expenses_ars": 350000,
+      "total_ars": 1300000,
+      "title": "Espectacular Vista. Todo Luz",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-espectacular-vista.-todo-luz-60510393.html"
+    },
+    "f8762010316e": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 250000,
+      "total_ars": 1350000,
+      "title": "Departamento Amplio con Balcón Corrido con Vista Al Obelisco Iluminado",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-departamento-amplio-con-balcon-corrido-con-vista-al-60402809.html"
+    },
+    "9b1776bf46ab": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 850000,
+      "expenses_ars": 250000,
+      "total_ars": 1100000,
+      "title": "Departamento en Alquiler - 2 Dorm. 1 Baño - San Nicolás",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-2-dorm.-1-bano-san-60569877.html"
+    },
+    "4e17bdb7c1fc": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 850000,
+      "expenses_ars": 260000,
+      "total_ars": 1110000,
+      "title": "Departamento Silencioso Grande y Comodo",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-departamento-silencioso-grande-y-comodo-60569023.html"
+    },
+    "38077b818501": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1300000,
+      "expenses_ars": 0,
+      "total_ars": 1300000,
+      "title": "Alquiler o Venta Departamento 3 Ambientes San Nicolas",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-o-venta-departamento-3-ambientes-san-nicolas-59906286.html"
+    },
+    "c78229ccda64": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 800000,
+      "expenses_ars": 230000,
+      "total_ars": 1030000,
+      "title": "Viamonte y Reconquista - Tres Ambientes - Apto Profesional o Vivienda",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-viamonte-y-reconquista-tres-ambientes-apto-59297483.html"
+    },
+    "5852f71237e0": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 790000,
+      "expenses_ars": 345000,
+      "total_ars": 1135000,
+      "title": "Departamento en Alquiler 3 Ambientes, Muy Buen Estado, Luminoso, en San Nicolás, Capital Federal, B",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-3-ambientes-muy-buen-estado-60671147.html"
+    },
+    "c56a722bb72a": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 230000,
+      "total_ars": 1330000,
+      "title": "3 Ambientes Frente Super Soleado",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-3-ambientes-frente-super-soleado-60819989.html"
+    },
+    "23072f1e185b": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 198000,
+      "total_ars": 1398000,
+      "title": "Alquiler Departamento 3 Ambientes en San Nicolás",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-en-san-nicolas-60807018.html"
+    },
+    "b5c7fb689fa1": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 350000,
+      "total_ars": 1450000,
+      "title": "Departamento en Avenida Presidente Roque Sáenz Peña 800",
+      "url": "https://www.inmoclick.com.ar/121788-re-max-la-vie/inmuebles/2000/ficha/departamento-en-alquiler-en-avenida-presidente-roque-saenz-pena-800"
+    },
+    "2b40e0c2a1f3": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 750000,
+      "expenses_ars": 280000,
+      "total_ars": 1030000,
+      "title": "Depto 3 Amb con 2 Baños y Patio Todo Luz en Peron y Uruguay Muy Amplio",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-depto-3-amb-con-2-banos-y-patio-todo-luz-en-peron-y-60738859.html"
+    },
+    "e5797bfeef6b": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 730000,
+      "expenses_ars": 328051,
+      "total_ars": 1058051,
+      "title": "Departamento/oficina en Venta/alquiler de 3 Ambientes con Cercanía a Subte y Obelisco",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-oficina-en-venta-alquiler-de-3-ambientes-60690307.html"
+    },
+    "72b833e7d8c1": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 800000,
+      "expenses_ars": 300000,
+      "total_ars": 1100000,
+      "title": "Departamento en Alquiler, 3 Ambientes Al Frente - Tribunales - Apto Profesional",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-3-ambientes-al-frente-60355801.html"
+    },
+    "8dac0192de4b": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1000000,
+      "expenses_ars": 350000,
+      "total_ars": 1350000,
+      "title": "Alquiler Departamento 3 Ambientes Amoblado",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-amoblado-60386115.html"
+    },
+    "4aea938d21d5": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 300000,
+      "total_ars": 1400000,
+      "title": "Alquiler Tres Ambientes Balcón y Patio Bme Mitre",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-tres-ambientes-balcon-y-patio-bme-mitre-60775018.html"
+    },
+    "d07677d8601a": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 180000,
+      "total_ars": 1280000,
+      "title": "Departamento en Alquiler 3 Ambientes con Vista Panoramica en Zona Centro",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-3-ambientes-con-vista-60615961.html"
+    },
+    "9a32aa84f5fc": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 800000,
+      "expenses_ars": 250000,
+      "total_ars": 1050000,
+      "title": "Hermoso Departamento de 3 Ambientes en Congreso de 65 m",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-hermoso-departamento-de-3-ambientes-en-congreso-de-65-59499389.html"
+    },
+    "6717521de72b": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 700000,
+      "expenses_ars": 400000,
+      "total_ars": 1100000,
+      "title": "Departamento 3 Ambientes. | Av de Mayo 1316",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes.-av-de-mayo-1316-59512187.html"
+    },
+    "19602acae886": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 900000,
+      "expenses_ars": 234000,
+      "total_ars": 1134000,
+      "title": "Departamento con Vista a Av 9 de Julio!",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-con-vista-a-av-9-de-julio!-60117461.html"
+    },
+    "f62c661d7334": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 970000,
+      "expenses_ars": 323342,
+      "total_ars": 1293342,
+      "title": "Departamento 3 Ambientes Excelente Estado y Ubicación!",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-excelente-estado-y-ubicacion!-60668688.html"
+    },
+    "7596aa037431": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 950000,
+      "expenses_ars": 397000,
+      "total_ars": 1347000,
+      "title": "2 Dorm. | Alquiler | Muy Buena Zona",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-2-dorm.-alquiler-muy-buena-zona-60356059.html"
+    },
+    "33d2278cd048": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 297600,
+      "total_ars": 1397600,
+      "title": "San Nicolás - 3 Ambientes con Balcón Corrido",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-san-nicolas-3-ambientes-con-balcon-corrido-60686398.html"
+    },
+    "b71c5b76efdd": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 850000,
+      "expenses_ars": 200000,
+      "total_ars": 1050000,
+      "title": "Departamento 3 Ambientes. | Rivadavia, Av 1543",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes.-rivadavia-av-1543-60317795.html"
+    },
+    "0b4fcd6793d2": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 950000,
+      "expenses_ars": 200000,
+      "total_ars": 1150000,
+      "title": "Alquiler / Venta Departamento 3 Ambientes - Dueño Directo",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-alquiler-venta-departamento-3-ambientes-dueno-55466808.html"
+    },
+    "4c74096dbd98": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1300000,
+      "expenses_ars": 250000,
+      "total_ars": 1550000,
+      "title": "Departamentos Alquiler Recoleta",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4205860974-departamentos-alquiler-recoleta-_JM"
+    },
+    "8bb2ab4aa0da": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1000000,
+      "expenses_ars": 0,
+      "total_ars": 1000000,
+      "title": "Departamento en Alquiler - 2 Dorm. 1 Baño - 40 m - Recoleta",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-2-dorm.-1-bano-40-m-60207247.html"
+    },
+    "9ae5249f5b9a": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 900000,
+      "expenses_ars": 300000,
+      "total_ars": 1200000,
+      "title": "Congreso 3 Amb Amplios de Estilo Categoria Bcon Tza Gran Living 2 Dorm Lavadero",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-congreso-3-amb-amplios-de-estilo-categoria-bcon-tza-57590486.html"
+    },
+    "9a26513791a4": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1000000,
+      "expenses_ars": 200000,
+      "total_ars": 1200000,
+      "title": "Alquiler Departamento 3 Ambientes. Congreso",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes.-congreso-60091669.html"
+    },
+    "d900d12a99cc": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1000000,
+      "expenses_ars": 350000,
+      "total_ars": 1350000,
+      "title": "Montevideo 1500",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-montevideo-1500-60798267.html"
+    },
+    "c63cb234bd7e": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1000000,
+      "expenses_ars": 230000,
+      "total_ars": 1230000,
+      "title": "Departamento en Alquiler en Balvanera, Capital Federal, Buenos Aires",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-en-balvanera-capital-60774528.html"
+    },
+    "b7ac084a36ab": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1300000,
+      "expenses_ars": 226000,
+      "total_ars": 1526000,
+      "title": "Alquiler Departamento 3 Ambientes En Recoleta",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2090759205-alquiler-departamento-3-ambientes-en-recoleta-_JM"
+    },
+    "f6c27f296546": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 950000,
+      "expenses_ars": 390000,
+      "total_ars": 1340000,
+      "title": "Departamento 3 Ambientes Temporal Alquiler Congreso",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-temporal-alquiler-congreso-60752254.html"
+    },
+    "5a71a245c1fc": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 950000,
+      "expenses_ars": 430000,
+      "total_ars": 1380000,
+      "title": "Departamento en Alquiler - 2 Dorm. 1 Baño - 60 m - Recoleta",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-2-dorm.-1-bano-60-m-60401370.html"
+    },
+    "78db34019004": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1350000,
+      "expenses_ars": 285000,
+      "total_ars": 1635000,
+      "title": "Excelente Tres Ambientes De Categoría Con Dependencia De Servicio En Alquiler En Recoleta!",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2334537911-excelente-tres-ambientes-de-categoria-con-dependencia-de-servicio-en-alquiler-en-recoleta-_JM"
+    },
+    "212ab2d53a8f": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 800000,
+      "expenses_ars": 290000,
+      "total_ars": 1090000,
+      "title": "3 Ambientes Contrafrente. Muy Luminoso. Balcon Corrido. Seguridad Las 24 Hs.",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-3-ambientes-contrafrente.-muy-luminoso.-balcon-59841780.html"
+    },
+    "e4c752347226": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 180000,
+      "total_ars": 1280000,
+      "title": "Alquiler 3 Amb. C/balcon Impecable!",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-amb.-c-balcon-impecable!-60606163.html"
+    },
+    "c4dc1edd5664": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 250000,
+      "total_ars": 1350000,
+      "title": "Alquiler 3 Ambientes - Apto Profesional - Recoleta",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-ambientes-apto-profesional-recoleta-60698703.html"
+    },
+    "96b49698b9a1": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1150000,
+      "expenses_ars": 202000,
+      "total_ars": 1352000,
+      "title": "Paraguay 2300 - Muy Buen Depto 3 Amb - Barrio Norte",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2336959535-paraguay-2300-muy-buen-depto-3-amb-barrio-norte-_JM"
+    },
+    "02c2a9c6f3b8": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1150000,
+      "expenses_ars": 370000,
+      "total_ars": 1520000,
+      "title": "Excelente Departamento Al Frente Con Balcón En Recoleta",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4190707220-excelente-departamento-al-frente-con-balcon-en-recoleta-_JM"
+    },
+    "9401c8a6a943": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 478000,
+      "total_ars": 1678000,
+      "title": "Ayacucho Posadas Categoría 3 Ambientes En Alquiler, Impecable",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2144251981-ayacucho-posadas-categoria-3-ambientes-en-alquiler-impecable-_JM"
+    },
+    "cbab7b68eab2": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1000000,
+      "expenses_ars": 465000,
+      "total_ars": 1465000,
+      "title": "Alquiler 3 Ambientes Barrio Norte",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2165157491-alquiler-3-ambientes-barrio-norte-_JM"
+    },
+    "596dbdfbc8fb": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 900000,
+      "expenses_ars": 173000,
+      "total_ars": 1073000,
+      "title": "Alquier Depto Luminoso!",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-alquier-depto-luminoso!-60636281.html"
+    },
+    "019ddb42f11b": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 290000,
+      "total_ars": 1390000,
+      "title": "Alquiler Recoleta Departamento de 3 Ambientes en Pb con Patio",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-recoleta-departamento-de-3-ambientes-en-pb-59708315.html"
+    },
+    "ac896adee005": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1400000,
+      "expenses_ars": 290000,
+      "total_ars": 1690000,
+      "title": "Departamento En Recoleta",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4240793752-departamento-en-recoleta-_JM"
+    },
+    "1953e3440da1": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 800000,
+      "expenses_ars": 220000,
+      "total_ars": 1020000,
+      "title": "Tres Ambientes Comodos en Congreso! Combate de Los Pozos 500 Desde 1 - 12",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-tres-ambientes-comodos-en-congreso!-combate-de-los-49420143.html"
+    },
+    "141afd1b25f3": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 345000,
+      "total_ars": 1545000,
+      "title": "Reservado",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2282037243-reservado-_JM"
+    },
+    "f256642b16d7": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 990000,
+      "expenses_ars": 164000,
+      "total_ars": 1154000,
+      "title": "Dueño Directo Alquila Sin Comision Semipiso Muy-luminoso Excelente Ubicacion",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2302751251-dueno-directo-alquila-sin-comision-semipiso-muy-luminoso-excelente-ubicacion-_JM"
+    },
+    "25a9a44aa346": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1000000,
+      "expenses_ars": 200000,
+      "total_ars": 1200000,
+      "title": "3 Ambientes Impecables en Recoleta - Balcon Al Frente - Acepta Finaer",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-3-ambientes-impecables-en-recoleta-balcon-al-frente-60367254.html"
+    },
+    "920899b95b24": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 150000,
+      "total_ars": 1350000,
+      "title": "Departamento en Alquiler en Recoleta, Capital Federal, Buenos Aires",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-en-recoleta-capital-federal-60762319.html"
+    },
+    "84c334a3de4e": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 285000,
+      "total_ars": 1485000,
+      "title": "Dueño Alquila Departamento En Recoleta- Barrio Norte",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2275338773-dueno-alquila-departamento-en-recoleta-barrio-norte-_JM"
+    },
+    "42d34e6aa8e6": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 430000,
+      "total_ars": 1630000,
+      "title": "Departamento En Alquiler 3 Ambientes Recoleta Amueblado",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4125349380-departamento-en-alquiler-3-ambientes-recoleta-amueblado-_JM"
+    },
+    "74f0e5d4cb1c": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 750000,
+      "expenses_ars": 220000,
+      "total_ars": 970000,
+      "title": "Departamento en Balvanera",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-balvanera-60611625.html"
+    },
+    "32c2037c65f9": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 155000,
+      "total_ars": 1255000,
+      "title": "Departamento en Aguero al 1800",
+      "url": "https://www.inmoclick.com.ar/171611-salaya-romera/inmuebles/4569/ficha/departamento-en-alquiler-en-aguero-al-1800"
+    },
+    "a995b89d8b3d": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1200000,
+      "expenses_ars": 435000,
+      "total_ars": 1635000,
+      "title": "Alquiler Dpto 3 Ambientes C/ Balcón En Recoleta",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4009065316-alquiler-dpto-3-ambientes-c-balcon-en-recoleta-_JM"
+    },
+    "5dfe10e7897f": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1300000,
+      "expenses_ars": null,
+      "total_ars": null,
+      "title": "Alquiler Departamento 3 Ambientes En Recoleta, Capital Federal",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4204447444-alquiler-departamento-3-ambientes-en-recoleta-capital-federal-_JM"
+    },
+    "638d3efb64f3": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1400000,
+      "expenses_ars": 280000,
+      "total_ars": 1680000,
+      "title": "Alquiler Departamento 3 Ambientes En Recoleta",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4197260648-alquiler-departamento-3-ambientes-en-recoleta-_JM"
+    },
+    "f5609d6c4dbf": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1000000,
+      "expenses_ars": 425000,
+      "total_ars": 1425000,
+      "title": "Departamento En Alquiler En Recoleta",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4116034928-departamento-en-alquiler-en-recoleta-_JM"
+    },
+    "8fde90816434": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1400000,
+      "expenses_ars": 194500,
+      "total_ars": 1594500,
+      "title": "Departamento en Billinghurst 2400",
+      "url": "https://www.inmoclick.com.ar/43886-re-max-energy/inmuebles/3915/ficha/departamento-en-alquiler-en-billinghurst-2400"
+    },
+    "da0ea354af68": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1150000,
+      "expenses_ars": 140000,
+      "total_ars": 1290000,
+      "title": "Departamento 3 Amb En Alquiler En Recoleta",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-2337069795-departamento-3-amb-en-alquiler-en-recoleta-_JM"
+    },
+    "631eeb816ae8": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1134000,
+      "expenses_ars": 190000,
+      "total_ars": 1324000,
+      "title": "Alquiler Departamento 3 Ambientes Ideal Para Estudiantes Cerca Del Alto Palermo",
+      "url": "https://departamento.mercadolibre.com.ar/MLA-4102449032-alquiler-departamento-3-ambientes-ideal-para-estudiantes-cerca-del-alto-palermo-_JM"
+    },
+    "5a62e7a48473": {
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "rent_ars": 1100000,
+      "expenses_ars": 265000,
+      "total_ars": 1365000,
+      "title": "Departamento en Recoleta",
+      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-recoleta-60219318.html"
     }
   },
   "url_to_canonical": {
@@ -410,7 +1085,110 @@
     "https://www.inmoclick.com.ar/234311-beyou-real-estate/inmuebles/744/ficha/departamento-en-alquiler-en-avenida-corrientes-al-1600": "e3e71749979e",
     "https://www.inmoclick.com.ar/17482-re-max-premium-ii/inmuebles/10616/ficha/departamento-en-alquiler-en-maipu-400": "751520d28eff",
     "https://www.inmoclick.com.ar/249793-inlaza-real-estate-real/inmuebles/501/ficha/departamento-en-alquiler-en-cerrito-46": "12da38694534",
-    "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5460/ficha/departamento-en-alquiler-en-combate-de-los-pozos-400": "1667335b8088"
+    "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5460/ficha/departamento-en-alquiler-en-combate-de-los-pozos-400": "1667335b8088",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-ambientes-al-frente-60709622.html": "feee061eb29e",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-dpto-3-ambientes-en-san-nicolas-baulera-60597953.html": "61ae30c3803b",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-a-una-cuadra-del-obelisco-60531223.html": "ce607a0099de",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-amb-tribunales-2-banos-60322317.html": "0cf12c33f402",
+    "https://www.inmoclick.com.ar/66295-re-max-home/inmuebles/1785/ficha/departamento-en-alquiler-en-viamonte-1300": "c0769279d280",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-con-vista-panoramica-60517269.html": "e7ca317e1ff3",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-centro-departamento-tres-ambientes-apto-60824082.html": "37b3fa512a87",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-en-san-nicolas.-60351052.html": "665f0a5e37b4",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-oficina-en-san-nicolas-56968942.html": "87f81250da95",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-comodo-3-ambientes-en-excelente-ubicacion!-60696117.html": "19b99c664400",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-comodo-3-ambientes-en-excelente-ubicacion!-60696121.html": "19b99c664400",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-frente-al-obelisco-60494031.html": "6a80b23b5f46",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-tres-ambientes-en-alquiler-en-microcentro-59997690.html": "6a80b23b5f46",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-de-departamento-en-pleno-centro-56101868.html": "8301a709f21c",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-al-frente-luminoso-amplio-60558328.html": "dcbbb6225f09",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-ambientes-en-san-nicolas-60788250.html": "bb3439bc42b1",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-centro-departamento-en-alquiler-3-ambientes-lateral-60753679.html": "b38b1d290cda",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-montevideo-600-tribunales-capital-federal-59808729.html": "5de1c2cd8527",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-dueno-alquila-excelente-departamento-3-amplios-60417026.html": "70ba6ff0cb20",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-oficina-en-alquiler-trust-joyero-obelisco-60719570.html": "0d13a50317e3",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-de-3-ambientes-en-alquiler-en-microcentro-60771613.html": "77ad62e91ea9",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-de-50-m-sup2--de-3-ambientes-en-alquiler-60236484.html": "1709ccb91c77",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-espectacular-3-ambientes-al-frente-super-luminoso-60174485.html": "1709ccb91c77",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-espectacular-vista.-todo-luz-60510393.html": "d6bec462b863",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-departamento-amplio-con-balcon-corrido-con-vista-al-60402809.html": "f8762010316e",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-2-dorm.-1-bano-san-60569877.html": "9b1776bf46ab",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-departamento-silencioso-grande-y-comodo-60569023.html": "4e17bdb7c1fc",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-o-venta-departamento-3-ambientes-san-nicolas-59906286.html": "38077b818501",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-viamonte-y-reconquista-tres-ambientes-apto-59297483.html": "c78229ccda64",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-amplio-departamento-de-3-ambientes-en-zona-centrica-60630926.html": "6d6c6578bcb6",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-ambientes-luminoso-barrio-san-nicolas-60709952.html": "39177d0d2797",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-3-ambientes-muy-buen-estado-60671147.html": "5852f71237e0",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-3-ambientes-frente-super-soleado-60819989.html": "c56a722bb72a",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-en-san-nicolas-60807018.html": "23072f1e185b",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-microcentro-60796824.html": "23072f1e185b",
+    "https://www.inmoclick.com.ar/223259-grupo-tgr/inmuebles/10634/ficha/departamento-en-alquiler-en-maipu-al-300": "23072f1e185b",
+    "https://www.inmoclick.com.ar/121788-re-max-la-vie/inmuebles/2000/ficha/departamento-en-alquiler-en-avenida-presidente-roque-saenz-pena-800": "b5c7fb689fa1",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-depto-3-amb-con-2-banos-y-patio-todo-luz-en-peron-y-60738859.html": "2b40e0c2a1f3",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-oficina-en-venta-alquiler-de-3-ambientes-60690307.html": "e5797bfeef6b",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-3-ambientes-al-frente-60355801.html": "72b833e7d8c1",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-amoblado-60386115.html": "8dac0192de4b",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-tres-ambientes-balcon-y-patio-bme-mitre-60775018.html": "4aea938d21d5",
+    "https://www.inmoclick.com.ar/17446-re-max-amazing/inmuebles/7629/ficha/departamento-en-alquiler-en-bartolome-mitre-1100": "4aea938d21d5",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-depto-3-amb-con-dependencia-apto-prof.-60658888.html": "751520d28eff",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-con-vista-a-la-9-de-julio-60829954.html": "12da38694534",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-3-ambientes-con-vista-60615961.html": "d07677d8601a",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-hermoso-departamento-de-3-ambientes-en-congreso-de-65-59499389.html": "9a32aa84f5fc",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes.-av-de-mayo-1316-59512187.html": "6717521de72b",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-dpto-3-ambientes-caba-excelente-ubicacion-60786662.html": "87501e9984ac",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-con-vista-a-av-9-de-julio!-60117461.html": "19602acae886",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-contrafrente-amplio!-dos-dorm.-cocina-comedor-y-60118455.html": "19602acae886",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-excelente-estado-y-ubicacion!-60668688.html": "f62c661d7334",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-2-dorm.-alquiler-muy-buena-zona-60356059.html": "7596aa037431",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-san-nicolas-3-ambientes-con-balcon-corrido-60686398.html": "33d2278cd048",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes.-rivadavia-av-1543-60317795.html": "b71c5b76efdd",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-congreso-60437611.html": "b71c5b76efdd",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-alquiler-venta-departamento-3-ambientes-dueno-55466808.html": "0b4fcd6793d2",
+    "https://departamento.mercadolibre.com.ar/MLA-4205860974-departamentos-alquiler-recoleta-_JM": "4c74096dbd98",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-2-dorm.-1-bano-40-m-60207247.html": "8bb2ab4aa0da",
+    "https://departamento.mercadolibre.com.ar/MLA-2289435495-departamento-en-alquiler-en-recoleta-apto-profesional-en-av-santa-fe-y-av-callao-_JM": "8bb2ab4aa0da",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-congreso-3-amb-amplios-de-estilo-categoria-bcon-tza-57590486.html": "9ae5249f5b9a",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes.-congreso-60091669.html": "9a26513791a4",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-montevideo-1500-60798267.html": "d900d12a99cc",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-en-balvanera-capital-60774528.html": "c63cb234bd7e",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-en-balvanera-capital-60774531.html": "c63cb234bd7e",
+    "https://departamento.mercadolibre.com.ar/MLA-2090759205-alquiler-departamento-3-ambientes-en-recoleta-_JM": "b7ac084a36ab",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-departamento-3-ambientes-guido-1900-60806417.html": "23c4b378a18a",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-temporal-alquiler-congreso-60752254.html": "f6c27f296546",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-2-dorm.-1-bano-60-m-60401370.html": "5a71a245c1fc",
+    "https://departamento.mercadolibre.com.ar/MLA-2334537911-excelente-tres-ambientes-de-categoria-con-dependencia-de-servicio-en-alquiler-en-recoleta-_JM": "78db34019004",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-3-ambientes-contrafrente.-muy-luminoso.-balcon-59841780.html": "212ab2d53a8f",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-amb.-c-balcon-impecable!-60606163.html": "e4c752347226",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-ambientes-apto-profesional-recoleta-60698703.html": "c4dc1edd5664",
+    "https://departamento.mercadolibre.com.ar/MLA-2336959535-paraguay-2300-muy-buen-depto-3-amb-barrio-norte-_JM": "96b49698b9a1",
+    "https://departamento.mercadolibre.com.ar/MLA-4190707220-excelente-departamento-al-frente-con-balcon-en-recoleta-_JM": "02c2a9c6f3b8",
+    "https://departamento.mercadolibre.com.ar/MLA-2144251981-ayacucho-posadas-categoria-3-ambientes-en-alquiler-impecable-_JM": "9401c8a6a943",
+    "https://departamento.mercadolibre.com.ar/MLA-2165157491-alquiler-3-ambientes-barrio-norte-_JM": "cbab7b68eab2",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclappa-alquier-depto-luminoso!-60636281.html": "596dbdfbc8fb",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-recoleta-departamento-de-3-ambientes-en-pb-59708315.html": "019ddb42f11b",
+    "https://departamento.mercadolibre.com.ar/MLA-2231136109-alquiler-recoleta-departamento-de-3-ambientes-en-pb-con-patio-_JM": "019ddb42f11b",
+    "https://departamento.mercadolibre.com.ar/MLA-4121320990-alquiler-recoleta-departamento-de-3-ambientes-en-pb-con-patio-_JM": "019ddb42f11b",
+    "https://departamento.mercadolibre.com.ar/MLA-4239807950-departamento-en-recoleta-_JM": "019ddb42f11b",
+    "https://departamento.mercadolibre.com.ar/MLA-4240793752-departamento-en-recoleta-_JM": "ac896adee005",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-tres-ambientes-comodos-en-congreso!-combate-de-los-49420143.html": "1953e3440da1",
+    "https://departamento.mercadolibre.com.ar/MLA-2282037243-reservado-_JM": "141afd1b25f3",
+    "https://departamento.mercadolibre.com.ar/MLA-2302751251-dueno-directo-alquila-sin-comision-semipiso-muy-luminoso-excelente-ubicacion-_JM": "f256642b16d7",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-3-ambientes-impecables-en-recoleta-balcon-al-frente-60367254.html": "25a9a44aa346",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-alquiler-en-recoleta-capital-federal-60762319.html": "920899b95b24",
+    "https://departamento.mercadolibre.com.ar/MLA-2275338773-dueno-alquila-departamento-en-recoleta-barrio-norte-_JM": "84c334a3de4e",
+    "https://departamento.mercadolibre.com.ar/MLA-4125349380-departamento-en-alquiler-3-ambientes-recoleta-amueblado-_JM": "42d34e6aa8e6",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-balvanera-60611625.html": "74f0e5d4cb1c",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-recoleta-excelente-ubicacion-departamento-3-amb!-60382105.html": "9188ba2a579e",
+    "https://www.inmoclick.com.ar/171611-salaya-romera/inmuebles/4569/ficha/departamento-en-alquiler-en-aguero-al-1800": "32c2037c65f9",
+    "https://departamento.mercadolibre.com.ar/MLA-4009065316-alquiler-dpto-3-ambientes-c-balcon-en-recoleta-_JM": "a995b89d8b3d",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes.-sanchez-de-bustamante-al-60178634.html": "77005d205b56",
+    "https://departamento.mercadolibre.com.ar/MLA-4204447444-alquiler-departamento-3-ambientes-en-recoleta-capital-federal-_JM": "5dfe10e7897f",
+    "https://departamento.mercadolibre.com.ar/MLA-4197260648-alquiler-departamento-3-ambientes-en-recoleta-_JM": "638d3efb64f3",
+    "https://departamento.mercadolibre.com.ar/MLA-4116034928-departamento-en-alquiler-en-recoleta-_JM": "f5609d6c4dbf",
+    "https://www.inmoclick.com.ar/43886-re-max-energy/inmuebles/3915/ficha/departamento-en-alquiler-en-billinghurst-2400": "8fde90816434",
+    "https://departamento.mercadolibre.com.ar/MLA-2337069795-departamento-3-amb-en-alquiler-en-recoleta-_JM": "da0ea354af68",
+    "https://departamento.mercadolibre.com.ar/MLA-4102449032-alquiler-departamento-3-ambientes-ideal-para-estudiantes-cerca-del-alto-palermo-_JM": "631eeb816ae8",
+    "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-recoleta-60219318.html": "5a62e7a48473",
+    "https://departamento.mercadolibre.com.ar/MLA-3977744292-departamento-en-recoleta-_JM": "5a62e7a48473"
   },
-  "last_successful_check": "2026-11-30T20:37:46-03:00"
+  "last_successful_check": "2026-11-30T20:58:03-03:00"
 }

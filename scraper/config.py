@@ -1,13 +1,17 @@
 """Configuration constants and verified reference coordinates for CABA."""
 
+import os
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 WEB_PUBLIC_DATA_DIR = ROOT_DIR / "web" / "public" / "data"
 
-MAX_TOTAL_ARS = 950_000
-MAX_RENT_PREFILTER_ARS = 950_000
+MAX_TOTAL_ARS = int(os.environ.get("MAX_TOTAL_ARS", "950000"))
+FETCH_CEILING_ARS = int(
+    os.environ.get("FETCH_CEILING_ARS", str(max(MAX_TOTAL_ARS + 450_000, 1_400_000)))
+)
+MAX_RENT_PREFILTER_ARS = FETCH_CEILING_ARS
 WITHIN_10_MIN_THRESHOLD = 11  # Approx. 10 min walk highlight
 
 # Bounding box strictly covering Ciudad Autónoma de Buenos Aires (CABA)
