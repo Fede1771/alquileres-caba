@@ -511,7 +511,12 @@
       "lat": -34.600508,
       "lon": -58.385338
     },
-    "avenida presidente roque saenz pena 800": null
+    "avenida presidente roque saenz pena 800": null,
+    "pena 2200": {
+      "direccion": "PEÑA 2200, CABA",
+      "lat": -34.591335,
+      "lon": -58.396645
+    }
   },
   "barrio": {
     "-34.5897,-58.3825": "Retiro",
@@ -644,7 +649,8 @@
     "-34.5903,-58.4050": "Recoleta",
     "-34.5890,-58.3823": "Retiro",
     "-34.6005,-58.3860": "San Nicolas",
-    "-34.6049,-58.3790": "San Nicolas"
+    "-34.6049,-58.3790": "San Nicolas",
+    "-34.5911,-58.3969": "Recoleta"
   },
   "routes": {
     "-34.5985,-58.3885->colon": {
@@ -3695,6 +3701,31 @@
     "-34.6049,-58.3790->uai": {
       "minutes": 27,
       "meters": 2010,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3969->colon": {
+      "minutes": 28,
+      "meters": 2099,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3969->palacio": {
+      "minutes": 52,
+      "meters": 3839,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3969->retiro_sm": {
+      "minutes": 37,
+      "meters": 2752,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3969->trabajo": {
+      "minutes": 16,
+      "meters": 1187,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5911,-58.3969->uai": {
+      "minutes": 63,
+      "meters": 4711,
       "route_type": "ruta_peatonal_real"
     }
   }

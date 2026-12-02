@@ -1,6 +1,6 @@
 {
-  "run_count": 3,
-  "last_run_at": "2026-11-30T20:58:03-03:00",
+  "run_count": 4,
+  "last_run_at": "2026-12-02T10:16:38+00:00",
   "items": {
     "8c7b361ff430": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -112,7 +112,7 @@
     },
     "feee061eb29e": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 850000,
       "expenses_ars": 155000,
       "total_ars": 1005000,
@@ -121,12 +121,12 @@
     },
     "bb3439bc42b1": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 950000,
       "expenses_ars": 350000,
       "total_ars": 1300000,
       "title": "Alquiler 3 Ambientes En San Nicolas",
-      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-3-ambientes-en-san-nicolas-60788250.html"
+      "url": "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5839/ficha/departamento-en-alquiler-en-lavalle-1500"
     },
     "37b3fa512a87": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -211,10 +211,10 @@
     },
     "61ae30c3803b": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 800000,
-      "expenses_ars": 300000,
-      "total_ars": 1100000,
+      "expenses_ars": 155000,
+      "total_ars": 955000,
       "title": "Alquiler Dpto 3 Ambientes En San Nicolas, Baulera",
       "url": "https://www.inmoclick.com.ar/17495-re-max-splendid/inmuebles/3047/ficha/departamento-en-alquiler-en-avenida-callao-500"
     },
@@ -310,16 +310,16 @@
     },
     "1285aaab6546": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 850000,
-      "expenses_ars": null,
-      "total_ars": null,
+      "expenses_ars": 155000,
+      "total_ars": 1005000,
       "title": "Departamento en Tucumán e/ San Martin y Reconquista",
       "url": "https://www.inmoclick.com.ar/230932-estudio-yacoub/inmuebles/20640/ficha/departamento-en-alquiler-en-tucuman-e-san-martin-y-reconquista"
     },
     "2885df895cd8": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 840000,
       "expenses_ars": null,
       "total_ars": null,
@@ -328,34 +328,34 @@
     },
     "e3e71749979e": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 900000,
-      "expenses_ars": 213000,
-      "total_ars": 1113000,
+      "expenses_ars": 155000,
+      "total_ars": 1055000,
       "title": "Departamento en Avenida Corrientes al 1600",
       "url": "https://www.inmoclick.com.ar/234311-beyou-real-estate/inmuebles/744/ficha/departamento-en-alquiler-en-avenida-corrientes-al-1600"
     },
     "751520d28eff": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 800000,
-      "expenses_ars": 190000,
-      "total_ars": 990000,
+      "expenses_ars": 200000,
+      "total_ars": 1000000,
       "title": "Departamento en Maipú 400",
-      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-depto-3-amb-con-dependencia-apto-prof.-60658888.html"
+      "url": "https://www.inmoclick.com.ar/17482-re-max-premium-ii/inmuebles/10616/ficha/departamento-en-alquiler-en-maipu-400"
     },
     "12da38694534": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 950000,
-      "expenses_ars": 259200,
-      "total_ars": 1209200,
+      "expenses_ars": 225000,
+      "total_ars": 1175000,
       "title": "Departamento en Cerrito 46",
-      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-con-vista-a-la-9-de-julio-60829954.html"
+      "url": "https://www.inmoclick.com.ar/249793-inlaza-real-estate-real/inmuebles/501/ficha/departamento-en-alquiler-en-cerrito-46"
     },
     "1667335b8088": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-11-30T23:48:49+00:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 800000,
       "expenses_ars": null,
       "total_ars": null,
@@ -382,7 +382,7 @@
     },
     "c0769279d280": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 1200000,
       "expenses_ars": 148400,
       "total_ars": 1348400,
@@ -571,10 +571,10 @@
     },
     "b5c7fb689fa1": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 1100000,
-      "expenses_ars": 350000,
-      "total_ars": 1450000,
+      "expenses_ars": 213000,
+      "total_ars": 1313000,
       "title": "Departamento en Avenida Presidente Roque Sáenz Peña 800",
       "url": "https://www.inmoclick.com.ar/121788-re-max-la-vie/inmuebles/2000/ficha/departamento-en-alquiler-en-avenida-presidente-roque-saenz-pena-800"
     },
@@ -616,12 +616,12 @@
     },
     "4aea938d21d5": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 1100000,
-      "expenses_ars": 300000,
-      "total_ars": 1400000,
+      "expenses_ars": 350000,
+      "total_ars": 1450000,
       "title": "Alquiler Tres Ambientes Balcón y Patio Bme Mitre",
-      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-tres-ambientes-balcon-y-patio-bme-mitre-60775018.html"
+      "url": "https://www.inmoclick.com.ar/17446-re-max-amazing/inmuebles/7629/ficha/departamento-en-alquiler-en-bartolome-mitre-1100"
     },
     "d07677d8601a": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
@@ -958,7 +958,7 @@
     },
     "32c2037c65f9": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 1100000,
       "expenses_ars": 155000,
       "total_ars": 1255000,
@@ -1003,7 +1003,7 @@
     },
     "8fde90816434": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-11-30T20:58:03-03:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
       "rent_ars": 1400000,
       "expenses_ars": 194500,
       "total_ars": 1594500,
@@ -1036,6 +1036,24 @@
       "total_ars": 1365000,
       "title": "Departamento en Recoleta",
       "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-recoleta-60219318.html"
+    },
+    "bfb0f94cec91": {
+      "first_seen_at": "2026-12-02T10:16:38+00:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
+      "rent_ars": 790000,
+      "expenses_ars": null,
+      "total_ars": null,
+      "title": "Departamento en Rivadavia al 1900",
+      "url": "https://www.inmoclick.com.ar/199903-hogarfe/inmuebles/602/ficha/departamento-en-alquiler-en-rivadavia-al-1900"
+    },
+    "dc6c60aca9ed": {
+      "first_seen_at": "2026-12-02T10:16:38+00:00",
+      "last_seen_at": "2026-12-02T10:16:38+00:00",
+      "rent_ars": 990000,
+      "expenses_ars": 240000,
+      "total_ars": 1230000,
+      "title": "Departamento en Peña 2200",
+      "url": "https://www.inmoclick.com.ar/43772-re-max-emblema/inmuebles/2013/ficha/departamento-en-alquiler-en-pena-2200"
     }
   },
   "url_to_canonical": {
@@ -1188,7 +1206,9 @@
     "https://departamento.mercadolibre.com.ar/MLA-2337069795-departamento-3-amb-en-alquiler-en-recoleta-_JM": "da0ea354af68",
     "https://departamento.mercadolibre.com.ar/MLA-4102449032-alquiler-departamento-3-ambientes-ideal-para-estudiantes-cerca-del-alto-palermo-_JM": "631eeb816ae8",
     "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-en-recoleta-60219318.html": "5a62e7a48473",
-    "https://departamento.mercadolibre.com.ar/MLA-3977744292-departamento-en-recoleta-_JM": "5a62e7a48473"
+    "https://departamento.mercadolibre.com.ar/MLA-3977744292-departamento-en-recoleta-_JM": "5a62e7a48473",
+    "https://www.inmoclick.com.ar/199903-hogarfe/inmuebles/602/ficha/departamento-en-alquiler-en-rivadavia-al-1900": "bfb0f94cec91",
+    "https://www.inmoclick.com.ar/43772-re-max-emblema/inmuebles/2013/ficha/departamento-en-alquiler-en-pena-2200": "dc6c60aca9ed"
   },
   "last_successful_check": "2026-11-30T20:58:03-03:00"
 }
