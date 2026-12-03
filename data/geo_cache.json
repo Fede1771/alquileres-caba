@@ -516,6 +516,11 @@
       "direccion": "PEÑA 2200, CABA",
       "lat": -34.591335,
       "lon": -58.396645
+    },
+    "viamonte 2100": {
+      "direccion": "VIAMONTE 2100, CABA",
+      "lat": -34.601044,
+      "lon": -58.396992
     }
   },
   "barrio": {
@@ -650,7 +655,9 @@
     "-34.5890,-58.3823": "Retiro",
     "-34.6005,-58.3860": "San Nicolas",
     "-34.6049,-58.3790": "San Nicolas",
-    "-34.5911,-58.3969": "Recoleta"
+    "-34.5911,-58.3969": "Recoleta",
+    "-34.6011,-58.3977": "Balvanera",
+    "-34.5963,-58.4010": "Recoleta"
   },
   "routes": {
     "-34.5985,-58.3885->colon": {
@@ -3726,6 +3733,56 @@
     "-34.5911,-58.3969->uai": {
       "minutes": 63,
       "meters": 4711,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6011,-58.3977->colon": {
+      "minutes": 18,
+      "meters": 1297,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6011,-58.3977->palacio": {
+      "minutes": 41,
+      "meters": 3018,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6011,-58.3977->retiro_sm": {
+      "minutes": 41,
+      "meters": 3073,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6011,-58.3977->trabajo": {
+      "minutes": 19,
+      "meters": 1424,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.6011,-58.3977->uai": {
+      "minutes": 53,
+      "meters": 3909,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5963,-58.4010->colon": {
+      "minutes": 26,
+      "meters": 1947,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5963,-58.4010->palacio": {
+      "minutes": 49,
+      "meters": 3664,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5963,-58.4010->retiro_sm": {
+      "minutes": 42,
+      "meters": 3119,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5963,-58.4010->trabajo": {
+      "minutes": 17,
+      "meters": 1310,
+      "route_type": "ruta_peatonal_real"
+    },
+    "-34.5963,-58.4010->uai": {
+      "minutes": 61,
+      "meters": 4559,
       "route_type": "ruta_peatonal_real"
     }
   }

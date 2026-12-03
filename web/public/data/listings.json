@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T10:16:38+00:00",
+  "generated_at": "2026-12-03T14:36:29+00:00",
   "is_initial_selection": false,
   "default_max_budget_ars": 950000,
   "fetch_ceiling_ars": 1400000,
   "counts": {
-    "total": 106,
+    "total": 107,
     "cumple": 0,
     "posible_candidato": 8,
-    "no_cumple": 98,
-    "nuevos_relevantes": 1,
+    "no_cumple": 99,
+    "nuevos_relevantes": 0,
     "cambios_precio_relevantes": 0,
     "cerca_10min": 4
   },
@@ -534,15 +534,7 @@
       "primary_source_id": "inmoclick",
       "primary_source_name": "Inmoclick",
       "url": "https://www.inmoclick.com.ar/177672-walenten-propiedades-sa/inmuebles/112/ficha/departamento-en-alquiler-en-rivadavia-al-1500",
-      "also_on": [
-        {
-          "source_id": "zonaprop",
-          "source_name": "Zonaprop",
-          "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes.-rivadavia-av-1543-60317795.html",
-          "rent_ars": 850000,
-          "expenses_ars": 200000
-        }
-      ],
+      "also_on": [],
       "title": "Departamento en rivadavia al 1500",
       "address": "rivadavia al 1500",
       "normalized_address": "RIVADAVIA AV. 1500, CABA",
@@ -1322,7 +1314,7 @@
       "description_excerpt": "Alquiler de Departamento 3 ambientes en Tribunales, Capital Federal. Edificio Apto profesional, 3 ambientes contrafrente, refaccionado hace 5 años a nuevo Impecable estado general, hall de distribucion, amplia Recepcion, 2 Dormitorios, cocina, lavadero, d/s..."
     },
     {
-      "canonical_id": "c0769279d280",
+      "canonical_id": "cab3b96ff257",
       "primary_source_id": "inmoclick",
       "primary_source_name": "Inmoclick",
       "url": "https://www.inmoclick.com.ar/66295-re-max-home/inmuebles/1785/ficha/departamento-en-alquiler-en-viamonte-1300",
@@ -1336,11 +1328,11 @@
       "lon": -58.386015,
       "rent_ars": 1200000,
       "currency": "ARS",
-      "expenses_ars": 148400,
-      "total_ars": 1348400,
+      "expenses_ars": 225000,
+      "total_ars": 1425000,
       "ambientes": 3,
       "dormitorios": 1,
-      "surface_total_m2": 0,
+      "surface_total_m2": 84,
       "surface_covered_m2": null,
       "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/28cf41de-475a-4275-8dbd-6455a80401ec/651a66ee-cbee-4c32-b4ef-e06ee45baf29.jpg",
       "overall_status": "no_cumple",
@@ -1447,7 +1439,15 @@
       "within_10min": true,
       "is_new": false,
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "price_change": null,
+      "price_change": {
+        "previous_rent_ars": 1200000,
+        "previous_expenses_ars": 148400,
+        "previous_total_ars": 1348400,
+        "new_rent_ars": 1200000,
+        "new_expenses_ars": 225000,
+        "new_total_ars": 1425000,
+        "detected_at": "2026-12-03T14:36:29+00:00"
+      },
       "stale_source_warning": false,
       "description_excerpt": "ALQUILER!!! ESPECTACULAR DEPARTAMENTO CON TERRAZA Y PARRILLA ZONA ESTRATEGICA! PISO 6 POSEE UN HALL DE DISTRIBUICION, 2 AMBIENTES AMPLIOS CON GRANDES VENTANALES, COCINA BAÑO COMPLETO TERRAZA AL FRENTE CON PARRILLA LA UNIDAD ES TODA ELECTRICA Apta para uso c..."
     },
@@ -3800,7 +3800,7 @@
       "description_excerpt": "Te presento esta propiedad que se acaba de liberar ubicada en Av. Roque Sáenz Peña 995, frente al Obelisco, en pleno Microcentro porteño. Para vivienda o apto profesional. Es un departamento con balcón hacia Av. Corrientes. Se encuentra amueblado y cuenta c..."
     },
     {
-      "canonical_id": "5ea4a356d2b3",
+      "canonical_id": "b1413f773050",
       "primary_source_id": "inmoclick",
       "primary_source_name": "Inmoclick",
       "url": "https://www.inmoclick.com.ar/37789-re-max-premium-iii/inmuebles/3482/ficha/departamento-en-alquiler-en-avenida-corrientes-1400",
@@ -3817,8 +3817,8 @@
       "expenses_ars": 155000,
       "total_ars": 1005000,
       "ambientes": 3,
-      "dormitorios": 2,
-      "surface_total_m2": 0,
+      "dormitorios": 1,
+      "surface_total_m2": 28,
       "surface_covered_m2": null,
       "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/5f3a8a2f-1a8a-410c-8d3b-b2afa73e1436/de5d7ac5-5fb1-4417-9d6c-43dab7f8300c.jpg",
       "overall_status": "no_cumple",
@@ -3832,8 +3832,8 @@
         {
           "key": "ambientes_dormitorios",
           "label": "3 ambientes / 2 dormitorios",
-          "status": "cumple",
-          "detail": "3 ambientes con 2 dormitorios confirmados."
+          "status": "no_cumple",
+          "detail": "Publicado como 3 amb. y 1 dorm."
         },
         {
           "key": "presupuesto",
@@ -3867,8 +3867,7 @@
         }
       ],
       "confirmed_items": [
-        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
-        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados."
+        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario)."
       ],
       "pending_questions": [
         "Confirmar si cuenta con balcón propio (no balcón francés).",
@@ -3877,6 +3876,7 @@
         "Consultar si tiene aire acondicionado instalado en living y ambos dormitorios."
       ],
       "rejection_reasons": [
+        "3 ambientes / 2 dormitorios: Publicado como 3 amb. y 1 dorm.",
         "Total mensual ≤ $950.000: Total $1.005.000 supera el máximo de $950.000."
       ],
       "walk_colon": {
@@ -3944,8 +3944,8 @@
       "lon": -58.373002,
       "rent_ars": 850000,
       "currency": "ARS",
-      "expenses_ars": 155000,
-      "total_ars": 1005000,
+      "expenses_ars": 160000,
+      "total_ars": 1010000,
       "ambientes": 3,
       "dormitorios": 1,
       "surface_total_m2": 0,
@@ -3969,7 +3969,7 @@
           "key": "presupuesto",
           "label": "Total mensual ≤ $950.000",
           "status": "no_cumple",
-          "detail": "Total $1.005.000 supera el máximo de $950.000."
+          "detail": "Total $1.010.000 supera el máximo de $950.000."
         },
         {
           "key": "balcon",
@@ -4007,7 +4007,7 @@
       ],
       "rejection_reasons": [
         "3 ambientes / 2 dormitorios: Publicado como 3 amb. y 1 dorm.",
-        "Total mensual ≤ $950.000: Total $1.005.000 supera el máximo de $950.000."
+        "Total mensual ≤ $950.000: Total $1.010.000 supera el máximo de $950.000."
       ],
       "walk_colon": {
         "key": "colon",
@@ -4055,7 +4055,15 @@
       "within_10min": true,
       "is_new": false,
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "price_change": null,
+      "price_change": {
+        "previous_rent_ars": 850000,
+        "previous_expenses_ars": 155000,
+        "previous_total_ars": 1005000,
+        "new_rent_ars": 850000,
+        "new_expenses_ars": 160000,
+        "new_total_ars": 1010000,
+        "detected_at": "2026-12-03T14:36:29+00:00"
+      },
       "stale_source_warning": false,
       "description_excerpt": "_ Departamento de dos dormitorio en alquiler ubicado sobre calle Tucumán entre San Martin y Reconquista (San Nicolás, Ciudad Autónoma de Buenos Aires). Desarrollado en primer piso por ascensor, con disposición frente y orientación norte. _ El mismo posee co..."
     },
@@ -4984,8 +4992,8 @@
       "lon": -58.379004,
       "rent_ars": 1100000,
       "currency": "ARS",
-      "expenses_ars": 213000,
-      "total_ars": 1313000,
+      "expenses_ars": 148400,
+      "total_ars": 1248400,
       "ambientes": 3,
       "dormitorios": 1,
       "surface_total_m2": 84,
@@ -5097,12 +5105,12 @@
       "first_seen_at": "2026-11-30T20:58:03-03:00",
       "price_change": {
         "previous_rent_ars": 1100000,
-        "previous_expenses_ars": 350000,
-        "previous_total_ars": 1450000,
+        "previous_expenses_ars": 213000,
+        "previous_total_ars": 1313000,
         "new_rent_ars": 1100000,
-        "new_expenses_ars": 213000,
-        "new_total_ars": 1313000,
-        "detected_at": "2026-12-02T10:16:38+00:00"
+        "new_expenses_ars": 148400,
+        "new_total_ars": 1248400,
+        "detected_at": "2026-12-03T14:36:29+00:00"
       },
       "stale_source_warning": false,
       "description_excerpt": "DEPARTAMENTO EN ALQUILER 3 AMBIENTES A PASITOS DLE OBELISCO Departamento en alquiler ubicado en el octavo piso de un edificio de nueve plantas, situado sobre Avenida Presidente Roque Sáenz Peña, en pleno corazón de San Nicolás. La propiedad se encuentra a p..."
@@ -5498,144 +5506,6 @@
       "description_excerpt": "Departamento de 3 amb mas toillette y baño principal con patio de 12 m2 todo ventanales al cfte, con gran living en Peron y Uruguay pago de expensas, abl, aysa y Edesur total este mes nov fue de 395. 000 todo. Para ver combinar horario"
     },
     {
-      "canonical_id": "0e27a87708a7",
-      "primary_source_id": "inmoclick",
-      "primary_source_name": "Inmoclick",
-      "url": "https://www.inmoclick.com.ar/234311-beyou-real-estate/inmuebles/744/ficha/departamento-en-alquiler-en-avenida-corrientes-al-1600",
-      "also_on": [],
-      "title": "Departamento en Avenida Corrientes al 1600",
-      "address": "Avenida Corrientes al 1600",
-      "normalized_address": "CORRIENTES AV. 1600, CABA",
-      "zone_display": "San Nicolás",
-      "official_barrio": "San Nicolas",
-      "lat": -34.604518,
-      "lon": -58.390367,
-      "rent_ars": 900000,
-      "currency": "ARS",
-      "expenses_ars": 155000,
-      "total_ars": 1055000,
-      "ambientes": 3,
-      "dormitorios": 2,
-      "surface_total_m2": 48,
-      "surface_covered_m2": null,
-      "cover_image": "https://static.tokkobroker.com/pictures/8360403_101528274045350912428741182173836574783536939043953461643641574910519125076752.jpg",
-      "overall_status": "no_cumple",
-      "checks": [
-        {
-          "key": "vivienda_permanente",
-          "label": "Vivienda permanente",
-          "status": "cumple",
-          "detail": "Alquiler residencial tradicional (sin mención de temporario)."
-        },
-        {
-          "key": "ambientes_dormitorios",
-          "label": "3 ambientes / 2 dormitorios",
-          "status": "cumple",
-          "detail": "3 ambientes con 2 dormitorios confirmados."
-        },
-        {
-          "key": "presupuesto",
-          "label": "Total mensual ≤ $950.000",
-          "status": "no_cumple",
-          "detail": "Total $1.055.000 supera el máximo de $950.000."
-        },
-        {
-          "key": "balcon",
-          "label": "Balcón propio",
-          "status": "cumple",
-          "detail": "Balcón propio mencionado en la publicación (no francés)."
-        },
-        {
-          "key": "mascotas",
-          "label": "Acepta perro pequeño",
-          "status": "pendiente",
-          "detail": "Consultar si acepta un perro pequeño."
-        },
-        {
-          "key": "lavarropas",
-          "label": "Conexión para lavarropas",
-          "status": "pendiente",
-          "detail": "Menciona lavadero/laundry; confirmar conexión propia para lavarropas dentro del depto."
-        },
-        {
-          "key": "aire_acondicionado",
-          "label": "A/A en living y 2 dormitorios",
-          "status": "cumple",
-          "detail": "Confirma aire acondicionado en living y ambos dormitorios."
-        }
-      ],
-      "confirmed_items": [
-        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
-        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados.",
-        "Balcón propio: Balcón propio mencionado en la publicación (no francés).",
-        "A/A en living y 2 dormitorios: Confirma aire acondicionado en living y ambos dormitorios."
-      ],
-      "pending_questions": [
-        "Consultar si acepta un perro pequeño.",
-        "Menciona lavadero/laundry; confirmar conexión propia para lavarropas dentro del depto."
-      ],
-      "rejection_reasons": [
-        "Total mensual ≤ $950.000: Total $1.055.000 supera el máximo de $950.000."
-      ],
-      "walk_colon": {
-        "key": "colon",
-        "label": "Teatro Colón",
-        "address": "Libertad 621, CABA",
-        "minutes": 11,
-        "meters": 836,
-        "route_type": "ruta_peatonal_real"
-      },
-      "walk_palacio": {
-        "key": "palacio",
-        "label": "Palacio Libertad",
-        "address": "Sarmiento 151, CABA",
-        "minutes": 28,
-        "meters": 2093,
-        "route_type": "ruta_peatonal_real"
-      },
-      "walk_secondary": [
-        {
-          "key": "retiro_sm",
-          "label": "Tren San Martín (Retiro)",
-          "address": "Av. Dr. José María Ramos Mejía 1500, CABA",
-          "minutes": 38,
-          "meters": 2822,
-          "route_type": "ruta_peatonal_real"
-        },
-        {
-          "key": "trabajo",
-          "label": "Trabajo (Av. Santa Fe 1500)",
-          "address": "Av. Santa Fe 1500, CABA",
-          "minutes": 16,
-          "meters": 1153,
-          "route_type": "ruta_peatonal_real"
-        },
-        {
-          "key": "uai",
-          "label": "UAI (Av. San Juan 951)",
-          "address": "Av. San Juan 951, CABA",
-          "minutes": 40,
-          "meters": 2991,
-          "route_type": "ruta_peatonal_real"
-        }
-      ],
-      "min_primary_walk_min": 11,
-      "within_10min": true,
-      "is_new": false,
-      "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "price_change": {
-        "previous_rent_ars": 900000,
-        "previous_expenses_ars": 213000,
-        "previous_total_ars": 1113000,
-        "new_rent_ars": 900000,
-        "new_expenses_ars": 155000,
-        "new_total_ars": 1055000,
-        "detected_at": "2026-12-02T10:16:38+00:00"
-      },
-      "stale_source_warning": false,
-      "description_excerpt": "Características del departamento: Piso alto al frente, con excelente luminosidad natural en living y dormitorio principal. Hall de recepción, living comedor, 2 dormitorios y dependencia de servicio (posible escritorio o tercer dormitorio) 2 baños (principal..."
-    },
-    {
       "canonical_id": "e5797bfeef6b",
       "primary_source_id": "zonaprop",
       "primary_source_name": "Zonaprop",
@@ -5896,6 +5766,282 @@
       "description_excerpt": "Departamento 3 ambientes en alquiler, zona tribunales, ideal estudio juridico/contable, apto profesional, luminoso, 6to piso al frente en excelente ubicacion. Cuenta con living comedor y cuarto principal amplio al frente, segundo dormitorio vista al pulmon,..."
     },
     {
+      "canonical_id": "bc90370ba1fe",
+      "primary_source_id": "inmoclick",
+      "primary_source_name": "Inmoclick",
+      "url": "https://www.inmoclick.com.ar/234311-beyou-real-estate/inmuebles/744/ficha/departamento-en-alquiler-en-avenida-corrientes-al-1600",
+      "also_on": [],
+      "title": "Departamento en Avenida Corrientes al 1600",
+      "address": "Avenida Corrientes al 1600",
+      "normalized_address": "CORRIENTES AV. 1600, CABA",
+      "zone_display": "San Nicolás",
+      "official_barrio": "San Nicolas",
+      "lat": -34.604518,
+      "lon": -58.390367,
+      "rent_ars": 900000,
+      "currency": "ARS",
+      "expenses_ars": 225000,
+      "total_ars": 1125000,
+      "ambientes": 3,
+      "dormitorios": 2,
+      "surface_total_m2": 47,
+      "surface_covered_m2": null,
+      "cover_image": "https://static.tokkobroker.com/pictures/8360403_101528274045350912428741182173836574783536939043953461643641574910519125076752.jpg",
+      "overall_status": "no_cumple",
+      "checks": [
+        {
+          "key": "vivienda_permanente",
+          "label": "Vivienda permanente",
+          "status": "cumple",
+          "detail": "Alquiler residencial tradicional (sin mención de temporario)."
+        },
+        {
+          "key": "ambientes_dormitorios",
+          "label": "3 ambientes / 2 dormitorios",
+          "status": "cumple",
+          "detail": "3 ambientes con 2 dormitorios confirmados."
+        },
+        {
+          "key": "presupuesto",
+          "label": "Total mensual ≤ $950.000",
+          "status": "no_cumple",
+          "detail": "Total $1.125.000 supera el máximo de $950.000."
+        },
+        {
+          "key": "balcon",
+          "label": "Balcón propio",
+          "status": "cumple",
+          "detail": "Balcón propio mencionado en la publicación (no francés)."
+        },
+        {
+          "key": "mascotas",
+          "label": "Acepta perro pequeño",
+          "status": "pendiente",
+          "detail": "Consultar si acepta un perro pequeño."
+        },
+        {
+          "key": "lavarropas",
+          "label": "Conexión para lavarropas",
+          "status": "pendiente",
+          "detail": "Menciona lavadero/laundry; confirmar conexión propia para lavarropas dentro del depto."
+        },
+        {
+          "key": "aire_acondicionado",
+          "label": "A/A en living y 2 dormitorios",
+          "status": "cumple",
+          "detail": "Confirma aire acondicionado en living y ambos dormitorios."
+        }
+      ],
+      "confirmed_items": [
+        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
+        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados.",
+        "Balcón propio: Balcón propio mencionado en la publicación (no francés).",
+        "A/A en living y 2 dormitorios: Confirma aire acondicionado en living y ambos dormitorios."
+      ],
+      "pending_questions": [
+        "Consultar si acepta un perro pequeño.",
+        "Menciona lavadero/laundry; confirmar conexión propia para lavarropas dentro del depto."
+      ],
+      "rejection_reasons": [
+        "Total mensual ≤ $950.000: Total $1.125.000 supera el máximo de $950.000."
+      ],
+      "walk_colon": {
+        "key": "colon",
+        "label": "Teatro Colón",
+        "address": "Libertad 621, CABA",
+        "minutes": 11,
+        "meters": 836,
+        "route_type": "ruta_peatonal_real"
+      },
+      "walk_palacio": {
+        "key": "palacio",
+        "label": "Palacio Libertad",
+        "address": "Sarmiento 151, CABA",
+        "minutes": 28,
+        "meters": 2093,
+        "route_type": "ruta_peatonal_real"
+      },
+      "walk_secondary": [
+        {
+          "key": "retiro_sm",
+          "label": "Tren San Martín (Retiro)",
+          "address": "Av. Dr. José María Ramos Mejía 1500, CABA",
+          "minutes": 38,
+          "meters": 2822,
+          "route_type": "ruta_peatonal_real"
+        },
+        {
+          "key": "trabajo",
+          "label": "Trabajo (Av. Santa Fe 1500)",
+          "address": "Av. Santa Fe 1500, CABA",
+          "minutes": 16,
+          "meters": 1153,
+          "route_type": "ruta_peatonal_real"
+        },
+        {
+          "key": "uai",
+          "label": "UAI (Av. San Juan 951)",
+          "address": "Av. San Juan 951, CABA",
+          "minutes": 40,
+          "meters": 2991,
+          "route_type": "ruta_peatonal_real"
+        }
+      ],
+      "min_primary_walk_min": 11,
+      "within_10min": true,
+      "is_new": false,
+      "first_seen_at": "2026-11-30T23:48:49+00:00",
+      "price_change": {
+        "previous_rent_ars": 900000,
+        "previous_expenses_ars": 155000,
+        "previous_total_ars": 1055000,
+        "new_rent_ars": 900000,
+        "new_expenses_ars": 225000,
+        "new_total_ars": 1125000,
+        "detected_at": "2026-12-03T14:36:29+00:00"
+      },
+      "stale_source_warning": false,
+      "description_excerpt": "Características del departamento: Piso alto al frente, con excelente luminosidad natural en living y dormitorio principal. Hall de recepción, living comedor, 2 dormitorios y dependencia de servicio (posible escritorio o tercer dormitorio) 2 baños (principal..."
+    },
+    {
+      "canonical_id": "ec6691ff5cb2",
+      "primary_source_id": "inmoclick",
+      "primary_source_name": "Inmoclick",
+      "url": "https://www.inmoclick.com.ar/17446-re-max-amazing/inmuebles/7629/ficha/departamento-en-alquiler-en-bartolome-mitre-1100",
+      "also_on": [],
+      "title": "Departamento en Bartolomé Mitre 1100",
+      "address": "Bartolomé Mitre 1100",
+      "normalized_address": "MITRE, BARTOLOME 1100, CABA",
+      "zone_display": "San Nicolás",
+      "official_barrio": "San Nicolas",
+      "lat": -34.607245,
+      "lon": -58.382502,
+      "rent_ars": 1100000,
+      "currency": "ARS",
+      "expenses_ars": 213000,
+      "total_ars": 1313000,
+      "ambientes": 3,
+      "dormitorios": 2,
+      "surface_total_m2": 37,
+      "surface_covered_m2": null,
+      "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/949aa357-15f2-49cc-98bb-eaa1aa2b0574/1961047b-6f94-477f-958b-8647cbcd01ec.jpg",
+      "overall_status": "no_cumple",
+      "checks": [
+        {
+          "key": "vivienda_permanente",
+          "label": "Vivienda permanente",
+          "status": "cumple",
+          "detail": "Alquiler residencial tradicional (sin mención de temporario)."
+        },
+        {
+          "key": "ambientes_dormitorios",
+          "label": "3 ambientes / 2 dormitorios",
+          "status": "cumple",
+          "detail": "3 ambientes con 2 dormitorios confirmados."
+        },
+        {
+          "key": "presupuesto",
+          "label": "Total mensual ≤ $950.000",
+          "status": "no_cumple",
+          "detail": "Solo el alquiler ($1.100.000) supera el tope de $950.000."
+        },
+        {
+          "key": "balcon",
+          "label": "Balcón propio",
+          "status": "cumple",
+          "detail": "Balcón propio mencionado en la publicación (no francés)."
+        },
+        {
+          "key": "mascotas",
+          "label": "Acepta perro pequeño",
+          "status": "pendiente",
+          "detail": "Consultar si acepta un perro pequeño."
+        },
+        {
+          "key": "lavarropas",
+          "label": "Conexión para lavarropas",
+          "status": "pendiente",
+          "detail": "Consultar si tiene conexión para lavarropas."
+        },
+        {
+          "key": "aire_acondicionado",
+          "label": "A/A en living y 2 dormitorios",
+          "status": "pendiente",
+          "detail": "Menciona aire acondicionado; confirmar equipos instalados en living y ambos dormitorios."
+        }
+      ],
+      "confirmed_items": [
+        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
+        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados.",
+        "Balcón propio: Balcón propio mencionado en la publicación (no francés)."
+      ],
+      "pending_questions": [
+        "Consultar si acepta un perro pequeño.",
+        "Consultar si tiene conexión para lavarropas.",
+        "Menciona aire acondicionado; confirmar equipos instalados en living y ambos dormitorios."
+      ],
+      "rejection_reasons": [
+        "Total mensual ≤ $950.000: Solo el alquiler ($1.100.000) supera el tope de $950.000."
+      ],
+      "walk_colon": {
+        "key": "colon",
+        "label": "Teatro Colón",
+        "address": "Libertad 621, CABA",
+        "minutes": 11,
+        "meters": 836,
+        "route_type": "ruta_peatonal_real"
+      },
+      "walk_palacio": {
+        "key": "palacio",
+        "label": "Palacio Libertad",
+        "address": "Sarmiento 151, CABA",
+        "minutes": 20,
+        "meters": 1486,
+        "route_type": "ruta_peatonal_real"
+      },
+      "walk_secondary": [
+        {
+          "key": "retiro_sm",
+          "label": "Tren San Martín (Retiro)",
+          "address": "Av. Dr. José María Ramos Mejía 1500, CABA",
+          "minutes": 36,
+          "meters": 2658,
+          "route_type": "ruta_peatonal_real"
+        },
+        {
+          "key": "trabajo",
+          "label": "Trabajo (Av. Santa Fe 1500)",
+          "address": "Av. Santa Fe 1500, CABA",
+          "minutes": 23,
+          "meters": 1734,
+          "route_type": "ruta_peatonal_real"
+        },
+        {
+          "key": "uai",
+          "label": "UAI (Av. San Juan 951)",
+          "address": "Av. San Juan 951, CABA",
+          "minutes": 25,
+          "meters": 1874,
+          "route_type": "ruta_peatonal_real"
+        }
+      ],
+      "min_primary_walk_min": 11,
+      "within_10min": true,
+      "is_new": false,
+      "first_seen_at": "2026-11-30T20:58:03-03:00",
+      "price_change": {
+        "previous_rent_ars": 1100000,
+        "previous_expenses_ars": 350000,
+        "previous_total_ars": 1450000,
+        "new_rent_ars": 1100000,
+        "new_expenses_ars": 213000,
+        "new_total_ars": 1313000,
+        "detected_at": "2026-12-03T14:36:29+00:00"
+      },
+      "stale_source_warning": false,
+      "description_excerpt": "Departamento amplio de Tres ambientes balcón y patio. al frente. REQUISITOS. justificacion de ingresos. Garantia Contrato dos años con ajuste trimestral por IPC no se acepta mascota Entrando hall de recepción Gran living comedor con salida al balcón Corrido..."
+    },
+    {
       "canonical_id": "8dac0192de4b",
       "primary_source_id": "zonaprop",
       "primary_source_name": "Zonaprop",
@@ -6026,153 +6172,7 @@
       "description_excerpt": "Se alquila departamento 3 ambientes en centro de la cuidad a dos cuadras del obelisco, se alquila completamente amueblado. Posee 2 dormitorios, con placard intregado , cocina separada , balcon al frente ,baño completo ,aire accondicionado, heladera."
     },
     {
-      "canonical_id": "dfe117c8424d",
-      "primary_source_id": "inmoclick",
-      "primary_source_name": "Inmoclick",
-      "url": "https://www.inmoclick.com.ar/17446-re-max-amazing/inmuebles/7629/ficha/departamento-en-alquiler-en-bartolome-mitre-1100",
-      "also_on": [
-        {
-          "source_id": "zonaprop",
-          "source_name": "Zonaprop",
-          "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-tres-ambientes-balcon-y-patio-bme-mitre-60775018.html",
-          "rent_ars": 1100000,
-          "expenses_ars": 300000
-        }
-      ],
-      "title": "Departamento en Bartolomé Mitre 1100",
-      "address": "Bartolomé Mitre 1100",
-      "normalized_address": "MITRE, BARTOLOME 1100, CABA",
-      "zone_display": "San Nicolás",
-      "official_barrio": "San Nicolas",
-      "lat": -34.607245,
-      "lon": -58.382502,
-      "rent_ars": 1100000,
-      "currency": "ARS",
-      "expenses_ars": 350000,
-      "total_ars": 1450000,
-      "ambientes": 3,
-      "dormitorios": 2,
-      "surface_total_m2": 84,
-      "surface_covered_m2": null,
-      "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/949aa357-15f2-49cc-98bb-eaa1aa2b0574/1961047b-6f94-477f-958b-8647cbcd01ec.jpg",
-      "overall_status": "no_cumple",
-      "checks": [
-        {
-          "key": "vivienda_permanente",
-          "label": "Vivienda permanente",
-          "status": "cumple",
-          "detail": "Alquiler residencial tradicional (sin mención de temporario)."
-        },
-        {
-          "key": "ambientes_dormitorios",
-          "label": "3 ambientes / 2 dormitorios",
-          "status": "cumple",
-          "detail": "3 ambientes con 2 dormitorios confirmados."
-        },
-        {
-          "key": "presupuesto",
-          "label": "Total mensual ≤ $950.000",
-          "status": "no_cumple",
-          "detail": "Solo el alquiler ($1.100.000) supera el tope de $950.000."
-        },
-        {
-          "key": "balcon",
-          "label": "Balcón propio",
-          "status": "cumple",
-          "detail": "Balcón propio mencionado en la publicación (no francés)."
-        },
-        {
-          "key": "mascotas",
-          "label": "Acepta perro pequeño",
-          "status": "pendiente",
-          "detail": "Consultar si acepta un perro pequeño."
-        },
-        {
-          "key": "lavarropas",
-          "label": "Conexión para lavarropas",
-          "status": "pendiente",
-          "detail": "Consultar si tiene conexión para lavarropas."
-        },
-        {
-          "key": "aire_acondicionado",
-          "label": "A/A en living y 2 dormitorios",
-          "status": "pendiente",
-          "detail": "Menciona aire acondicionado; confirmar equipos instalados en living y ambos dormitorios."
-        }
-      ],
-      "confirmed_items": [
-        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
-        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados.",
-        "Balcón propio: Balcón propio mencionado en la publicación (no francés)."
-      ],
-      "pending_questions": [
-        "Consultar si acepta un perro pequeño.",
-        "Consultar si tiene conexión para lavarropas.",
-        "Menciona aire acondicionado; confirmar equipos instalados en living y ambos dormitorios."
-      ],
-      "rejection_reasons": [
-        "Total mensual ≤ $950.000: Solo el alquiler ($1.100.000) supera el tope de $950.000."
-      ],
-      "walk_colon": {
-        "key": "colon",
-        "label": "Teatro Colón",
-        "address": "Libertad 621, CABA",
-        "minutes": 11,
-        "meters": 836,
-        "route_type": "ruta_peatonal_real"
-      },
-      "walk_palacio": {
-        "key": "palacio",
-        "label": "Palacio Libertad",
-        "address": "Sarmiento 151, CABA",
-        "minutes": 20,
-        "meters": 1486,
-        "route_type": "ruta_peatonal_real"
-      },
-      "walk_secondary": [
-        {
-          "key": "retiro_sm",
-          "label": "Tren San Martín (Retiro)",
-          "address": "Av. Dr. José María Ramos Mejía 1500, CABA",
-          "minutes": 36,
-          "meters": 2658,
-          "route_type": "ruta_peatonal_real"
-        },
-        {
-          "key": "trabajo",
-          "label": "Trabajo (Av. Santa Fe 1500)",
-          "address": "Av. Santa Fe 1500, CABA",
-          "minutes": 23,
-          "meters": 1734,
-          "route_type": "ruta_peatonal_real"
-        },
-        {
-          "key": "uai",
-          "label": "UAI (Av. San Juan 951)",
-          "address": "Av. San Juan 951, CABA",
-          "minutes": 25,
-          "meters": 1874,
-          "route_type": "ruta_peatonal_real"
-        }
-      ],
-      "min_primary_walk_min": 11,
-      "within_10min": true,
-      "is_new": false,
-      "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "price_change": {
-        "previous_rent_ars": 1100000,
-        "previous_expenses_ars": 300000,
-        "previous_total_ars": 1400000,
-        "new_rent_ars": 1100000,
-        "new_expenses_ars": 350000,
-        "new_total_ars": 1450000,
-        "detected_at": "2026-12-02T10:16:38+00:00"
-      },
-      "stale_source_warning": false,
-      "description_excerpt": "Departamento amplio de Tres ambientes balcón y patio. al frente. REQUISITOS. justificacion de ingresos. Garantia Contrato dos años con ajuste trimestral por IPC no se acepta mascota Entrando hall de recepción Gran living comedor con salida al balcón Corrido..."
-    },
-    {
-      "canonical_id": "90a84cf879f5",
+      "canonical_id": "563591cb4272",
       "primary_source_id": "inmoclick",
       "primary_source_name": "Inmoclick",
       "url": "https://www.inmoclick.com.ar/17495-re-max-splendid/inmuebles/3047/ficha/departamento-en-alquiler-en-avenida-callao-500",
@@ -6190,7 +6190,7 @@
       "total_ars": 955000,
       "ambientes": 3,
       "dormitorios": 1,
-      "surface_total_m2": 0,
+      "surface_total_m2": 35,
       "surface_covered_m2": null,
       "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/9313fa7f-0b2e-4068-adf6-7572bfa8fa97/b32d3b38-3113-4ff0-a173-9b74c6895be8.jpg",
       "overall_status": "no_cumple",
@@ -6297,32 +6297,16 @@
       "within_10min": false,
       "is_new": false,
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "price_change": {
-        "previous_rent_ars": 800000,
-        "previous_expenses_ars": 300000,
-        "previous_total_ars": 1100000,
-        "new_rent_ars": 800000,
-        "new_expenses_ars": 155000,
-        "new_total_ars": 955000,
-        "detected_at": "2026-12-02T10:16:38+00:00"
-      },
+      "price_change": null,
       "stale_source_warning": false,
       "description_excerpt": "ALQUILER DEPARTAMENTO DE 3 AMBIENTES CON BAULERA, EN SAN NICOLAS. SOBRE AVENIDA CALLAO Te presentamos este departamento emplazado en un edificio señorial de gran categoria, refugio urbano que combina historia y modernidad en el corazón de San Nicolas, donde..."
     },
     {
-      "canonical_id": "2fe2afa59ea5",
+      "canonical_id": "05957166b140",
       "primary_source_id": "inmoclick",
       "primary_source_name": "Inmoclick",
       "url": "https://www.inmoclick.com.ar/17482-re-max-premium-ii/inmuebles/10616/ficha/departamento-en-alquiler-en-maipu-400",
-      "also_on": [
-        {
-          "source_id": "zonaprop",
-          "source_name": "Zonaprop",
-          "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-alquiler-depto-3-amb-con-dependencia-apto-prof.-60658888.html",
-          "rent_ars": 800000,
-          "expenses_ars": 190000
-        }
-      ],
+      "also_on": [],
       "title": "Departamento en Maipú 400",
       "address": "Maipú 400",
       "normalized_address": "MAIPU 400, CABA",
@@ -6332,11 +6316,11 @@
       "lon": -58.376754,
       "rent_ars": 800000,
       "currency": "ARS",
-      "expenses_ars": 200000,
-      "total_ars": 1000000,
+      "expenses_ars": 160000,
+      "total_ars": 960000,
       "ambientes": 3,
       "dormitorios": 1,
-      "surface_total_m2": 40,
+      "surface_total_m2": 43,
       "surface_covered_m2": null,
       "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/f8ceba5c-7f6b-4bbf-8b36-a635eb39062b/639ddf38-b183-4a11-94d6-30b7b48d691a.jpg",
       "overall_status": "no_cumple",
@@ -6357,7 +6341,7 @@
           "key": "presupuesto",
           "label": "Total mensual ≤ $950.000",
           "status": "no_cumple",
-          "detail": "Total $1.000.000 supera el máximo de $950.000."
+          "detail": "Total $960.000 supera el máximo de $950.000."
         },
         {
           "key": "balcon",
@@ -6395,7 +6379,7 @@
       ],
       "rejection_reasons": [
         "3 ambientes / 2 dormitorios: Publicado como 3 amb. y 1 dorm.",
-        "Total mensual ≤ $950.000: Total $1.000.000 supera el máximo de $950.000."
+        "Total mensual ≤ $950.000: Total $960.000 supera el máximo de $950.000."
       ],
       "walk_colon": {
         "key": "colon",
@@ -6445,12 +6429,12 @@
       "first_seen_at": "2026-11-30T23:48:49+00:00",
       "price_change": {
         "previous_rent_ars": 800000,
-        "previous_expenses_ars": 190000,
-        "previous_total_ars": 990000,
+        "previous_expenses_ars": 200000,
+        "previous_total_ars": 1000000,
         "new_rent_ars": 800000,
-        "new_expenses_ars": 200000,
-        "new_total_ars": 1000000,
-        "detected_at": "2026-12-02T10:16:38+00:00"
+        "new_expenses_ars": 160000,
+        "new_total_ars": 960000,
+        "detected_at": "2026-12-03T14:36:29+00:00"
       },
       "stale_source_warning": false,
       "description_excerpt": "ALQUILER | DEPARTAMENTO 3 AMBIENTES CON DEPENDENCIA | APTO PROFESIONAL Excelente departamento de 3 ambientes con dependencia, ubicado sobre la calle Maipú al 400, entre Av. Corrientes y Lavalle, en una zona estratégica de la Ciudad de Buenos Aires, con exce..."
@@ -6587,19 +6571,19 @@
     },
     {
       "canonical_id": "67afbdec1765",
-      "primary_source_id": "zonaprop",
-      "primary_source_name": "Zonaprop",
-      "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-con-vista-a-la-9-de-julio-60829954.html",
+      "primary_source_id": "inmoclick",
+      "primary_source_name": "Inmoclick",
+      "url": "https://www.inmoclick.com.ar/249793-inlaza-real-estate-real/inmuebles/501/ficha/departamento-en-alquiler-en-cerrito-46",
       "also_on": [
         {
-          "source_id": "inmoclick",
-          "source_name": "Inmoclick",
-          "url": "https://www.inmoclick.com.ar/249793-inlaza-real-estate-real/inmuebles/501/ficha/departamento-en-alquiler-en-cerrito-46",
+          "source_id": "zonaprop",
+          "source_name": "Zonaprop",
+          "url": "https://www.zonaprop.com.ar/propiedades/clasificado/alclapin-departamento-3-ambientes-con-vista-a-la-9-de-julio-60829954.html",
           "rent_ars": 950000,
-          "expenses_ars": 225000
+          "expenses_ars": 259200
         }
       ],
-      "title": "Departamento 3 Ambientes con Vista a La 9 de Julio",
+      "title": "Departamento en Cerrito 46",
       "address": "Cerrito 46",
       "normalized_address": "CERRITO 46, CABA",
       "zone_display": "San Nicolás",
@@ -6608,13 +6592,13 @@
       "lon": -58.382137,
       "rent_ars": 950000,
       "currency": "ARS",
-      "expenses_ars": 259200,
-      "total_ars": 1209200,
+      "expenses_ars": 225000,
+      "total_ars": 1175000,
       "ambientes": 3,
-      "dormitorios": 2,
+      "dormitorios": 1,
       "surface_total_m2": 48,
-      "surface_covered_m2": 43,
-      "cover_image": "https://imgar.zonapropcdn.com/avisos/1/00/60/82/99/54/720x532/2095437404.jpg?isFirstImage=true",
+      "surface_covered_m2": null,
+      "cover_image": "https://static.tokkobroker.com/pictures/11170205_100695150265280598796378751034541408171376634031705604817642800896485985158410.jpg",
       "overall_status": "no_cumple",
       "checks": [
         {
@@ -6626,14 +6610,14 @@
         {
           "key": "ambientes_dormitorios",
           "label": "3 ambientes / 2 dormitorios",
-          "status": "cumple",
-          "detail": "3 ambientes con 2 dormitorios confirmados."
+          "status": "no_cumple",
+          "detail": "Publicado como 3 amb. y 1 dorm."
         },
         {
           "key": "presupuesto",
           "label": "Total mensual ≤ $950.000",
           "status": "no_cumple",
-          "detail": "Total $1.209.200 supera el máximo de $950.000."
+          "detail": "Total $1.175.000 supera el máximo de $950.000."
         },
         {
           "key": "balcon",
@@ -6662,7 +6646,6 @@
       ],
       "confirmed_items": [
         "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
-        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados.",
         "Balcón propio: Balcón propio mencionado en la publicación (no francés).",
         "Acepta perro pequeño: Indica que acepta mascotas."
       ],
@@ -6671,7 +6654,8 @@
         "Consultar si tiene aire acondicionado instalado en living y ambos dormitorios."
       ],
       "rejection_reasons": [
-        "Total mensual ≤ $950.000: Total $1.209.200 supera el máximo de $950.000."
+        "3 ambientes / 2 dormitorios: Publicado como 3 amb. y 1 dorm.",
+        "Total mensual ≤ $950.000: Total $1.175.000 supera el máximo de $950.000."
       ],
       "walk_colon": {
         "key": "colon",
@@ -6719,16 +6703,8 @@
       "within_10min": false,
       "is_new": false,
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "price_change": {
-        "previous_rent_ars": 950000,
-        "previous_expenses_ars": 225000,
-        "previous_total_ars": 1175000,
-        "new_rent_ars": 950000,
-        "new_expenses_ars": 259200,
-        "new_total_ars": 1209200,
-        "detected_at": "2026-11-30T20:58:03-03:00"
-      },
-      "stale_source_warning": true,
+      "price_change": null,
+      "stale_source_warning": false,
       "description_excerpt": "Departamento de dos dormitorios con hermosa vista a la 9 de julio, a 3 cuadras de Avenida Corrientes y el Obelisco, 2 cuadras de estacion de subtes D y C, una cuadra de Subte lina A, una cuadra de Avenida de Mayo. Excelente ubicacion muy cerca de zona de te..."
     },
     {
@@ -8552,6 +8528,136 @@
       "description_excerpt": "Descubra este luminoso departamento en alquiler ubicado en el corazón de Recoleta, sobre la calle Montevideo al 1500. Con una orientación oeste que garantiza luz natural durante la tarde, esta propiedad de 3 ambientes ofrece 2 dormitorios y 2 baños, ideal p..."
     },
     {
+      "canonical_id": "4328bfb40226",
+      "primary_source_id": "inmoclick",
+      "primary_source_name": "Inmoclick",
+      "url": "https://www.inmoclick.com.ar/299079-remax-premium-v/inmuebles/792/ficha/departamento-en-alquiler-en-viamonte-2100",
+      "also_on": [],
+      "title": "Departamento en Viamonte 2100",
+      "address": "Viamonte 2100",
+      "normalized_address": "VIAMONTE 2100, CABA",
+      "zone_display": "Congreso",
+      "official_barrio": "Balvanera",
+      "lat": -34.60111,
+      "lon": -58.397652,
+      "rent_ars": 950000,
+      "currency": "ARS",
+      "expenses_ars": 250000,
+      "total_ars": 1200000,
+      "ambientes": null,
+      "dormitorios": 2,
+      "surface_total_m2": 32,
+      "surface_covered_m2": null,
+      "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/2bf69dbf-2503-4950-b01d-1d16f2d518e3/de3d8101-4d2f-4198-a536-51c851463164.jpg",
+      "overall_status": "no_cumple",
+      "checks": [
+        {
+          "key": "vivienda_permanente",
+          "label": "Vivienda permanente",
+          "status": "cumple",
+          "detail": "Alquiler residencial tradicional (sin mención de temporario)."
+        },
+        {
+          "key": "ambientes_dormitorios",
+          "label": "3 ambientes / 2 dormitorios",
+          "status": "cumple",
+          "detail": "3 ambientes con 2 dormitorios confirmados."
+        },
+        {
+          "key": "presupuesto",
+          "label": "Total mensual ≤ $950.000",
+          "status": "no_cumple",
+          "detail": "Total $1.200.000 supera el máximo de $950.000."
+        },
+        {
+          "key": "balcon",
+          "label": "Balcón propio",
+          "status": "pendiente",
+          "detail": "Confirmar si cuenta con balcón propio (no balcón francés)."
+        },
+        {
+          "key": "mascotas",
+          "label": "Acepta perro pequeño",
+          "status": "pendiente",
+          "detail": "Consultar si acepta un perro pequeño."
+        },
+        {
+          "key": "lavarropas",
+          "label": "Conexión para lavarropas",
+          "status": "pendiente",
+          "detail": "Menciona lavadero/laundry; confirmar conexión propia para lavarropas dentro del depto."
+        },
+        {
+          "key": "aire_acondicionado",
+          "label": "A/A en living y 2 dormitorios",
+          "status": "pendiente",
+          "detail": "Menciona aire acondicionado; confirmar equipos instalados en living y ambos dormitorios."
+        }
+      ],
+      "confirmed_items": [
+        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
+        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados."
+      ],
+      "pending_questions": [
+        "Confirmar si cuenta con balcón propio (no balcón francés).",
+        "Consultar si acepta un perro pequeño.",
+        "Menciona lavadero/laundry; confirmar conexión propia para lavarropas dentro del depto.",
+        "Menciona aire acondicionado; confirmar equipos instalados en living y ambos dormitorios."
+      ],
+      "rejection_reasons": [
+        "Total mensual ≤ $950.000: Total $1.200.000 supera el máximo de $950.000."
+      ],
+      "walk_colon": {
+        "key": "colon",
+        "label": "Teatro Colón",
+        "address": "Libertad 621, CABA",
+        "minutes": 18,
+        "meters": 1297,
+        "route_type": "ruta_peatonal_real"
+      },
+      "walk_palacio": {
+        "key": "palacio",
+        "label": "Palacio Libertad",
+        "address": "Sarmiento 151, CABA",
+        "minutes": 41,
+        "meters": 3018,
+        "route_type": "ruta_peatonal_real"
+      },
+      "walk_secondary": [
+        {
+          "key": "retiro_sm",
+          "label": "Tren San Martín (Retiro)",
+          "address": "Av. Dr. José María Ramos Mejía 1500, CABA",
+          "minutes": 41,
+          "meters": 3073,
+          "route_type": "ruta_peatonal_real"
+        },
+        {
+          "key": "trabajo",
+          "label": "Trabajo (Av. Santa Fe 1500)",
+          "address": "Av. Santa Fe 1500, CABA",
+          "minutes": 19,
+          "meters": 1424,
+          "route_type": "ruta_peatonal_real"
+        },
+        {
+          "key": "uai",
+          "label": "UAI (Av. San Juan 951)",
+          "address": "Av. San Juan 951, CABA",
+          "minutes": 53,
+          "meters": 3909,
+          "route_type": "ruta_peatonal_real"
+        }
+      ],
+      "min_primary_walk_min": 18,
+      "within_10min": false,
+      "is_new": true,
+      "first_seen_at": "2026-12-03T14:36:29+00:00",
+      "price_change": null,
+      "stale_source_warning": false,
+      "description_excerpt": "3 AMBIENTES /PISO 8 AL FRENTE /ORIENTACIÓN NORTE /A METROS DE PLAZA HOUSSAY Y AV CÓRDOBA Alquiler de departamento de 3 AMB COMPLETAMENTE A NUEVO! Viamonte 2100, entre Junín y Uriburu a una cuadra de Av. Córdoba. Emplazado en un 8º piso al frente, con orient..."
+    },
+    {
       "canonical_id": "c63cb234bd7e",
       "primary_source_id": "zonaprop",
       "primary_source_name": "Zonaprop",
@@ -9722,6 +9828,136 @@
       "description_excerpt": "Es muy luminoso con vista abierta- cuenta con un split frío calor- el edificio cuenta con dos jardines en la pb- cercano A estación de subte pasco O congreso de línea A. es apto profesional- requisitos: garantía propietaria O seguro de caución. Mes de depos..."
     },
     {
+      "canonical_id": "2eb8ae7a80e3",
+      "primary_source_id": "inmoclick",
+      "primary_source_name": "Inmoclick",
+      "url": "https://www.inmoclick.com.ar/274977-remax-mirage/inmuebles/567/ficha/departamento-en-alquiler-en-marcelo-torcuato-de-alvear-2300",
+      "also_on": [],
+      "title": "Departamento en Marcelo Torcuato de Alvear 2300",
+      "address": "Marcelo Torcuato de Alvear 2300",
+      "normalized_address": "Marcelo Torcuato de Alvear 2300",
+      "zone_display": "Recoleta",
+      "official_barrio": "Recoleta",
+      "lat": -34.596265,
+      "lon": -58.400966,
+      "rent_ars": 895000,
+      "currency": "ARS",
+      "expenses_ars": 320913,
+      "total_ars": 1215913,
+      "ambientes": 3,
+      "dormitorios": null,
+      "surface_total_m2": 60,
+      "surface_covered_m2": null,
+      "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/c8f55b58-f87c-4994-b6be-ed51c5e5bd20/55dbd28d-5f2a-469b-84c7-5dc4f8ad7532.jpg",
+      "overall_status": "no_cumple",
+      "checks": [
+        {
+          "key": "vivienda_permanente",
+          "label": "Vivienda permanente",
+          "status": "cumple",
+          "detail": "Alquiler residencial tradicional (sin mención de temporario)."
+        },
+        {
+          "key": "ambientes_dormitorios",
+          "label": "3 ambientes / 2 dormitorios",
+          "status": "no_cumple",
+          "detail": "Publicado como 3 amb. y 1 dorm."
+        },
+        {
+          "key": "presupuesto",
+          "label": "Total mensual ≤ $950.000",
+          "status": "no_cumple",
+          "detail": "Total $1.215.913 supera el máximo de $950.000."
+        },
+        {
+          "key": "balcon",
+          "label": "Balcón propio",
+          "status": "pendiente",
+          "detail": "Confirmar si cuenta con balcón propio (no balcón francés)."
+        },
+        {
+          "key": "mascotas",
+          "label": "Acepta perro pequeño",
+          "status": "pendiente",
+          "detail": "Consultar si acepta un perro pequeño."
+        },
+        {
+          "key": "lavarropas",
+          "label": "Conexión para lavarropas",
+          "status": "pendiente",
+          "detail": "Consultar si tiene conexión para lavarropas."
+        },
+        {
+          "key": "aire_acondicionado",
+          "label": "A/A en living y 2 dormitorios",
+          "status": "pendiente",
+          "detail": "Consultar si tiene aire acondicionado instalado en living y ambos dormitorios."
+        }
+      ],
+      "confirmed_items": [
+        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario)."
+      ],
+      "pending_questions": [
+        "Confirmar si cuenta con balcón propio (no balcón francés).",
+        "Consultar si acepta un perro pequeño.",
+        "Consultar si tiene conexión para lavarropas.",
+        "Consultar si tiene aire acondicionado instalado en living y ambos dormitorios."
+      ],
+      "rejection_reasons": [
+        "3 ambientes / 2 dormitorios: Publicado como 3 amb. y 1 dorm.",
+        "Total mensual ≤ $950.000: Total $1.215.913 supera el máximo de $950.000."
+      ],
+      "walk_colon": {
+        "key": "colon",
+        "label": "Teatro Colón",
+        "address": "Libertad 621, CABA",
+        "minutes": 26,
+        "meters": 1947,
+        "route_type": "ruta_peatonal_real"
+      },
+      "walk_palacio": {
+        "key": "palacio",
+        "label": "Palacio Libertad",
+        "address": "Sarmiento 151, CABA",
+        "minutes": 49,
+        "meters": 3664,
+        "route_type": "ruta_peatonal_real"
+      },
+      "walk_secondary": [
+        {
+          "key": "retiro_sm",
+          "label": "Tren San Martín (Retiro)",
+          "address": "Av. Dr. José María Ramos Mejía 1500, CABA",
+          "minutes": 42,
+          "meters": 3119,
+          "route_type": "ruta_peatonal_real"
+        },
+        {
+          "key": "trabajo",
+          "label": "Trabajo (Av. Santa Fe 1500)",
+          "address": "Av. Santa Fe 1500, CABA",
+          "minutes": 17,
+          "meters": 1310,
+          "route_type": "ruta_peatonal_real"
+        },
+        {
+          "key": "uai",
+          "label": "UAI (Av. San Juan 951)",
+          "address": "Av. San Juan 951, CABA",
+          "minutes": 61,
+          "meters": 4559,
+          "route_type": "ruta_peatonal_real"
+        }
+      ],
+      "min_primary_walk_min": 26,
+      "within_10min": false,
+      "is_new": true,
+      "first_seen_at": "2026-12-03T14:36:29+00:00",
+      "price_change": null,
+      "stale_source_warning": false,
+      "description_excerpt": "Este departamento combina funcionalidad, historia y una ubicación que lo cambia todo, en Marcelo T. de Alvear entre Larrea y Azcuénaga, un barrio que respira movimiento y vitalidad urbana. Es el nudo de transporte mas importante, con la estación de tren y l..."
+    },
+    {
       "canonical_id": "e4c752347226",
       "primary_source_id": "zonaprop",
       "primary_source_name": "Zonaprop",
@@ -10760,136 +10996,6 @@
       "price_change": null,
       "stale_source_warning": true,
       "description_excerpt": "Alquiler anual departamento 3 ambientes en Recoleta, sobre Libertador entre Posadas y Ayacucho Living comedor amplio Cocina semiintegrada lavadero y amplia despensa 1 Toilette con ducha 2 cuartos amplios 1 baño completo El departamento esta semi amoblado, c..."
-    },
-    {
-      "canonical_id": "dc6c60aca9ed",
-      "primary_source_id": "inmoclick",
-      "primary_source_name": "Inmoclick",
-      "url": "https://www.inmoclick.com.ar/43772-re-max-emblema/inmuebles/2013/ficha/departamento-en-alquiler-en-pena-2200",
-      "also_on": [],
-      "title": "Departamento en Peña 2200",
-      "address": "Peña 2200",
-      "normalized_address": "PEÑA 2200, CABA",
-      "zone_display": "Recoleta",
-      "official_barrio": "Recoleta",
-      "lat": -34.591132,
-      "lon": -58.396942,
-      "rent_ars": 990000,
-      "currency": "ARS",
-      "expenses_ars": 240000,
-      "total_ars": 1230000,
-      "ambientes": 3,
-      "dormitorios": 2,
-      "surface_total_m2": 60,
-      "surface_covered_m2": null,
-      "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/d7f67459-6897-4e99-9381-cfd048f1e0e4/05765ba1-a1b5-4d64-9335-b1d78941d3a4.jpg",
-      "overall_status": "no_cumple",
-      "checks": [
-        {
-          "key": "vivienda_permanente",
-          "label": "Vivienda permanente",
-          "status": "cumple",
-          "detail": "Alquiler residencial tradicional (sin mención de temporario)."
-        },
-        {
-          "key": "ambientes_dormitorios",
-          "label": "3 ambientes / 2 dormitorios",
-          "status": "cumple",
-          "detail": "3 ambientes con 2 dormitorios confirmados."
-        },
-        {
-          "key": "presupuesto",
-          "label": "Total mensual ≤ $950.000",
-          "status": "no_cumple",
-          "detail": "Solo el alquiler ($990.000) supera el tope de $950.000."
-        },
-        {
-          "key": "balcon",
-          "label": "Balcón propio",
-          "status": "pendiente",
-          "detail": "Confirmar si cuenta con balcón propio (no balcón francés)."
-        },
-        {
-          "key": "mascotas",
-          "label": "Acepta perro pequeño",
-          "status": "pendiente",
-          "detail": "Consultar si acepta un perro pequeño."
-        },
-        {
-          "key": "lavarropas",
-          "label": "Conexión para lavarropas",
-          "status": "pendiente",
-          "detail": "Menciona lavadero/laundry; confirmar conexión propia para lavarropas dentro del depto."
-        },
-        {
-          "key": "aire_acondicionado",
-          "label": "A/A en living y 2 dormitorios",
-          "status": "pendiente",
-          "detail": "Consultar si tiene aire acondicionado instalado en living y ambos dormitorios."
-        }
-      ],
-      "confirmed_items": [
-        "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
-        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados."
-      ],
-      "pending_questions": [
-        "Confirmar si cuenta con balcón propio (no balcón francés).",
-        "Consultar si acepta un perro pequeño.",
-        "Menciona lavadero/laundry; confirmar conexión propia para lavarropas dentro del depto.",
-        "Consultar si tiene aire acondicionado instalado en living y ambos dormitorios."
-      ],
-      "rejection_reasons": [
-        "Total mensual ≤ $950.000: Solo el alquiler ($990.000) supera el tope de $950.000."
-      ],
-      "walk_colon": {
-        "key": "colon",
-        "label": "Teatro Colón",
-        "address": "Libertad 621, CABA",
-        "minutes": 28,
-        "meters": 2099,
-        "route_type": "ruta_peatonal_real"
-      },
-      "walk_palacio": {
-        "key": "palacio",
-        "label": "Palacio Libertad",
-        "address": "Sarmiento 151, CABA",
-        "minutes": 52,
-        "meters": 3839,
-        "route_type": "ruta_peatonal_real"
-      },
-      "walk_secondary": [
-        {
-          "key": "retiro_sm",
-          "label": "Tren San Martín (Retiro)",
-          "address": "Av. Dr. José María Ramos Mejía 1500, CABA",
-          "minutes": 37,
-          "meters": 2752,
-          "route_type": "ruta_peatonal_real"
-        },
-        {
-          "key": "trabajo",
-          "label": "Trabajo (Av. Santa Fe 1500)",
-          "address": "Av. Santa Fe 1500, CABA",
-          "minutes": 16,
-          "meters": 1187,
-          "route_type": "ruta_peatonal_real"
-        },
-        {
-          "key": "uai",
-          "label": "UAI (Av. San Juan 951)",
-          "address": "Av. San Juan 951, CABA",
-          "minutes": 63,
-          "meters": 4711,
-          "route_type": "ruta_peatonal_real"
-        }
-      ],
-      "min_primary_walk_min": 28,
-      "within_10min": false,
-      "is_new": true,
-      "first_seen_at": "2026-12-02T10:16:38+00:00",
-      "price_change": null,
-      "stale_source_warning": false,
-      "description_excerpt": "Alquiler 3 Ambientes Luminoso en Recoleta — Peña al 2200 Descripción: Excelente oportunidad de alquiler en el corazón de Recoleta, sobre calle Peña 2214. Departamento de 3 ambientes súper luminoso, ideal para quienes buscan comodidad y una ubicación estraté..."
     },
     {
       "canonical_id": "019ddb42f11b",
@@ -12582,7 +12688,7 @@
       "description_excerpt": "INMEJORABLE UBICACIÓN! EN EL CORAZÓN DE RECOLETA!! CON GRAN VARIEDAD DE MEDIOS DE TRANSPORTE (líneas de colectivo y Subte). A UNA CUADRA DE LA BIBLIOTECA NACIONAL! DEPARTAMENTO 3 AMB QUE CONSTA DE LIVING COMEDOR CON PISOS DE PARQUET Y BALCÓN FRANCÉS, COCINA..."
     },
     {
-      "canonical_id": "8b4385cdac60",
+      "canonical_id": "53aded18df82",
       "primary_source_id": "inmoclick",
       "primary_source_name": "Inmoclick",
       "url": "https://www.inmoclick.com.ar/171611-salaya-romera/inmuebles/4569/ficha/departamento-en-alquiler-en-aguero-al-1800",
@@ -12600,7 +12706,7 @@
       "total_ars": 1255000,
       "ambientes": 3,
       "dormitorios": 1,
-      "surface_total_m2": 41,
+      "surface_total_m2": 0,
       "surface_covered_m2": null,
       "cover_image": "https://static.tokkobroker.com/w_pics/14521850_83132043218542620269444514000063268816846960901781965616467177482324794571617.jpg",
       "overall_status": "no_cumple",
@@ -13379,7 +13485,7 @@
       "expenses_ars": 194500,
       "total_ars": 1594500,
       "ambientes": 3,
-      "dormitorios": 3,
+      "dormitorios": 2,
       "surface_total_m2": 70,
       "surface_covered_m2": null,
       "cover_image": "https://d1acdg20u0pmxj.cloudfront.net/listings/264caa01-0734-49c7-bb71-43982136b326/c5a0fd79-6529-4706-a125-01b025a2e4ae.jpg",
@@ -13394,8 +13500,8 @@
         {
           "key": "ambientes_dormitorios",
           "label": "3 ambientes / 2 dormitorios",
-          "status": "no_cumple",
-          "detail": "Publicado como 3 amb. y 3 dorm."
+          "status": "cumple",
+          "detail": "3 ambientes con 2 dormitorios confirmados."
         },
         {
           "key": "presupuesto",
@@ -13430,6 +13536,7 @@
       ],
       "confirmed_items": [
         "Vivienda permanente: Alquiler residencial tradicional (sin mención de temporario).",
+        "3 ambientes / 2 dormitorios: 3 ambientes con 2 dormitorios confirmados.",
         "Conexión para lavarropas: Confirma conexión/espacio para lavarropas."
       ],
       "pending_questions": [
@@ -13438,7 +13545,6 @@
         "Menciona aire acondicionado; confirmar equipos instalados en living y ambos dormitorios."
       ],
       "rejection_reasons": [
-        "3 ambientes / 2 dormitorios: Publicado como 3 amb. y 3 dorm.",
         "Total mensual ≤ $950.000: Solo el alquiler ($1.400.000) supera el tope de $950.000."
       ],
       "walk_colon": {
