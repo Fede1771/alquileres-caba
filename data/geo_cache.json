@@ -521,7 +521,8 @@
       "direccion": "VIAMONTE 2100, CABA",
       "lat": -34.601044,
       "lon": -58.396992
-    }
+    },
+    "departamento monobiente dividido villa del parque": null
   },
   "barrio": {
     "-34.5897,-58.3825": "Retiro",

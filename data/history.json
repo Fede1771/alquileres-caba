@@ -1,6 +1,6 @@
 {
-  "run_count": 5,
-  "last_run_at": "2026-12-03T14:36:29+00:00",
+  "run_count": 6,
+  "last_run_at": "2026-12-04T20:24:30+00:00",
   "items": {
     "8c7b361ff430": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
@@ -112,16 +112,16 @@
     },
     "feee061eb29e": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 850000,
-      "expenses_ars": 155000,
-      "total_ars": 1005000,
+      "expenses_ars": 850000,
+      "total_ars": 1700000,
       "title": "Alquiler 3 Ambientes Al Frente",
       "url": "https://www.inmoclick.com.ar/37789-re-max-premium-iii/inmuebles/3482/ficha/departamento-en-alquiler-en-avenida-corrientes-1400"
     },
     "bb3439bc42b1": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 950000,
       "expenses_ars": 350000,
       "total_ars": 1300000,
@@ -211,10 +211,10 @@
     },
     "61ae30c3803b": {
       "first_seen_at": "2026-11-30T20:37:46-03:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 800000,
-      "expenses_ars": 155000,
-      "total_ars": 955000,
+      "expenses_ars": 800000,
+      "total_ars": 1600000,
       "title": "Alquiler Dpto 3 Ambientes En San Nicolas, Baulera",
       "url": "https://www.inmoclick.com.ar/17495-re-max-splendid/inmuebles/3047/ficha/departamento-en-alquiler-en-avenida-callao-500"
     },
@@ -310,10 +310,10 @@
     },
     "1285aaab6546": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 850000,
-      "expenses_ars": 160000,
-      "total_ars": 1010000,
+      "expenses_ars": 850000,
+      "total_ars": 1700000,
       "title": "Departamento en Tucumán e/ San Martin y Reconquista",
       "url": "https://www.inmoclick.com.ar/230932-estudio-yacoub/inmuebles/20640/ficha/departamento-en-alquiler-en-tucuman-e-san-martin-y-reconquista"
     },
@@ -328,7 +328,7 @@
     },
     "e3e71749979e": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 900000,
       "expenses_ars": 225000,
       "total_ars": 1125000,
@@ -337,28 +337,28 @@
     },
     "751520d28eff": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 800000,
-      "expenses_ars": 160000,
-      "total_ars": 960000,
+      "expenses_ars": 800000,
+      "total_ars": 1600000,
       "title": "Departamento en Maipú 400",
       "url": "https://www.inmoclick.com.ar/17482-re-max-premium-ii/inmuebles/10616/ficha/departamento-en-alquiler-en-maipu-400"
     },
     "12da38694534": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
-      "rent_ars": 950000,
-      "expenses_ars": 225000,
-      "total_ars": 1175000,
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
+      "rent_ars": 925000,
+      "expenses_ars": 925000,
+      "total_ars": 1850000,
       "title": "Departamento en Cerrito 46",
       "url": "https://www.inmoclick.com.ar/249793-inlaza-real-estate-real/inmuebles/501/ficha/departamento-en-alquiler-en-cerrito-46"
     },
     "1667335b8088": {
       "first_seen_at": "2026-11-30T23:48:49+00:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 800000,
-      "expenses_ars": null,
-      "total_ars": null,
+      "expenses_ars": 800000,
+      "total_ars": 1600000,
       "title": "Departamento en Combate de los Pozos 400",
       "url": "https://www.inmoclick.com.ar/17454-re-max-raices/inmuebles/5460/ficha/departamento-en-alquiler-en-combate-de-los-pozos-400"
     },
@@ -382,10 +382,10 @@
     },
     "c0769279d280": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 1200000,
-      "expenses_ars": 225000,
-      "total_ars": 1425000,
+      "expenses_ars": 1200000,
+      "total_ars": 2400000,
       "title": "Departamento en Viamonte 1300",
       "url": "https://www.inmoclick.com.ar/66295-re-max-home/inmuebles/1785/ficha/departamento-en-alquiler-en-viamonte-1300"
     },
@@ -571,10 +571,10 @@
     },
     "b5c7fb689fa1": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 1100000,
-      "expenses_ars": 148400,
-      "total_ars": 1248400,
+      "expenses_ars": 1100000,
+      "total_ars": 2200000,
       "title": "Departamento en Avenida Presidente Roque Sáenz Peña 800",
       "url": "https://www.inmoclick.com.ar/121788-re-max-la-vie/inmuebles/2000/ficha/departamento-en-alquiler-en-avenida-presidente-roque-saenz-pena-800"
     },
@@ -616,10 +616,10 @@
     },
     "4aea938d21d5": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 1100000,
-      "expenses_ars": 213000,
-      "total_ars": 1313000,
+      "expenses_ars": 1100000,
+      "total_ars": 2200000,
       "title": "Alquiler Tres Ambientes Balcón y Patio Bme Mitre",
       "url": "https://www.inmoclick.com.ar/17446-re-max-amazing/inmuebles/7629/ficha/departamento-en-alquiler-en-bartolome-mitre-1100"
     },
@@ -958,10 +958,10 @@
     },
     "32c2037c65f9": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 1100000,
-      "expenses_ars": 155000,
-      "total_ars": 1255000,
+      "expenses_ars": 1100000,
+      "total_ars": 2200000,
       "title": "Departamento en Aguero al 1800",
       "url": "https://www.inmoclick.com.ar/171611-salaya-romera/inmuebles/4569/ficha/departamento-en-alquiler-en-aguero-al-1800"
     },
@@ -1003,7 +1003,7 @@
     },
     "8fde90816434": {
       "first_seen_at": "2026-11-30T20:58:03-03:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 1400000,
       "expenses_ars": 194500,
       "total_ars": 1594500,
@@ -1057,7 +1057,7 @@
     },
     "4328bfb40226": {
       "first_seen_at": "2026-12-03T14:36:29+00:00",
-      "last_seen_at": "2026-12-03T14:36:29+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
       "rent_ars": 950000,
       "expenses_ars": 250000,
       "total_ars": 1200000,
@@ -1072,6 +1072,15 @@
       "total_ars": 1215913,
       "title": "Departamento en Marcelo Torcuato de Alvear 2300",
       "url": "https://www.inmoclick.com.ar/274977-remax-mirage/inmuebles/567/ficha/departamento-en-alquiler-en-marcelo-torcuato-de-alvear-2300"
+    },
+    "c63932d8c3c0": {
+      "first_seen_at": "2026-12-04T20:24:30+00:00",
+      "last_seen_at": "2026-12-04T20:24:30+00:00",
+      "rent_ars": 990000,
+      "expenses_ars": 240000,
+      "total_ars": 1230000,
+      "title": "Departamento en Peña 2200",
+      "url": "https://www.inmoclick.com.ar/43772-re-max-emblema/inmuebles/2038/ficha/departamento-en-alquiler-en-pena-2200"
     }
   },
   "url_to_canonical": {
@@ -1228,7 +1237,8 @@
     "https://www.inmoclick.com.ar/199903-hogarfe/inmuebles/602/ficha/departamento-en-alquiler-en-rivadavia-al-1900": "bfb0f94cec91",
     "https://www.inmoclick.com.ar/43772-re-max-emblema/inmuebles/2013/ficha/departamento-en-alquiler-en-pena-2200": "dc6c60aca9ed",
     "https://www.inmoclick.com.ar/299079-remax-premium-v/inmuebles/792/ficha/departamento-en-alquiler-en-viamonte-2100": "4328bfb40226",
-    "https://www.inmoclick.com.ar/274977-remax-mirage/inmuebles/567/ficha/departamento-en-alquiler-en-marcelo-torcuato-de-alvear-2300": "2eb8ae7a80e3"
+    "https://www.inmoclick.com.ar/274977-remax-mirage/inmuebles/567/ficha/departamento-en-alquiler-en-marcelo-torcuato-de-alvear-2300": "2eb8ae7a80e3",
+    "https://www.inmoclick.com.ar/43772-re-max-emblema/inmuebles/2038/ficha/departamento-en-alquiler-en-pena-2200": "c63932d8c3c0"
   },
   "last_successful_check": "2026-11-30T20:58:03-03:00"
 }

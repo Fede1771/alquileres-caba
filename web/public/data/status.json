@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:36:29+00:00",
+  "generated_at": "2026-12-04T20:24:30+00:00",
   "last_successful_check": "2026-11-30T20:58:03-03:00",
   "has_source_failures": true,
   "is_initial_selection": false,
@@ -13,7 +13,7 @@
       "candidates_kept": 0,
       "message": "No se pudo leer Zonaprop (HTTP 403 en tribunales).",
       "manual_search_url": "https://www.zonaprop.com.ar/departamentos-alquiler-recoleta-san-nicolas-congreso-3-ambientes-menos-1400000-pesos.html",
-      "checked_at": "2026-12-03T14:36:31+00:00"
+      "checked_at": "2026-12-04T20:24:32+00:00"
     },
     {
       "source_id": "mercadolibre",
@@ -24,7 +24,7 @@
       "candidates_kept": 0,
       "message": "Bloqueada desde IP de nube (0 resultados en 5 zonas de CABA). Funciona desde red residencial o vía alertas oficiales en Gmail.",
       "manual_search_url": "https://inmuebles.mercadolibre.com.ar/departamentos/alquiler/capital-federal/recoleta/3-ambientes/_PriceRange_0ARS-1400000ARS",
-      "checked_at": "2026-12-03T14:36:34+00:00"
+      "checked_at": "2026-12-04T20:24:36+00:00"
     },
     {
       "source_id": "inmoclick",
@@ -32,21 +32,21 @@
       "integrated": true,
       "status": "ok",
       "listings_found": 33,
-      "candidates_kept": 19,
-      "message": "33 avisos encontrados en Recoleta. San Nicolás y Congreso; 19 prefiltrados en ARS ≤ $1.400.000.",
+      "candidates_kept": 17,
+      "message": "33 avisos encontrados en Recoleta. San Nicolás y Congreso; 17 prefiltrados en ARS ≤ $1.400.000.",
       "manual_search_url": "https://www.inmoclick.com.ar/inmuebles/departamentos-en-alquiler-en-capital-federal-con-3-ambientes",
-      "checked_at": "2026-12-03T14:36:51+00:00"
+      "checked_at": "2026-12-04T20:25:10+00:00"
     },
     {
       "source_id": "mudafy",
       "source_name": "Mudafy",
       "integrated": true,
       "status": "ok",
-      "listings_found": 6,
-      "candidates_kept": 3,
-      "message": "6 avisos preseleccionados en Mudafy; 3 en ARS ≤ $1.400.000.",
+      "listings_found": 4,
+      "candidates_kept": 1,
+      "message": "4 avisos preseleccionados en Mudafy; 1 en ARS ≤ $1.400.000.",
       "manual_search_url": "https://mudafy.com.ar/alquiler/departamentos/caba/recoleta",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "argenprop",
@@ -57,7 +57,7 @@
       "candidates_kept": 0,
       "message": "Protegido por AWS WAF (HTTP 202 con desafío JavaScript); no se elude por respeto a restricciones.",
       "manual_search_url": "https://www.argenprop.com/departamentos/alquiler/recoleta-o-san-nicolas-o-congreso-o-microcentro/3-ambientes",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "buscainmueble",
@@ -68,7 +68,7 @@
       "candidates_kept": 0,
       "message": "Comparte plataforma sosiva451.com con AWS WAF (HTTP 202); requiere navegador manual.",
       "manual_search_url": "https://www.buscainmueble.com/departamentos-alquiler-recoleta-3-ambientes",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "inmuebles_clarin",
@@ -79,7 +79,7 @@
       "candidates_kept": 0,
       "message": "Comparte plataforma sosiva451.com con AWS WAF (HTTP 202); sin feed público.",
       "manual_search_url": "https://www.inmuebles.clarin.com/",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "properati",
@@ -90,7 +90,7 @@
       "candidates_kept": 0,
       "message": "Devuelve HTTP 401 Access Denied para consultas automatizadas sin navegador.",
       "manual_search_url": "https://www.properati.com.ar/s/recoleta-capital-federal/departamento/alquiler/3-ambientes",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "remax",
@@ -101,7 +101,7 @@
       "candidates_kept": 0,
       "message": "Aplicación SPA cuya API (api-ar.redremax.com) responde HTTP 403 Forbidden.",
       "manual_search_url": "https://www.remax.com.ar/listings/rent",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "cabaprop",
@@ -112,7 +112,7 @@
       "candidates_kept": 0,
       "message": "Portal Next.js con carga dinámica privada; no expone API pública ni listado SSR.",
       "manual_search_url": "https://cabaprop.com.ar/propiedades/alquilar-departamento-san-nicolas-recoleta-congreso-3-ambientes",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "soloduenos",
@@ -123,7 +123,7 @@
       "candidates_kept": 0,
       "message": "SPA respaldada por Supabase privado sin feed RSS ni endpoints públicos documentados.",
       "manual_search_url": "https://www.soloduenos.com/",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "enbuenosaires",
@@ -134,7 +134,7 @@
       "candidates_kept": 0,
       "message": "Tiempo de espera agotado (timeout) al conectar con enbuenosaires.com.",
       "manual_search_url": "https://www.enbuenosaires.com/alquileres/departamentos/capital-federal/",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     },
     {
       "source_id": "bienesonline",
@@ -145,7 +145,7 @@
       "candidates_kept": 0,
       "message": "Redirige a bienesonline.ai sin rutas de búsqueda estables para CABA.",
       "manual_search_url": "https://bienesonline.ai/es/argentina",
-      "checked_at": "2026-12-03T14:37:01+00:00"
+      "checked_at": "2026-12-04T20:25:20+00:00"
     }
   ]
 }
